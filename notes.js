@@ -467,29 +467,6 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "交通与生活",
-    "title": "明斯克地铁入门",
-    "summary": "认地铁入口的 M 标识，用线路颜色和数字找换乘站。原帖图解单次票、月卡和闸机使用。",
-    "place": "明斯克地铁",
-    "tip": "票价和票种以车站公告为准。",
-    "originalTitle": "别慌！能秒懂的明斯克地铁指南🚇",
-    "image": "./media/note-3.webp",
-    "activities": "用线路颜色和站名看换乘，进站前确认买单次票还是按通勤需求选多次票。可先在交通查询页确定最近入口和末班车。",
-    "price": "按运营方当期单次票或通票价目。",
-    "address": "明斯克地铁网络，没有单一目的地。",
-    "destination": "",
-    "sources": [
-      [
-        "地铁线路与票价",
-        "https://minsk.btrans.by/metro"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/69aff13f0000000016008391"
-    ]
-  },
-  {
     "category": "运动体验",
     "title": "森林越野 ATV · Katay.by",
     "summary": "朋友结伴的林地越野体验，雨后泥泞是原帖的主要印象。建议先向场地确认预约、装备和证件要求。",
