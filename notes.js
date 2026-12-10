@@ -738,7 +738,7 @@ window.minskNotes = [
     "place": "独立大道 · 上城 · Кунцевщина",
     "tip": "营业日期、着装要求和返程交通建议当晚确认。",
     "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
-    "image": "",
+    "image": "./media/minsk-nightlife.webp",
     "activities": "原帖将 Club 58、Madmen 和 Re:Public 作为几种夜间去处。可按当晚演出、DJ 和返程线路选一家，出发前查看着装、年龄和入场规定。",
     "price": "Club 58 地图页列人均 40 BYN 起，属于消费参考。门票、卡座和其他场地按当晚活动确认。",
     "address": "Club 58、Madmen 和 Re:Public 分布于明斯克不同街区，以下来源可分别打开。",
@@ -755,6 +755,10 @@ window.minskNotes = [
       [
         "Re:Public 场地资料",
         "https://re-public.relax.by/"
+      ],
+      [
+        "封面：明斯克河畔夜景",
+        "https://www.pexels.com/photo/evening-cityscape-in-minsk-by-the-river-33679903/"
       ]
     ],
     "yandex": "",
