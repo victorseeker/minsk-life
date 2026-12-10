@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edf1e8">
+<meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
+<title>Minsk Life · 明斯克生活指南</title>
+<link rel="stylesheet" href="./site.css">
+<script src="./notes.js" defer></script>
+<script src="./site.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <div class="shell bar-inner">
+    <a class="brand" href="./" aria-label="Minsk Life 首页">Minsk<span>Life</span></a>
+    <a class="nav-link" href="#directory">收藏索引</a>
+  </div>
+</header>
+<main class="shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="location">明斯克 · 白俄罗斯</p>
+      <h1 id="hero-title">Minsk<br>Life<span>.</span></h1>
+      <p class="intro">周末去哪儿，平时怎么过。把收藏里的明斯克景点、店铺和生活经验，整理成一份随时能翻的指南。</p>
+      <a class="jump" href="#directory">浏览收藏</a>
+    </div>
+    <figure class="hero-image">
+      <img src="./media/minsk-river.jpg" alt="斯维斯洛奇河与三一郊区的河岸建筑" fetchpriority="high" width="3264" height="1836">
+      <figcaption>斯维斯洛奇河 · 三一郊区</figcaption>
+    </figure>
+  </section>
+  <section class="directory" id="directory" aria-labelledby="directory-title">
+    <div class="directory-head">
+      <h2 id="directory-title">收藏索引</h2>
+      <label class="search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="sr">搜索笔记</span>
+        <input id="query" type="search" placeholder="搜索地点、活动或街道" autocomplete="off">
+      </label>
+    </div>
+    <div class="filters" id="filters" aria-label="按类别筛选"></div>
+    <p class="count" id="count" role="status"></p>
+    <div class="grid" id="cards"></div>
+    <p class="empty" id="empty" hidden>没有匹配结果。试试更短的地名或切回「全部」。</p>
+    <noscript>请启用 JavaScript 查看收藏索引。</noscript>
+  </section>
+</main>
+<footer class="shell footer">
+  <p>摘要来自小红书「明斯克」收藏，配图为原帖封面。营业时间、场次和价格请以场地方当天公布的信息为准。</p>
+  <p>首页照片由 Vadim Sazanovich 拍摄，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> 使用，页面展示时裁切。 <a href="https://commons.wikimedia.org/wiki/File:Minsk._A_view_of_Svislach_river.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons 原图</a></p>
+</footer>
+<template id="card-template">
+  <article class="card">
+    <div class="card-image"><img alt="" width="480" height="320" loading="lazy" decoding="async"></div>
+    <div class="card-text">
+      <p class="category"></p>
+      <h3></h3>
+      <p class="summary"></p>
+      <p class="place"></p>
+      <p class="tip" hidden></p>
+      <a class="source" target="_blank" rel="noopener noreferrer">小红书原帖</a>
+    </div>
+  </article>
+</template>
+</body>
+</html>
