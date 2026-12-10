@@ -1,6 +1,295 @@
 window.minskNotes = [
   {
     "category": "景点公园",
+    "title": "白俄罗斯国家图书馆观景台",
+    "summary": "从钻石形图书馆的屋顶往下看，能看到独立大道和东边的城区。",
+    "place": "独立大道 116 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-library.webp",
+    "activities": "观景台在 23 层，可从专用入口乘电梯上去。想看建筑内部和书籍博物馆，可以另外预约导览。露天平台受天气影响，出门前可先问开放情况。",
+    "price": "近期参观资料列观景台普通票 15 BYN、优惠票 10 BYN。包含书籍博物馆和观景台的日间导览参考价 17 BYN，须预约。",
+    "address": "просп. Независимости, 116，明斯克。地铁 Восток 站附近。",
+    "destination": "Обзорная площадка Национальной библиотеки Беларуси Минск",
+    "yandex": "https://yandex.by/maps/org/ohliadovyi_maidanchyk_natsionalnoi_biblioteky_bilorusi/136063584592/",
+    "sources": [
+      [
+        "观景票与导览价格",
+        "https://belarustur.com/national-library-minsk-observation-deck/"
+      ],
+      [
+        "观景台位置",
+        "https://yandex.by/maps/org/ohliadovyi_maidanchyk_natsionalnoi_biblioteky_bilorusi/136063584592/"
+      ],
+      [
+        "封面摄影：Agbarto（裁切）",
+        "https://commons.wikimedia.org/wiki/File:2024.04.11_National_Library_of_Belarus_Building_Minsk.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "购物与休闲",
+    "title": "科马罗夫斯基市场",
+    "summary": "逛一圈拱顶市场，看看本地人怎么买奶酪、面包、蜂蜜和当季食材。",
+    "place": "维拉·霍鲁扎娅街 8 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-komarovka.webp",
+    "activities": "先逛室内主厅，再看看室外摊位。适合买一点食材或可以带走的小吃；同类商品可以对照不同摊位的标价和计量单位。",
+    "price": "进市场免费，食材和现做食品按摊位当天报价。",
+    "address": "ул. Веры Хоружей, 8，明斯克。地铁 Площадь Якуба Коласа 站附近。",
+    "destination": "Комаровский рынок Веры Хоружей 8 Минск",
+    "yandex": "https://yandex.by/maps/org/komarivskyi_rynok/1243559017/",
+    "sources": [
+      [
+        "市场地址及营业信息",
+        "https://yandex.by/maps/org/komarivskyi_rynok/1243559017/"
+      ],
+      [
+        "市场分区与交通",
+        "https://www.tourister.ru/world/europe/belarus/city/minsk/markets/33668"
+      ],
+      [
+        "封面摄影：Eugene Zelenko（裁切）",
+        "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Kamarowski_Market_at_Night-1.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
+    "title": "十月街街头艺术",
+    "summary": "红砖厂房、墙绘和沿街咖啡馆都集中在这条短街，适合留一个下午慢慢逛。",
+    "place": "Октябрьская улица，靠近 16 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-october-street.webp",
+    "activities": "沿 Октябрьская улица 找不同年代的厂房和壁画，可从 16 号附近开始步行。沿街展览、酒吧和临时活动各有自己的开放时间。",
+    "price": "沿街看外墙和壁画免费，店内餐饮和活动单独收费。",
+    "address": "ул. Октябрьская，明斯克。地图按钮指向街头壁画附近。",
+    "destination": "Стена граффити Октябрьская улица Минск",
+    "yandex": "https://yandex.by/maps/org/stena_graffiti/76875993114/",
+    "sources": [
+      [
+        "街区与工业建筑导览",
+        "https://bestbelarus.by/objects/all/oktyabrskaya-dostoprimechatelnosti/"
+      ],
+      [
+        "壁画地图",
+        "https://yandex.by/maps/org/stena_graffiti/76875993114/"
+      ],
+      [
+        "封面摄影：Eugene Zelenko（裁切）",
+        "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-October_Street_15-31.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "演出博物馆",
+    "title": "白俄罗斯国家美术馆",
+    "summary": "市中心的室内去处，可以看常设艺术收藏，再按当天展单挑一场临展。",
+    "place": "访客入口，卡尔·马克思街 24 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-art-museum.webp",
+    "activities": "常设展和一号展馆可分别买票，也有联票。常设展目前经卡尔·马克思街 24 号入口进入，别按旧主楼立面找门。",
+    "price": "近期参观资料列常设展 15 BYN、一号展馆 10 BYN、两馆联票 20 BYN。临展和语音导览另计。",
+    "address": "ул. Карла Маркса, 24，明斯克。常设展馆址为 ул. Ленина, 20А。",
+    "destination": "Национальный художественный музей Карла Маркса 24 Минск",
+    "yandex": "https://yandex.by/maps/org/natsionalny_khudozhestvenny_muzey/116256766147/",
+    "sources": [
+      [
+        "参观入口和展馆票价",
+        "https://belarustur.com/national-art-museum-minsk-guide/"
+      ],
+      [
+        "访客入口地图",
+        "https://yandex.by/maps/org/natsionalny_khudozhestvenny_muzey/116256766147/"
+      ],
+      [
+        "封面摄影：Paju（裁切）",
+        "https://commons.wikimedia.org/wiki/File:NAM_RB_-_National_Art_Museum_Ul._Lenina_20_Minsk.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "明斯克周边",
+    "title": "杜杜特基露天手工艺博物馆",
+    "summary": "适合半天到一天的郊游，可以逛老式风车、手工艺作坊和乡村院落。",
+    "place": "普霍维奇区，新波尔耶乡 1А",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-dudutki.webp",
+    "activities": "看作坊具体开放时间，再决定自行参观还是跟导览。部分导览含试吃；如果是为了看风车，先确认所选路线是否带队前往。",
+    "price": "近期参观资料列成人自行参观 30 BYN、学生儿童票 15 BYN（适用在校中小学生），拼团讲解参考 37 BYN。出发前核对所选场次。",
+    "address": "Минская область, Пуховичский район, Новопольский сельсовет, 1А。",
+    "destination": "Музейный комплекс Дудутки 1А",
+    "yandex": "https://yandex.by/maps/org/muzeyny_kompleks_starinnykh_narodnykh_remesel_i_tekhnologiy_dudutki/1148553172/",
+    "sources": [
+      [
+        "博物馆预约入口",
+        "https://dudutki.taplink.ws/"
+      ],
+      [
+        "门票与导览参考",
+        "https://belarustur.com/dudutki-museum-visitor-guide/"
+      ],
+      [
+        "封面摄影：Aschroet（裁切）",
+        "https://commons.wikimedia.org/wiki/File:Windmill_Dudutki_08.jpg"
+      ],
+      [
+        "封面许可 · CC0 1.0",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
+    "title": "明斯克中央植物园",
+    "summary": "在市区看湖边植物、花园和热带温室。户外花期会变，温室适合天气不好时逛。",
+    "place": "苏尔加诺夫街 2В",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-botanic.webp",
+    "activities": "从游客入口进园，先看当季花区，再沿步道走到湖边。想看温室可先确认当天闭馆时间。导航指向园区，打车时最好说明想去哪个入口。",
+    "price": "近期参观资料列成人 15 BYN、优惠票 8 BYN，普通门票包含展览温室。节庆活动价格可能另计。",
+    "address": "ул. Сурганова, 2В，明斯克。该地址是苏尔加诺夫街一侧入口。",
+    "destination": "Центральный ботанический сад Сурганова 2В Минск",
+    "yandex": "https://yandex.by/maps/org/tsentralnyi_botanichnyi_sad_akademii_nauk_respubliky_bilorus/1118304642/",
+    "sources": [
+      [
+        "游客入口、温室和票价",
+        "https://belarustur.com/minsk-botanical-garden-guide/"
+      ],
+      [
+        "植物园介绍",
+        "https://hellominsk.by/attraction/botanical-garden"
+      ],
+      [
+        "封面摄影：Александр Куприянчик（裁切）",
+        "https://commons.wikimedia.org/wiki/File:Minsk_Botanical_Garden.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
+    "title": "洛希察庄园公园",
+    "summary": "适合散步和拍照的庄园公园，有老树、林间步道和保留下来的庄园建筑。",
+    "place": "奇热夫斯基巷 10 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-loshitsa.webp",
+    "activities": "可以先在公园散步，再决定是否入内参观庄园馆。室内展览和户外步道开放安排不同，专程看展前先查当日开放情况。",
+    "price": "公园户外散步免费。庄园博物馆单独售票，地图商家信息列 3–20 BYN，按展览与票种确认。",
+    "address": "пр. Чижевских, 10，明斯克。导航指向庄园博物馆。",
+    "destination": "Музей Лошицкая усадьба Минск",
+    "yandex": "https://yandex.by/maps/org/muzey_loshitskaya_usadba/68942779547/",
+    "sources": [
+      [
+        "公园介绍与交通",
+        "https://hellominsk.by/attraction/loshitsa-park"
+      ],
+      [
+        "庄园博物馆地址及票价",
+        "https://yandex.by/maps/org/muzey_loshitskaya_usadba/68942779547/"
+      ],
+      [
+        "封面摄影：Dina Panayotis（裁切）",
+        "https://commons.wikimedia.org/wiki/File:2025.09.18_Loshitsky_Park%2C_Minsk.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
+    "title": "明斯克之门",
+    "summary": "火车站对面的两座塔楼，是下车之后就能顺路拍到的地标。",
+    "place": "站前广场",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/minsk-gates.webp",
+    "activities": "在火车站正对面的公共步行区域可以把两座塔楼拍进同一画面。再走近看钟楼和立面细节，也可以傍晚沿广场走一圈。",
+    "price": "在站前广场看建筑外观免费。",
+    "address": "Привокзальная площадь，明斯克中央火车站对面。",
+    "destination": "Ворота Минска Привокзальная площадь Минск",
+    "yandex": "",
+    "sources": [
+      [
+        "站前广场与地标介绍",
+        "https://hellominsk.by/attraction/minsk-gates"
+      ],
+      [
+        "照片来源",
+        "https://www.pexels.com/photo/gates-of-minsk-in-belarus-20047176/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "购物与休闲",
+    "title": "明斯克 GUM 国营百货",
+    "summary": "独立大道上的老百货，能顺路看看本地品牌、服饰和日用品。",
+    "place": "独立大道 21 号",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/guide-gum.webp",
+    "activities": "除了逛柜台，可以留意临街的老建筑立面和大厅。商场就在市中心，适合和附近的广场或美术馆安排在同一个下午。",
+    "price": "入内逛店免费，商品依当日价签。",
+    "address": "просп. Независимости, 21，明斯克。",
+    "destination": "ГУМ проспект Независимости 21 Минск",
+    "yandex": "https://yandex.by/maps/org/gum_minsk/38689381469/",
+    "sources": [
+      [
+        "百货部门及地址",
+        "https://minsk-city.by/companies/gum"
+      ],
+      [
+        "营业与导航",
+        "https://yandex.by/maps/org/gum_minsk/38689381469/"
+      ],
+      [
+        "封面摄影：Homoatrox（裁切）",
+        "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg"
+      ],
+      [
+        "封面许可 · CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
     "title": "高尔基公园摩天轮",
     "summary": "从园内售票亭买项目票，再按入口类型排队。原帖以摩天轮为例，附有售票亭和指示牌照片。",
     "place": "高尔基公园",
