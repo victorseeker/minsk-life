@@ -468,56 +468,6 @@ window.minskNotes = [
   },
   {
     "category": "交通与生活",
-    "title": "在明斯克找房",
-    "summary": "一位留学生从找房、看房到谈合同和办理落地登记的经验，详细清单在原帖配图。",
-    "place": "明斯克",
-    "tip": "租房与登记要求请按自己的情况向房东和当地主管机构核实。",
-    "originalTitle": "‼️明斯克租房超全攻略 | 含泪踩坑版",
-    "image": "",
-    "activities": "把交通、租金、押金和水电分别列在看房清单上。签约前可向房东核对房屋情况、费用分摊和登记安排。",
-    "price": "租金、押金和中介费按房源单独确认。",
-    "address": "全市租房指南，没有单一目的地。",
-    "destination": "",
-    "sources": [
-      [
-        "明斯克租房房源",
-        "https://realt.by/rent/flat-for-long/"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6a722be80000000008013e04"
-    ]
-  },
-  {
-    "category": "交通与生活",
-    "title": "Galileo 商场的 VFS 指路",
-    "summary": "原帖附路线图。作者从 Galileo 商场乘电梯到六层，经室外停车平台走到附楼。",
-    "place": "Galileo 商场",
-    "tip": "签证中心入口、开放时间和预约要求以 VFS 官网为准。",
-    "originalTitle": "明斯克申根｜签证中心怎么走？（附开放时间",
-    "image": "./media/place-2.webp",
-    "activities": "办理波兰签证可按 VFS 的 Galileo 路线图，乘电梯到六层后沿停车平台走向附楼。其他国家的申请点、预约和入口可能不同。",
-    "price": "费用按签证类别和服务项目查询 VFS，不设统一报价。",
-    "address": "Galileo 商场，ул. Бобруйская, 6，明斯克",
-    "destination": "Galileo shopping mall Bobruyskaya 6 Minsk",
-    "sources": [
-      [
-        "VFS 波兰签证中心",
-        "https://visa.vfsglobal.by/blr/pl/pol/Minsk.html"
-      ],
-      [
-        "VFS 商场步行路线",
-        "https://assets.ctfassets.net/xxg4p8gt3sg6/6d6vkJvm2QHUT14awUnur6/af5d93808636b509a72459c746a83772/How_to_reach_Minsk_Poland_VAC_-_EN.pdf"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6904eb910000000007033e1e"
-    ]
-  },
-  {
-    "category": "交通与生活",
     "title": "明斯克地铁入门",
     "summary": "认地铁入口的 M 标识，用线路颜色和数字找换乘站。原帖图解单次票、月卡和闸机使用。",
     "place": "明斯克地铁",
