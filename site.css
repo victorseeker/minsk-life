@@ -25,11 +25,9 @@ button { cursor: pointer; }
 .hero { display: grid; grid-template-columns: minmax(275px, .82fr) minmax(0, 1.4fr); min-height: 495px; margin-top: 33px; background: var(--forest); border-radius: 17px; overflow: hidden; }
 .hero-copy { position: relative; padding: clamp(26px,4.6vw,60px); color: #fbfff4; align-self: center; }
 .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(4.75rem, 8.7vw, 8.6rem); font-weight: 400; letter-spacing: -.087em; line-height: .83; }
+.hero h1 span { display: block; }
 .hero-image { position: relative; min-width: 0; margin: 0; }
 .hero-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.hero-image figcaption { position: absolute; right: 14px; bottom: 14px; background: #17261ded; color: #fff; border-radius: 4px; font-size: .83rem; padding: 5px 9px; }
-.hero-image summary { cursor: pointer; }
-.hero-image figcaption a { text-decoration: underline; text-underline-offset: 2px; }
 .directory { padding-block: 68px 55px; scroll-margin-top: 18px; }
 .search { display: flex; align-items: center; gap: 12px; width: min(100%, 340px); margin-inline-start: auto; padding-inline: 15px; min-height: 47px; border: 1px solid #aebaac; border-radius: 7px; background: var(--paper); }
 .search:focus-within { outline: 2px solid #677d60; outline-offset: 2px; }
@@ -83,7 +81,8 @@ button { cursor: pointer; }
   .shell { width: calc(100% - 28px); }
   .hero { min-height: auto; grid-template-columns: 1fr; margin-top: 15px; }
   .hero-copy { padding: 23px; }
-  .hero h1 { font-size: clamp(4.1rem,16vw,6rem); }
+  .hero h1 { font-size: clamp(2.75rem, 12.5vw, 4.5rem); white-space: nowrap; }
+  .hero h1 span { display: inline; }
   .hero-image { min-height: 215px; }
   .directory { padding-top: 43px; }
   .search { width: 100%; }
