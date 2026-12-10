@@ -30,6 +30,8 @@ button { cursor: pointer; }
 .hero-image { position: relative; min-width: 0; margin: 0; }
 .hero-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-image figcaption { position: absolute; right: 14px; bottom: 14px; background: #17261ded; color: #fff; border-radius: 4px; font-size: .83rem; padding: 5px 9px; }
+.hero-image summary { cursor: pointer; }
+.hero-image figcaption a { text-decoration: underline; text-underline-offset: 2px; }
 .directory { padding-block: 68px 55px; scroll-margin-top: 18px; }
 .search { display: flex; align-items: center; gap: 12px; width: min(100%, 340px); margin-inline-start: auto; padding-inline: 15px; min-height: 47px; border: 1px solid #aebaac; border-radius: 7px; background: var(--paper); }
 .search:focus-within { outline: 2px solid #677d60; outline-offset: 2px; }
@@ -54,9 +56,7 @@ button { cursor: pointer; }
 .source { align-self: flex-start; margin-top: auto; padding-top: 14px; color: #314e33; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; font-size: .875rem; }
 .source:hover { color: #172a1a; }
 .empty { padding-block: 36px; color: var(--muted); }
-.footer { padding-block: 21px 35px; border-top: 1px solid var(--stroke); color: var(--muted); font-size: .85rem; }
-.footer p + p { margin-top: 8px; }
-.footer a { text-decoration: underline; text-underline-offset: 3px; }
+.footer { padding-block: 21px 35px; border-top: 1px solid var(--stroke); color: var(--muted); font-size: .85rem; text-align: center; }
 @media (max-width: 900px) {
   .shell { width: calc(100% - 40px); }
   .hero { min-height: 410px; }
