@@ -6,17 +6,15 @@
 <meta name="theme-color" content="#edf1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life · 明斯克生活指南</title>
-<link rel="stylesheet" href="./site.css?v=2">
-<script src="./notes.js" defer></script>
-<script src="./site.js" defer></script>
+<link rel="stylesheet" href="./site.css?v=3">
+<script src="./notes.js?v=3" defer></script>
+<script src="./site.js?v=3" defer></script>
 </head>
 <body>
 <main class="shell">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <h1 id="hero-title">Minsk<br>Life</h1>
-      <p class="intro">周末去哪儿，平时怎么过。把收藏里的明斯克景点、店铺和生活经验，整理成一份随时能翻的指南。</p>
-      <a class="jump" href="#directory">浏览收藏</a>
     </div>
     <figure class="hero-image">
       <img src="./media/minsk-river.jpg" alt="斯维斯洛奇河与三一郊区的河岸建筑" fetchpriority="high" width="3264" height="1836">
@@ -44,6 +42,29 @@
 <footer class="shell footer">
   <p>Made with love by Victor</p>
 </footer>
+<dialog class="note-dialog" id="note-detail" aria-labelledby="note-title">
+  <form method="dialog" class="note-dismiss">
+    <button type="submit" aria-label="关闭详情" autofocus>×</button>
+  </form>
+  <article>
+    <div class="note-cover" hidden><img alt=""></div>
+    <div class="note-body">
+      <p class="category" id="note-category"></p>
+      <h2 id="note-title"></h2>
+      <p class="note-lead" id="note-summary"></p>
+      <h3>怎么玩</h3>
+      <p id="note-activities"></p>
+      <h3>价格</h3>
+      <p id="note-price"></p>
+      <h3>地点</h3>
+      <p id="note-address"></p>
+      <div class="map-links" id="note-maps"></div>
+      <p class="note-tip" id="note-tip" hidden></p>
+      <h3>参考来源</h3>
+      <ul class="note-sources" id="note-sources"></ul>
+    </div>
+  </article>
+</dialog>
 <template id="card-template">
   <article class="card">
     <div class="card-image"><img alt="" width="480" height="320" loading="lazy" decoding="async"></div>
@@ -52,8 +73,7 @@
       <h3></h3>
       <p class="summary"></p>
       <p class="place"></p>
-      <p class="tip" hidden></p>
-      <a class="source" target="_blank" rel="noopener noreferrer">小红书原帖</a>
+      <button class="card-open" type="button" aria-haspopup="dialog">查看详情 <span aria-hidden="true">↗</span></button>
     </div>
   </article>
 </template>
