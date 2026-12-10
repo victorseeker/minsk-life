@@ -23,7 +23,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "咖啡店铺",
+    "category": "演出博物馆",
     "title": "The Cat Museum 猫咪博物馆",
     "summary": "在粉色建筑三层，原帖介绍与猫互动和画画的空间，也提醒尊重猫咪的距离感。",
     "place": "Internatsionalnaya 街 23 号",
@@ -104,7 +104,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "咖啡店铺",
+    "category": "购物与休闲",
     "title": "Outleto 折扣商场",
     "summary": "作者逛了服饰折扣店和商场里的手拉手超市，原帖配图有实拍商品和价签。地址来自作者在评论区的回复。",
     "place": "Zhukava Avenue, 44",
@@ -301,7 +301,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "咖啡店铺",
+    "category": "购物与休闲",
     "title": "Misuli 中式按摩馆",
     "summary": "原帖探访了一家提供推拿和精油按摩的沙龙，提到有双人房，入口和二楼路线见原帖地图。",
     "place": "Misuli",
