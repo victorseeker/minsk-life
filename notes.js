@@ -1879,33 +1879,259 @@ window.minskNotes = [
   },
   {
     "category": "餐饮夜生活",
-    "title": "明斯克成人夜生活收藏",
-    "summary": "原帖汇集几家成人夜生活场地，介绍所在街区和营业形式，供有需要的人按原出处了解。",
-    "place": "明斯克 · 18+",
-    "tip": "具体场地信息和年龄限制请核实。",
+    "title": "Pin-Code 成人演出俱乐部（18+）",
+    "summary": "胜利者大街 49 号的夜间演出场地，内设舞台、酒吧和座位区。",
+    "place": "просп. Победителей, 49",
+    "tip": "",
     "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
-    "image": "./media/place-18.webp",
-    "activities": "成年访客可按场地当晚公告核对演出形式、预约或入场条件。原帖涉及胜利者大街、普希金大街、Zybitskaya 街等多个区域。",
-    "price": "未核实统一入场费。订位、门票和最低消费以各店当晚报价为准。",
-    "address": "明斯克多处场地，没有单一目的地。",
-    "destination": "",
+    "image": "./media/nightlife-pin-code.webp",
+    "activities": "官网列晚上 22:00 开门。想坐下来观看演出，可以提前问当晚的节目、入场要求和座位费用。",
+    "price": "Zabava 目录列提前预约观看演出 50 BYN。酒水和订桌另计，出发前向场地方确认。",
+    "address": "просп. Победителей, 49，明斯克",
+    "destination": "Pin-Code, просп. Победителей, 49, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/1285882639/",
     "sources": [
       [
-        "明斯克夜生活场馆目录",
-        "https://kramba.by/mesta/minsk/nochnye-kluby"
+        "俱乐部官网与营业时间",
+        "https://pin-code.by/"
+      ],
+      [
+        "公开参考价",
+        "https://zabava.by/pincode"
+      ],
+      [
+        "封面：俱乐部吧台",
+        "https://yandex.com/maps/org/pin_code/1285882639/"
       ]
     ],
-    "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
     ],
     "gallery": [
       {
-        "image": "./media/gallery/28-note-18-3.webp",
-        "description": "原帖收录的一处夜间娱乐场所内景",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+        "image": "./media/nightlife-pin-code-detail.webp",
+        "description": "俱乐部舞台与座位区",
+        "credit": "场地实景照片",
+        "source": "https://zabava.by/pincode"
       }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Laguna 成人演出俱乐部（18+）",
+    "summary": "普希金大街上的成人夜间演出场地，靠近 Пушкинская 地铁站。",
+    "place": "просп. Пушкина, 39，3 层",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-laguna.webp",
+    "activities": "地图标在普希金大街 39 号三层。可以在吧台或舞台附近的座位看演出，订桌前先确认开场时间。",
+    "price": "官网列入场 40 BYN，Relax.by 的场地资料也列同价。酒水另计。",
+    "address": "просп. Пушкина, 39，3 层，明斯克",
+    "destination": "Лагуна, просп. Пушкина, 39, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/1046604881/",
+    "sources": [
+      [
+        "俱乐部官网价目",
+        "https://laguna-strip.by/index-3.html"
+      ],
+      [
+        "场地资料与门票",
+        "https://clublaguna.relax.by/"
+      ],
+      [
+        "封面：俱乐部室内座位",
+        "https://zastol.by/catalog/clublaguna"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/nightlife-laguna-detail.webp",
+        "description": "舞台和座位区",
+        "credit": "场地实景照片",
+        "source": "https://zastol.by/catalog/clublaguna"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Hot Coffee House 成人演出俱乐部（18+）",
+    "summary": "在 Planeta 酒店三层的酒吧与夜间演出场地。",
+    "place": "просп. Победителей, 31，Planeta 酒店 3 层",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-hot-coffee.webp",
+    "activities": "从胜利者大街 31 号进入 Planeta 酒店后上三层。店方资料列演出从 22:00 开始，可以提前确认是否需要订位。",
+    "price": "地图酒水参考为啤酒 10 BYN。公开资料未列现行统一门票，请向场地确认入场费用。",
+    "address": "просп. Победителей, 31，Planeta 酒店 3 层，明斯克",
+    "destination": "Hot Coffee House, просп. Победителей, 31, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/1710237403/",
+    "sources": [
+      [
+        "馆址与节目时间",
+        "https://hotcoffeehouse.by/contact.html"
+      ],
+      [
+        "地图酒水参考",
+        "https://yandex.by/maps/org/hot_coffee_house/1710237403/"
+      ],
+      [
+        "封面：俱乐部门口",
+        "https://yandex.com/maps/org/hot_coffee_house/1710237403/"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/nightlife-hot-coffee-detail.webp",
+        "description": "俱乐部所在的 Planeta 酒店",
+        "credit": "场地实景照片",
+        "source": "https://yandex.com/maps/org/hot_coffee_house/1710237403/"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Gentlemen’s House 成人演出俱乐部（18+）",
+    "summary": "在上城 Zybitskaya 街 9 号，设有酒吧、舞台和座位区。",
+    "place": "ул. Зыбицкая, 9",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-gentlemens.webp",
+    "activities": "从 Nemiga 地铁站可步行过去。官网列晚上 21:30 开门，地图也有略晚时段的记录。到店前可以问当晚的开场时间和订桌条件。",
+    "price": "俱乐部官网公开了订位方式，门票和最低消费需向场地方询价。",
+    "address": "ул. Зыбицкая, 9，明斯克",
+    "destination": "Gentlemen’s House, ул. Зыбицкая, 9, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/194492765048/",
+    "sources": [
+      [
+        "俱乐部官网",
+        "https://stripbar.by/"
+      ],
+      [
+        "地图地址与入口",
+        "https://yandex.by/maps/org/gentlemen_s_house/194492765048/panorama/"
+      ],
+      [
+        "封面：俱乐部室内座位",
+        "https://zabava.by/ghouse"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/nightlife-gentlemens-detail.webp",
+        "description": "俱乐部临街入口",
+        "credit": "场地实景照片",
+        "source": "https://zabava.by/ghouse"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Lollipop 成人演出俱乐部（18+）",
+    "summary": "米亚斯尼科瓦街 25 号五层的夜间演出场地。",
+    "place": "ул. Мясникова, 25，5 层",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-lollipop.webp",
+    "activities": "地图与场地目录均列 22:00 开门。想找入口可以先认准米亚斯尼科瓦街 25 号，到楼内再按五层指示走。多人同行可提前问座位和当晚节目。",
+    "price": "Relax.by 价目将入场和订位押金列为询价项目，出发前可请店家确认金额。",
+    "address": "ул. Мясникова, 25，5 层，明斯克",
+    "destination": "Lollipop, ул. Мясникова, 25, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/61592190451/",
+    "sources": [
+      [
+        "场地与报价项目",
+        "https://lollipop.relax.by/"
+      ],
+      [
+        "地图地址与楼层",
+        "https://yandex.com/maps/org/lollipop/61592190451/"
+      ],
+      [
+        "封面：俱乐部舞台实景",
+        "https://yandex.com/maps/org/lollipop/61592190451/"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Zodiac Bar 星座酒吧",
+    "summary": "Zybitskaya 街 6 号的鸡尾酒吧，有吧台、舞池和 DJ 活动。",
+    "place": "ул. Зыбицкая, 6，1 层 21 号",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-zodiac.webp",
+    "activities": "适合上城散步后坐下来喝一杯。酒单有以星座命名的鸡尾酒，也可以点小食。想看演出或参加卡拉 OK，先查当晚安排。",
+    "price": "Relax.by 菜单列薯条 15 BYN、鸡肉凯撒 20 BYN。鸡尾酒价格以当晚酒单为准。",
+    "address": "ул. Зыбицкая, 6，1 层 21 号，明斯克",
+    "destination": "Zodiac Bar, ул. Зыбицкая, 6, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/23525607334/",
+    "sources": [
+      [
+        "场地菜单",
+        "https://zodiac-bar.relax.by/"
+      ],
+      [
+        "地址与营业安排",
+        "https://yandex.by/maps/org/zodiac_bar/23525607334/"
+      ],
+      [
+        "封面：酒吧临街招牌",
+        "https://yandex.com/maps/org/zodiac_bar/23525607334/"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/nightlife-zodiac-detail.webp",
+        "description": "夜间酒吧入口",
+        "credit": "场地实景照片",
+        "source": "https://partylive.by/zodiacbarminsk"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Bla Bla Bar 酒吧",
+    "summary": "Zybitskaya 街 2 号的酒吧，有鸡尾酒、餐点和夜间节目。",
+    "place": "ул. Зыбицкая, 2，1 层",
+    "tip": "",
+    "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+    "image": "./media/nightlife-bla-bla.webp",
+    "activities": "在 Nemiga 和上城一带散步时可以顺路到这里。暖季有露台，想看现场节目可以先向场地方确认时段。同一门牌下还有其他店，到楼下认准招牌。",
+    "price": "Relax.by 菜单列薯条 20 BYN、鸡肉凯撒 30 BYN。夜场消费与酒水按当日菜单确认。",
+    "address": "ул. Зыбицкая, 2，1 层，明斯克",
+    "destination": "Bla Bla Bar, ул. Зыбицкая, 2, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/157/minsk/house/Zk4YcwFgSUUAQFtpfXVxdHRhYw%3D%3D/",
+    "sources": [
+      [
+        "场地资料与菜单",
+        "https://blablaminsk.relax.by/"
+      ],
+      [
+        "营业与门牌地址",
+        "https://zastol.by/catalog/blablaminsk"
+      ],
+      [
+        "封面：酒吧入口",
+        "https://partylive.by/blablaminsk"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
     ]
   },
   {

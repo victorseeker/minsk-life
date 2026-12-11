@@ -571,9 +571,96 @@ window.minskMapPlaces = {
       ]
     },
     {
-      "id": "nightlife-guide",
-      "title": "明斯克成人夜生活收藏",
-      "points": []
+      "id": "nightlife-pin-code",
+      "title": "Pin-Code 成人演出俱乐部（18+）",
+      "points": [
+        {
+          "coordinates": [
+            53.917186,
+            27.532546
+          ],
+          "source": "https://yandex.com/maps/org/1285882639/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-laguna",
+      "title": "Laguna 成人演出俱乐部（18+）",
+      "points": [
+        {
+          "coordinates": [
+            53.907739,
+            27.49422
+          ],
+          "source": "https://yandex.com/maps/org/1046604881/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-hot-coffee",
+      "title": "Hot Coffee House 成人演出俱乐部（18+）",
+      "points": [
+        {
+          "coordinates": [
+            53.912671,
+            27.538444
+          ],
+          "source": "https://yandex.com/maps/org/1710237403/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-gentlemens",
+      "title": "Gentlemen’s House 成人演出俱乐部（18+）",
+      "points": [
+        {
+          "coordinates": [
+            53.905344,
+            27.558939
+          ],
+          "source": "https://yandex.com/maps/org/194492765048/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-lollipop",
+      "title": "Lollipop 成人演出俱乐部（18+）",
+      "points": [
+        {
+          "coordinates": [
+            53.898762,
+            27.545072
+          ],
+          "source": "https://yandex.com/maps/org/61592190451/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-zodiac",
+      "title": "Zodiac Bar 星座酒吧",
+      "points": [
+        {
+          "coordinates": [
+            53.906512,
+            27.557464
+          ],
+          "source": "https://yandex.com/maps/org/23525607334/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-bla-bla",
+      "title": "Bla Bla Bar 酒吧",
+      "points": [
+        {
+          "coordinates": [
+            53.905828,
+            27.560007
+          ],
+          "source": "https://yandex.by/maps/157/minsk/house/Zk4YcwFgSUUAQFtpfXVxdHRhYw%3D%3D/",
+          "hint": "标记为酒吧所在楼宇。到达后认准 Bla Bla Bar 招牌。"
+        }
+      ]
     },
     {
       "id": "kayak",
@@ -795,6 +882,42 @@ window.minskMapPlaces = {
             "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
             "license": "CC BY-SA 3.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nightlife-guide",
+      "title": "明斯克成人夜生活收藏",
+      "points": [],
+      "note": {
+        "category": "餐饮夜生活",
+        "title": "明斯克成人夜生活收藏",
+        "summary": "原收藏已拆成七张场地卡片。各场地的地址、价格来源和导航请看对应卡片。",
+        "place": "明斯克 · 18+",
+        "tip": "具体场地信息和年龄限制请核实。",
+        "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
+        "image": "./media/place-18.webp",
+        "activities": "收藏里的五家成人演出俱乐部和两家酒吧已经可以分别查看。",
+        "price": "未核实统一入场费。订位、门票和最低消费以各店当晚报价为准。",
+        "address": "明斯克多处场地，没有单一目的地。",
+        "destination": "",
+        "sources": [
+          [
+            "明斯克夜生活场馆目录",
+            "https://kramba.by/mesta/minsk/nochnye-kluby"
+          ]
+        ],
+        "yandex": "",
+        "originals": [
+          "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+        ],
+        "gallery": [
+          {
+            "image": "./media/gallery/28-note-18-3.webp",
+            "description": "原帖收录的一处夜间娱乐场所内景",
+            "credit": "小红书原帖照片",
+            "source": "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
           }
         ]
       }
