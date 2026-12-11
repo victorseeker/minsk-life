@@ -469,21 +469,6 @@ window.minskMapPlaces = {
       ]
     },
     {
-      "id": "night-train",
-      "title": "明斯克到莫斯科的夜火车",
-      "points": [
-        {
-          "coordinates": [
-            53.891029,
-            27.550963
-          ],
-          "label": "明斯克中央火车站",
-          "hint": "夜火车从这里出发；抵达站和检票口请查看车票。",
-          "source": "https://yandex.com/maps/org/1282138002/"
-        }
-      ]
-    },
-    {
       "id": "katay",
       "title": "森林越野 ATV · Katay.by",
       "points": [

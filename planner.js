@@ -30,8 +30,7 @@
     outdoors: { label: '公园与自然', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
     activity: { label: '运动体验', path: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>' },
     wellness: { label: '按摩与放松', path: '<path d="M12 20c-4 0-8-3-8-8 4 0 7 2 8 6 1-4 4-6 8-6 0 5-4 8-8 8Zm0-2c-3-3-3-7 0-11 3 4 3 8 0 11Z"/>' },
-    shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' },
-    transport: { label: '交通', path: '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14m-7-8v8M8 18l-2 3m10-3 2 3m-9-6h.01m6 0h.01"/>' }
+    shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' }
   };
   const categoryTypes = {
     '咖啡与烘焙': 'coffee',
@@ -41,8 +40,7 @@
     '游乐体验': 'amusement',
     '演出博物馆': 'museum',
     '运动体验': 'activity',
-    '购物与休闲': 'shopping',
-    '交通与生活': 'transport'
+    '购物与休闲': 'shopping'
   };
   const venueTypes = {
     bardot: 'bar',

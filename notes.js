@@ -1552,47 +1552,6 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "交通与生活",
-    "title": "明斯克到莫斯科的夜火车",
-    "summary": "作者从明斯克中央火车站搭卧铺到莫斯科白俄罗斯站，分享了买票、看站台和乘车环境的经历。",
-    "place": "明斯克中央火车站",
-    "tip": "行程记录为 2026 年 5 月。跨境与入境条件须以官方规定为准。",
-    "originalTitle": "2026.5.18 亲测白俄火车去俄罗斯✅",
-    "image": "./media/place-0.webp",
-    "activities": "从中央站搭夜间卧铺，按票面核对车次、日期和到站名称，到站后看电子屏确认站台。原帖抵达的是莫斯科白俄罗斯站。",
-    "price": "车费随日期、铺位和车次变化，按出行日查询售票系统。",
-    "address": "明斯克中央火车站，Привокзальная площадь, 3",
-    "destination": "Minsk-Passazhirsky railway station, Minsk",
-    "sources": [
-      [
-        "白俄罗斯铁路售票",
-        "https://pass.rw.by/ru/"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6a1807d800000000060375c3"
-    ],
-    "gallery": [
-      {
-        "image": "./media/gallery/15-commons-10.webp",
-        "description": "明斯克中央火车站候车大厅",
-        "credit": "摄影：Hanna Zelenko",
-        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-New_Railway_Station-Inside-3.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "image": "./media/gallery/15-commons-0.webp",
-        "description": "明斯克中央火车站外观",
-        "credit": "摄影：d.Traktorov",
-        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA,_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_-_panoramio.jpg",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      }
-    ]
-  },
-  {
     "category": "运动体验",
     "title": "森林越野 ATV · Katay.by",
     "summary": "朋友结伴的林地越野体验，雨后泥泞是原帖的主要印象。建议先向场地确认预约、装备和证件要求。",

@@ -98,7 +98,6 @@
 .map-type-activity { --marker-color: #925016; }
 .map-type-wellness { --marker-color: #63537d; }
 .map-type-shopping { --marker-color: #9b3a61; }
-.map-type-transport { --marker-color: #475b70; }
 .map-pin {
   display: grid;
   place-items: center;
