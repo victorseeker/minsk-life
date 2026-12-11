@@ -37,7 +37,7 @@
     museum: { label: '博物馆', path: '<path d="m3 9 9-5 9 5H3Zm1 11h16M6 18v-6m6 6v-6m6 6v-6"/>' },
     bar: { label: '酒吧与夜店', path: '<path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8m1-15 2-3"/>' },
     outdoors: { label: '景点与公园', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
-    activity: { label: '运动体验', path: '<path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z"/>' },
+    activity: { label: '运动体验', path: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>' },
     shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' },
     transport: { label: '交通', path: '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14m-7-8v8M8 18l-2 3m10-3 2 3m-9-6h.01m6 0h.01"/>' }
   };
