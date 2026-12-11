@@ -3174,7 +3174,10 @@ window.minskNotes = [
         "封面 · 门诊楼外观",
         "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "公开目录列为周一至周五 07:30–20:00，周六 09:00–15:00。预约前请电话确认。",
+    "entrance": "苏尔加诺夫街 45 号 4 栋，从学生门诊楼正门进入。",
+    "visitInfoCheckedOn": "2026-12-11"
   },
   {
     "category": "生活服务",
@@ -3217,7 +3220,10 @@ window.minskNotes = [
         "封面 · 3 号内科楼入口",
         "https://yandex.by/maps/org/gorodskaya_klinicheskaya_bolnitsa_1_terapevticheskiy_korpus/189164763406/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "接诊时间按科室及预约安排，请提前确认。",
+    "entrance": "院区有多个入口，地图标记指向 3 号内科楼。",
+    "visitInfoCheckedOn": "2026-12-11"
   },
   {
     "category": "生活服务",
@@ -3243,7 +3249,10 @@ window.minskNotes = [
         "封面 · 独立大道药店门面",
         "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "24 小时营业（地图公开信息）。",
+    "entrance": "独立大道 87 号，沿街门面，4Н 室。",
+    "visitInfoCheckedOn": "2026-12-11"
   },
   {
     "category": "生活服务",
@@ -3278,7 +3287,10 @@ window.minskNotes = [
         "封面 · 药店所在的商业楼",
         "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "每天 10:00–21:00（地图公开信息）。",
+    "entrance": "苏尔加诺夫街 57Б 商业楼内。",
+    "visitInfoCheckedOn": "2026-12-11"
   },
   {
     "category": "生活服务",
@@ -3325,7 +3337,10 @@ window.minskNotes = [
         "封面 · 区警察局入口",
         "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "非紧急接待时段请查看区政府公布的安排。",
+    "entrance": "别洛莫尔斯卡娅街 10 号警察局大楼。",
+    "visitInfoCheckedOn": "2026-12-11"
   },
   {
     "category": "生活服务",
@@ -3340,7 +3355,12 @@ window.minskNotes = [
     "address": "ул. Якуба Коласа, 31，明斯克",
     "destination": "Белпочта № 220013, ул. Якуба Коласа, 31, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/org/belpochta_220013/1089659360/",
-    "phones": [],
+    "phones": [
+      [
+        "邮局电话 +375 17 292-11-25",
+        "+375172921125"
+      ]
+    ],
     "originals": [],
     "sources": [
       [
@@ -3355,6 +3375,9 @@ window.minskNotes = [
         "封面 · 邮局入口",
         "https://yandex.by/maps/org/belpochta_220013/1089659360/gallery/"
       ]
-    ]
+    ],
+    "openingHours": "周一至周五 09:00–20:00，周六 09:00–18:00。",
+    "entrance": "雅库布·科拉斯街 31 号，一楼邮局入口。",
+    "visitInfoCheckedOn": "2026-12-11"
   }
 ];

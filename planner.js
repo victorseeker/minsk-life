@@ -1,6 +1,5 @@
 (() => {
-  const { campus, entries } = window.minskMapPlaces;
-  const notesByTitle = new Map([...notes, campus.note].map(note => [note.title, note]));
+  const { campus, entries } = mapData;
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
   const campusPlace = places.find(place => place.id === campus.id);
   const mapElement = document.querySelector('#places-map');
@@ -172,14 +171,6 @@
     return (meters / 1000).toLocaleString('zh-CN', { maximumFractionDigits: 1 }) + ' 公里';
   }
 
-  function routeTime(seconds) {
-    const minutes = Math.max(1, Math.round(seconds / 60));
-    if (minutes < 60) return minutes + ' 分钟';
-    const hours = Math.floor(minutes / 60);
-    const remaining = minutes % 60;
-    return hours + ' 小时' + (remaining ? ' ' + remaining + ' 分钟' : '');
-  }
-
   function routePreview(place, point, isOpen) {
     const panel = document.createElement('section');
     panel.className = 'campus-route';
@@ -230,7 +221,7 @@
       metrics.textContent = '正在计算' + travelModes[mode].label + '路线…';
       const route = await campusRoute(mode, point.coordinates, isCurrent).catch(() => null);
       if (!isCurrent()) return;
-      metrics.textContent = route ? routeDistance(route.distance) + ' · 约 ' + routeTime(route.duration) :
+      metrics.textContent = route ? routeDistance(route.distance) + ' · 约 ' + formatTravelTime(route.duration) :
         '路线暂不可用 · 直线距离 ' + straightDistance;
     }
     selectMode('foot');

@@ -6,14 +6,14 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life</title>
-<link rel="stylesheet" href="./site.css?v=15">
+<link rel="stylesheet" href="./site.css?v=16">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=15">
-<script src="./notes.js?v=21" defer></script>
-<script src="./site.js?v=17" defer></script>
+<script src="./notes.js?v=22" defer></script>
+<script src="./map-places.js?v=13" defer></script>
+<script src="./site.js?v=18" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./map-places.js?v=12" defer></script>
-<script src="./planner.js?v=17" defer></script>
+<script src="./planner.js?v=18" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -62,13 +62,30 @@
       <p class="category" id="note-category"></p>
       <h2 id="note-title"></h2>
       <p class="note-lead" id="note-summary"></p>
+      <div class="note-share">
+        <button type="button" id="note-copy">复制链接</button>
+        <span id="note-copy-status" role="status"></span>
+        <input id="note-share-url" aria-label="地点分享链接" type="text" readonly hidden>
+      </div>
+      <div class="note-key-info">
+        <div id="note-hours-block" hidden>
+          <h3>营业时间</h3>
+          <p id="note-hours"></p>
+        </div>
+        <div>
+          <h3>地点</h3>
+          <p id="note-address"></p>
+          <p id="note-entrance" class="note-entrance" hidden></p>
+          <div class="map-links" id="note-maps"></div>
+        </div>
+        <div class="note-cost">
+          <h3 id="note-price-title">价格</h3>
+          <p id="note-price"></p>
+        </div>
+        <p id="note-checked" class="note-checked" hidden></p>
+      </div>
       <h3 id="note-activities-title">怎么玩</h3>
       <p id="note-activities"></p>
-      <h3 id="note-price-title">价格</h3>
-      <p id="note-price"></p>
-      <h3>地点</h3>
-      <p id="note-address"></p>
-      <div class="map-links" id="note-maps"></div>
       <p class="note-tip" id="note-tip" hidden></p>
       <section class="note-gallery" aria-labelledby="note-gallery-title" hidden>
         <h3 id="note-gallery-title">实景照片</h3>
@@ -88,6 +105,7 @@
       <h3></h3>
       <p class="summary"></p>
       <p class="place"></p>
+      <p class="card-walk" hidden></p>
       <div class="card-controls">
         <button class="card-open" type="button" aria-haspopup="dialog">查看详情<span class="card-photo-count" hidden></span> <span aria-hidden="true">↗</span></button>
       </div>

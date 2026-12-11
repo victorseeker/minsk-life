@@ -1,5 +1,9 @@
 const placeCategories = ['景点公园','游乐体验','购物','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','生活服务'];
 const notes = window.minskNotes;
+const mapData = window.minskMapPlaces;
+const notesByTitle = new Map([...notes, mapData.campus.note].map(note => [note.title, note]));
+const placesByTitle = new Map(mapData.entries.map(place => [place.title, place]));
+const notesByPlaceId = new Map(mapData.entries.map(place => [place.id, notesByTitle.get(place.title)]));
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');
 const query = document.querySelector('#query');
@@ -7,6 +11,9 @@ const count = document.querySelector('#count');
 const empty = document.querySelector('#empty');
 const template = document.querySelector('#card-template');
 const detail = document.querySelector('#note-detail');
+const copyButton = detail.querySelector('#note-copy');
+const shareStatus = detail.querySelector('#note-copy-status');
+const shareInput = detail.querySelector('#note-share-url');
 let selectedCategory = '全部';
 
 function externalLink(label, href) {
@@ -17,6 +24,35 @@ function externalLink(label, href) {
   link.rel = 'noopener noreferrer';
   return link;
 }
+
+function formatTravelTime(seconds) {
+  const minutes = Math.max(1, Math.round(seconds / 60));
+  if (minutes < 60) return minutes + ' 分钟';
+  const hours = Math.floor(minutes / 60);
+  const remaining = minutes % 60;
+  return hours + ' 小时' + (remaining ? ' ' + remaining + ' 分钟' : '');
+}
+
+copyButton.addEventListener('click', async () => {
+  const placeId = detail.dataset.placeId;
+  const url = new URL(location.href);
+  url.search = '';
+  url.hash = '';
+  url.searchParams.set('place', placeId);
+  try {
+    await navigator.clipboard.writeText(url.href);
+    if (!detail.open || detail.dataset.placeId !== placeId) return;
+    shareInput.hidden = true;
+    shareStatus.textContent = '链接已复制';
+  } catch {
+    if (!detail.open || detail.dataset.placeId !== placeId) return;
+    shareInput.value = url.href;
+    shareInput.hidden = false;
+    shareStatus.textContent = '请选择并复制链接';
+    shareInput.focus();
+    shareInput.select();
+  }
+});
 
 function renderGallery(note) {
   const gallery = detail.querySelector('.note-gallery');
@@ -47,6 +83,17 @@ function renderGallery(note) {
 }
 
 function openNote(note) {
+  const place = placesByTitle.get(note.title);
+  const url = new URL(location.href);
+  if (place && url.searchParams.get('place') !== place.id) {
+    url.searchParams.set('place', place.id);
+    history.pushState({ minskNote: place.id }, '', url);
+  }
+  detail.dataset.placeId = place?.id ?? '';
+  copyButton.hidden = !place;
+  shareStatus.textContent = '';
+  shareInput.hidden = true;
+
   const cover = detail.querySelector('.note-cover');
   cover.hidden = !note.image;
   const photo = cover.querySelector('img');
@@ -56,11 +103,20 @@ function openNote(note) {
   detail.querySelector('#note-title').textContent = note.title;
   detail.querySelector('#note-summary').textContent = note.summary;
   const isService = note.category === '生活服务';
+  detail.querySelector('.note-key-info').classList.toggle('service-info', isService);
   detail.querySelector('#note-activities-title').textContent = isService ? '服务' : '怎么玩';
   detail.querySelector('#note-price-title').textContent = isService ? '费用' : '价格';
   detail.querySelector('#note-activities').textContent = note.activities;
   detail.querySelector('#note-price').textContent = note.price;
   detail.querySelector('#note-address').textContent = note.address;
+  detail.querySelector('#note-hours-block').hidden = !note.openingHours;
+  detail.querySelector('#note-hours').textContent = note.openingHours ?? '';
+  const entrance = detail.querySelector('#note-entrance');
+  entrance.textContent = note.entrance ?? '';
+  entrance.hidden = !note.entrance;
+  const checked = detail.querySelector('#note-checked');
+  checked.textContent = note.visitInfoCheckedOn ? '到访信息核对于 ' + note.visitInfoCheckedOn : '';
+  checked.hidden = !note.visitInfoCheckedOn;
   const tip = detail.querySelector('#note-tip');
   tip.textContent = note.tip;
   tip.hidden = !note.tip;
@@ -87,12 +143,14 @@ function openNote(note) {
   const originals = note.originals.map((original, index) => [
     note.originals.length === 1 ? '小红书原帖' : '小红书原帖 ' + (index + 1), original
   ]);
-  sources.replaceChildren(...[...note.sources, ...originals].map(([label, href]) => {
+  const sourceLinks = [...note.sources, ...originals];
+  if (place?.walkFromCampus) sourceLinks.push(['步行路线估算 · FOSSGIS / OpenStreetMap', 'https://routing.openstreetmap.de/about.html']);
+  sources.replaceChildren(...sourceLinks.map(([label, href]) => {
     const item = document.createElement('li');
     item.append(externalLink(label, href));
     return item;
   }));
-  detail.showModal();
+  if (!detail.open) detail.showModal();
   detail.scrollTop = 0;
 }
 
@@ -104,6 +162,12 @@ function makeCard(note) {
   card.querySelector('h3').textContent = note.title;
   card.querySelector('.summary').textContent = note.summary;
   card.querySelector('.place').textContent = note.place;
+  const walkSeconds = placesByTitle.get(note.title)?.walkFromCampus;
+  if (walkSeconds) {
+    const walk = card.querySelector('.card-walk');
+    walk.textContent = '从 BNTU 步行约 ' + formatTravelTime(walkSeconds);
+    walk.hidden = false;
+  }
   const button = card.querySelector('.card-open');
   const photoCount = note.gallery?.length ?? 0;
   const photoLabel = photoCount ? (photoCount + Number(Boolean(note.image))) + ' 张照片' : '';
@@ -162,3 +226,25 @@ for (const label of ['全部', ...placeCategories]) {
 
 query.addEventListener('input', render);
 render();
+
+function openNoteFromUrl() {
+  const placeId = new URL(location.href).searchParams.get('place');
+  const note = notesByPlaceId.get(placeId);
+  if (note) openNote(note);
+  else if (detail.open) detail.close();
+}
+
+window.addEventListener('popstate', openNoteFromUrl);
+detail.addEventListener('close', () => {
+  if (detail.open) return;
+  const url = new URL(location.href);
+  const placeId = url.searchParams.get('place');
+  if (!placeId) return;
+  if (history.state?.minskNote === placeId) {
+    history.back();
+    return;
+  }
+  url.searchParams.delete('place');
+  history.replaceState(history.state, '', url);
+});
+openNoteFromUrl();
