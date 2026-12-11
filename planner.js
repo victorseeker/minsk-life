@@ -4,7 +4,7 @@
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
   const campusPlace = places.find(place => place.id === campus.id);
   const mapElement = document.querySelector('#places-map');
-  let selectedType = null;
+  let selectedCategory = null;
   let map;
   let markers;
   let routeQueue = Promise.resolve();
@@ -15,19 +15,19 @@
     car: { label: '驾车', google: 'driving' }
   };
 
-  const markerTypes = {
-    restaurant: { label: '餐厅', path: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>' },
-    chinese: { label: '中餐厅', path: '<path d="M3 12h18c0 5-3 8-7 8h-4c-4 0-7-3-7-8Zm5 10h8M4 5l15 4M7 2l13 4"/>' },
-    coffee: { label: '咖啡与烘焙', path: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>' },
-    amusement: { label: '游乐体验', path: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>' },
-    stage: { label: '演出场馆', path: '<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/>' },
-    museum: { label: '博物馆', path: '<path d="m3 9 9-5 9 5H3Zm1 11h16M6 18v-6m6 6v-6m6 6v-6"/>' },
-    bar: { label: '酒吧与夜店', path: '<path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8m1-15 2-3"/>' },
-    landmark: { label: '城市景点', path: '<path d="M3 8h4l2-3h6l2 3h4v12H3V8Z"/><circle cx="12" cy="13.5" r="3"/>' },
-    outdoors: { label: '公园与自然', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
-    activity: { label: '运动体验', path: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>' },
-    wellness: { label: '按摩与放松', path: '<path d="M12 20c-4 0-8-3-8-8 4 0 7 2 8 6 1-4 4-6 8-6 0 5-4 8-8 8Zm0-2c-3-3-3-7 0-11 3 4 3 8 0 11Z"/>' },
-    shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' }
+  const markerPaths = {
+    restaurant: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>',
+    chinese: '<path d="M3 12h18c0 5-3 8-7 8h-4c-4 0-7-3-7-8Zm5 10h8M4 5l15 4M7 2l13 4"/>',
+    coffee: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>',
+    amusement: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>',
+    stage: '<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/>',
+    museum: '<path d="m3 9 9-5 9 5H3Zm1 11h16M6 18v-6m6 6v-6m6 6v-6"/>',
+    bar: '<path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8m1-15 2-3"/>',
+    landmark: '<path d="M3 8h4l2-3h6l2 3h4v12H3V8Z"/><circle cx="12" cy="13.5" r="3"/>',
+    outdoors: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>',
+    activity: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>',
+    wellness: '<path d="M12 20c-4 0-8-3-8-8 4 0 7 2 8 6 1-4 4-6 8-6 0 5-4 8-8 8Zm0-2c-3-3-3-7 0-11 3 4 3 8 0 11Z"/>',
+    shopping: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>'
   };
   const categoryTypes = {
     '咖啡与烘焙': 'coffee',
@@ -57,14 +57,15 @@
   function markerSymbol(type) {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" ' +
       'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
-      markerTypes[type].path + '</svg>';
+      markerPaths[type] + '</svg>';
   }
 
   const legend = document.querySelector('#map-legend');
-  for (const [type, detail] of Object.entries(markerTypes)) {
+  for (const category of placeCategories) {
+    const type = categoryTypes[category];
     const item = document.createElement('li');
-    const toggle = button(detail.label, () => filterMap(selectedType === type ? null : type));
-    toggle.dataset.type = type;
+    const toggle = button(category, () => filterMap(selectedCategory === category ? null : category));
+    toggle.dataset.category = category;
     toggle.setAttribute('aria-pressed', 'false');
     const icon = document.createElement('span');
     icon.className = 'map-symbol map-type-' + type;
@@ -100,13 +101,13 @@
   }
 
   function visiblePlaces() {
-    return selectedType ? places.filter(place => place === campusPlace || markerType(place) === selectedType) : places;
+    return selectedCategory ? places.filter(place => place === campusPlace || place.note.category === selectedCategory) : places;
   }
 
-  function filterMap(type) {
-    selectedType = type;
+  function filterMap(category) {
+    selectedCategory = category;
     for (const toggle of legend.querySelectorAll('button')) {
-      toggle.setAttribute('aria-pressed', String(toggle.dataset.type === type));
+      toggle.setAttribute('aria-pressed', String(toggle.dataset.category === category));
     }
     if (map) renderMap();
     else showMap();

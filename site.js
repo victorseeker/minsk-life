@@ -1,4 +1,4 @@
-const order = ['景点公园','游乐体验','购物与休闲','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆'];
+const placeCategories = ['景点公园','游乐体验','购物与休闲','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆'];
 const notes = window.minskNotes;
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');
@@ -127,7 +127,7 @@ function render() {
   empty.hidden = results.length !== 0;
 }
 
-for (const label of ['全部', ...order]) {
+for (const label of ['全部', ...placeCategories]) {
   const button = document.createElement('button');
   button.type = 'button';
   button.textContent = label;
