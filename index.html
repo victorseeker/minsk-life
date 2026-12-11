@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=12">
 <script src="./notes.js?v=18" defer></script>
-<script src="./site.js?v=12" defer></script>
+<script src="./site.js?v=13" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./map-places.js?v=10" defer></script>
 <script src="./planner.js?v=13" defer></script>
@@ -37,8 +37,8 @@
     <div class="directory-controls">
       <label class="search">
         <span class="search-icon" aria-hidden="true"></span>
-        <span class="sr">搜索笔记</span>
-        <input id="query" type="search" placeholder="搜索地点、活动或街道" autocomplete="off">
+        <span class="sr">搜索地点标题</span>
+        <input id="query" type="search" placeholder="搜索地点标题" autocomplete="off">
       </label>
       <div class="filters" id="filters" role="group" aria-label="按类别筛选"></div>
     </div>
@@ -46,7 +46,7 @@
       <p class="count" id="count" role="status"></p>
     </div>
     <div class="grid" id="cards"></div>
-    <p class="empty" id="empty" hidden>没有匹配结果。试试更短的地名或切回「全部」。</p>
+    <p class="empty" id="empty" hidden>没有匹配结果。试试标题里的一两个字，或切回「全部」。</p>
     <noscript>请启用 JavaScript 查看收藏笔记。</noscript>
   </section>
 </main>

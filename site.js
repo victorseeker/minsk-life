@@ -109,7 +109,7 @@ function makeCard(note) {
 function render() {
   const term = query.value.trim().toLocaleLowerCase();
   const results = notes.filter(note => (category === '全部' || note.category === category) &&
-    [note.title, note.originalTitle, note.summary, note.place, note.address, note.category].some(value => value.toLocaleLowerCase().includes(term)));
+    note.title.toLocaleLowerCase().includes(term));
   const onHome = category === '全部' && !term;
   let shown = results;
   if (onHome) {
