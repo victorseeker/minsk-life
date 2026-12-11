@@ -58,6 +58,9 @@ function openNote(note) {
   detail.querySelector('#note-activities').textContent = note.activities;
   detail.querySelector('#note-price').textContent = note.price;
   detail.querySelector('#note-address').textContent = note.address;
+  const planButton = detail.querySelector('[data-plan-place]');
+  planButton.dataset.planPlace = note.title;
+  window.minskPlanButton?.(planButton);
   const tip = detail.querySelector('#note-tip');
   tip.textContent = note.tip;
   tip.hidden = !note.tip;
@@ -95,6 +98,9 @@ function makeCard(note) {
   card.querySelector('h3').textContent = note.title;
   card.querySelector('.summary').textContent = note.summary;
   card.querySelector('.place').textContent = note.place;
+  const planButton = card.querySelector('[data-plan-place]');
+  planButton.dataset.planPlace = note.title;
+  window.minskPlanButton?.(planButton);
   const button = card.querySelector('.card-open');
   const photoCount = note.gallery?.length ?? 0;
   const photoLabel = photoCount ? (photoCount + Number(Boolean(note.image))) + ' 张照片' : '';

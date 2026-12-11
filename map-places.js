@@ -1,0 +1,733 @@
+window.minskMapPlaces = {
+  "campus": {
+    "id": "bntu",
+    "note": {
+      "title": "BNTU 主楼",
+      "category": "校园",
+      "summary": "白俄罗斯国立技术大学主楼。学生逛明斯克时，可以从这里开始安排一天。",
+      "activities": "在一日计划里把 BNTU 放在第一站，再挑附近想去的地点。",
+      "price": "校园楼宇的开放和访客安排以学校通知为准。",
+      "address": "просп. Независимости, 65，明斯克",
+      "destination": "Белорусский национальный технический университет, просп. Независимости 65, Минск",
+      "yandex": "https://yandex.com/maps/org/1296431647/",
+      "sources": [
+        [
+          "BNTU 官网",
+          "https://bntu.by/"
+        ],
+        [
+          "主楼地图",
+          "https://yandex.com/maps/org/1296431647/"
+        ]
+      ],
+      "originals": [],
+      "tip": "",
+      "image": ""
+    }
+  },
+  "entries": [
+    {
+      "id": "bntu",
+      "title": "BNTU 主楼",
+      "points": [
+        {
+          "coordinates": [
+            53.920828,
+            27.592625
+          ],
+          "source": "https://yandex.com/maps/org/1296431647/"
+        }
+      ]
+    },
+    {
+      "id": "zerno",
+      "title": "Zerno 咖啡（独立大道店）",
+      "points": [
+        {
+          "coordinates": [
+            53.912374,
+            27.580693
+          ],
+          "source": "https://yandex.com/maps/org/1264246859/"
+        }
+      ]
+    },
+    {
+      "id": "brioche",
+      "title": "Brioche Paris 法式烘焙（塔塔尔街店）",
+      "points": [
+        {
+          "coordinates": [
+            53.915096,
+            27.522733
+          ],
+          "source": "https://yandex.com/maps/org/233823810455/"
+        }
+      ]
+    },
+    {
+      "id": "thierry",
+      "title": "Thierry 法式甜点（Green City 店）",
+      "points": [
+        {
+          "coordinates": [
+            53.90835,
+            27.432374
+          ],
+          "source": "https://yandex.com/maps/org/19560120977/"
+        }
+      ]
+    },
+    {
+      "id": "varka",
+      "title": "Varka Coffee（斯克雷加诺夫街店）",
+      "points": [
+        {
+          "coordinates": [
+            53.908418,
+            27.520671
+          ],
+          "source": "https://yandex.com/maps/org/83168319581/"
+        }
+      ]
+    },
+    {
+      "id": "kuhmistr",
+      "title": "Kuhmistr 白俄罗斯餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.90153,
+            27.56555
+          ],
+          "source": "https://yandex.com/maps/org/1295125111/"
+        }
+      ]
+    },
+    {
+      "id": "kamyanitsa",
+      "title": "Kamyanitsa 卡米亚尼察餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.900458,
+            27.574949
+          ],
+          "source": "https://yandex.com/maps/org/1105966752/"
+        }
+      ]
+    },
+    {
+      "id": "brovar",
+      "title": "Rakovsky Brovar 拉科夫斯基啤酒餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.904385,
+            27.54846
+          ],
+          "source": "https://yandex.com/maps/org/1209260725/"
+        }
+      ]
+    },
+    {
+      "id": "lido",
+      "title": "LIDO 自选餐厅（涅米加店）",
+      "points": [
+        {
+          "coordinates": [
+            53.901808,
+            27.549289
+          ],
+          "source": "https://yandex.com/maps/org/105125762303/"
+        }
+      ]
+    },
+    {
+      "id": "belkniga",
+      "title": "Belkniga 中央书店",
+      "points": [
+        {
+          "coordinates": [
+            53.899407,
+            27.556055
+          ],
+          "source": "https://yandex.com/maps/org/1077598416/"
+        }
+      ]
+    },
+    {
+      "id": "stolitsa",
+      "title": "Stolitsa 地下购物中心",
+      "points": [
+        {
+          "coordinates": [
+            53.895469,
+            27.54817
+          ],
+          "source": "https://yandex.com/maps/org/1206735164/"
+        }
+      ]
+    },
+    {
+      "id": "azgur",
+      "title": "Zaïr Azgur 雕塑工作室博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.89931,
+            27.578518
+          ],
+          "source": "https://yandex.com/maps/org/1064662334/"
+        }
+      ]
+    },
+    {
+      "id": "theatre-museum",
+      "title": "白俄罗斯戏剧与音乐文化博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.90519,
+            27.559469
+          ],
+          "source": "https://yandex.com/maps/org/1068276214/"
+        }
+      ]
+    },
+    {
+      "id": "national-library",
+      "title": "白俄罗斯国家图书馆观景台",
+      "points": [
+        {
+          "coordinates": [
+            53.931355,
+            27.645823
+          ],
+          "source": "https://yandex.com/maps/org/136063584592/"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "科马罗夫斯基市场",
+      "points": [
+        {
+          "coordinates": [
+            53.9198,
+            27.577397
+          ],
+          "source": "https://yandex.com/maps/org/1243559017/"
+        }
+      ]
+    },
+    {
+      "id": "october-street",
+      "title": "十月街街头艺术",
+      "points": [
+        {
+          "coordinates": [
+            53.891006,
+            27.572064
+          ],
+          "source": "https://yandex.com/maps/org/76875993114/"
+        }
+      ]
+    },
+    {
+      "id": "art-museum",
+      "title": "白俄罗斯国家美术馆",
+      "points": [
+        {
+          "coordinates": [
+            53.898833,
+            27.559735
+          ],
+          "source": "https://yandex.com/maps/org/116256766147/"
+        }
+      ]
+    },
+    {
+      "id": "dudutki",
+      "title": "杜杜特基露天手工艺博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.596232,
+            27.685112
+          ],
+          "source": "https://yandex.com/maps/org/1148553172/"
+        }
+      ]
+    },
+    {
+      "id": "botanical-garden",
+      "title": "明斯克中央植物园",
+      "points": [
+        {
+          "coordinates": [
+            53.914315,
+            27.613076
+          ],
+          "source": "https://yandex.com/maps/org/1118304642/"
+        }
+      ]
+    },
+    {
+      "id": "loshitsa",
+      "title": "洛希察庄园公园",
+      "points": [
+        {
+          "coordinates": [
+            53.851025,
+            27.577675
+          ],
+          "source": "https://yandex.com/maps/org/68942779547/"
+        }
+      ]
+    },
+    {
+      "id": "gates",
+      "title": "明斯克之门",
+      "points": [
+        {
+          "coordinates": [
+            53.892036,
+            27.550998
+          ],
+          "source": "https://yandex.com/maps/org/43868127704/"
+        }
+      ]
+    },
+    {
+      "id": "gum",
+      "title": "明斯克 GUM 国营百货",
+      "points": [
+        {
+          "coordinates": [
+            53.900452,
+            27.557942
+          ],
+          "source": "https://yandex.com/maps/org/1272491908/"
+        }
+      ]
+    },
+    {
+      "id": "ferris-wheel",
+      "title": "高尔基公园摩天轮",
+      "points": [
+        {
+          "coordinates": [
+            53.903338,
+            27.574335
+          ],
+          "source": "https://yandex.com/maps/org/226660023321/"
+        }
+      ]
+    },
+    {
+      "id": "cat-museum",
+      "title": "The Cat Museum 猫咪博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.903823,
+            27.558718
+          ],
+          "source": "https://yandex.com/maps/org/1034023234/"
+        }
+      ]
+    },
+    {
+      "id": "war-museum",
+      "title": "卫国战争国家博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.916413,
+            27.537925
+          ],
+          "source": "https://yandex.com/maps/org/1082640705/"
+        }
+      ]
+    },
+    {
+      "id": "bardot",
+      "title": "Bardot XXI 高空酒吧",
+      "points": [
+        {
+          "coordinates": [
+            53.908366,
+            27.548215
+          ],
+          "source": "https://yandex.com/maps/org/222761040821/"
+        }
+      ]
+    },
+    {
+      "id": "outleto",
+      "title": "Outleto 折扣商场",
+      "points": [
+        {
+          "coordinates": [
+            53.8768,
+            27.517762
+          ],
+          "source": "https://yandex.com/maps/org/1243149652/"
+        }
+      ]
+    },
+    {
+      "id": "sunny-valley",
+      "title": "阳光谷滑雪与秋日滑草",
+      "points": [
+        {
+          "coordinates": [
+            53.846312,
+            27.5147
+          ],
+          "source": "https://yandex.com/maps/org/71750075687/"
+        }
+      ]
+    },
+    {
+      "id": "night-train",
+      "title": "明斯克到莫斯科的夜火车",
+      "points": [
+        {
+          "coordinates": [
+            53.891029,
+            27.550963
+          ],
+          "label": "明斯克中央火车站",
+          "hint": "夜火车从这里出发；抵达站和检票口请查看车票。",
+          "source": "https://yandex.com/maps/org/1282138002/"
+        }
+      ]
+    },
+    {
+      "id": "katay",
+      "title": "森林越野 ATV · Katay.by",
+      "points": [
+        {
+          "coordinates": [
+            53.918054,
+            27.685834
+          ],
+          "source": "https://yandex.com/maps/org/1334127637/"
+        }
+      ]
+    },
+    {
+      "id": "zoo",
+      "title": "明斯克动物园",
+      "points": [
+        {
+          "coordinates": [
+            53.849965,
+            27.635519
+          ],
+          "source": "https://yandex.com/maps/org/1084272096/"
+        }
+      ]
+    },
+    {
+      "id": "misuli",
+      "title": "Misuli 中式按摩馆",
+      "points": [
+        {
+          "coordinates": [
+            53.888139,
+            27.516739
+          ],
+          "label": "Misuli · 公开目录地址",
+          "hint": "目录列捷尔任斯基大道 24 号，实际入口请先与商家确认。",
+          "source": "https://yandex.com/maps/org/156078089644/"
+        }
+      ]
+    },
+    {
+      "id": "bolshoi",
+      "title": "到大剧院看《胡桃夹子》",
+      "points": [
+        {
+          "coordinates": [
+            53.910422,
+            27.56157
+          ],
+          "source": "https://yandex.com/maps/org/1090167548/"
+        }
+      ]
+    },
+    {
+      "id": "horse-riding",
+      "title": "森林骑马初体验",
+      "points": []
+    },
+    {
+      "id": "mogilev-skydive",
+      "title": "莫吉廖夫跳伞体验",
+      "points": [
+        {
+          "coordinates": [
+            53.945738,
+            30.238253
+          ],
+          "label": "莫吉廖夫 DOSAAF 航空俱乐部",
+          "hint": "活动地点参考；请按预约通知确认当天集合点。",
+          "source": "https://yandex.com/maps/org/152626954046/"
+        }
+      ]
+    },
+    {
+      "id": "stalin-line",
+      "title": "斯大林防线历史博物馆",
+      "points": [
+        {
+          "coordinates": [
+            54.058058,
+            27.297054
+          ],
+          "source": "https://yandex.com/maps/org/1113103649/"
+        }
+      ]
+    },
+    {
+      "id": "nemiga-ice",
+      "title": "Nemiga 滑冰场",
+      "points": [
+        {
+          "coordinates": [
+            53.910557,
+            27.551572
+          ],
+          "source": "https://yandex.com/maps/org/1370199110/"
+        }
+      ]
+    },
+    {
+      "id": "falcon",
+      "title": "Falcon Club 壁球与休闲",
+      "points": [
+        {
+          "coordinates": [
+            53.932641,
+            27.510071
+          ],
+          "source": "https://yandex.com/maps/org/228076433296/"
+        }
+      ]
+    },
+    {
+      "id": "silichy",
+      "title": "西里奇雪场半日游",
+      "points": [
+        {
+          "coordinates": [
+            54.156339,
+            27.837995
+          ],
+          "source": "https://yandex.com/maps/org/33457072665/"
+        }
+      ]
+    },
+    {
+      "id": "nightclub-guide",
+      "title": "明斯克夜店路线",
+      "points": [
+        {
+          "coordinates": [
+            53.917821,
+            27.591122
+          ],
+          "label": "Club 58",
+          "source": "https://yandex.com/maps/org/31495647597/"
+        },
+        {
+          "coordinates": [
+            53.904233,
+            27.5588
+          ],
+          "label": "Madmen",
+          "source": "https://yandex.com/maps/org/207516726147/"
+        },
+        {
+          "coordinates": [
+            53.907873,
+            27.458593
+          ],
+          "label": "Re:Public",
+          "source": "https://yandex.com/maps/org/1098018404/"
+        }
+      ]
+    },
+    {
+      "id": "skykart",
+      "title": "SKYKART 卡丁车",
+      "points": [
+        {
+          "coordinates": [
+            53.908968,
+            27.547307
+          ],
+          "source": "https://yandex.com/maps/org/9371083330/"
+        }
+      ]
+    },
+    {
+      "id": "nightlife-guide",
+      "title": "明斯克成人夜生活收藏",
+      "points": []
+    },
+    {
+      "id": "kayak",
+      "title": "市区皮划艇看傍晚水景",
+      "points": [
+        {
+          "coordinates": [
+            53.943043,
+            27.465154
+          ],
+          "label": "胜利者大道 114 号",
+          "hint": "原帖集合点；请与当期运营方确认。"
+        }
+      ]
+    },
+    {
+      "id": "circus",
+      "title": "白俄罗斯国家马戏团",
+      "points": [
+        {
+          "coordinates": [
+            53.904066,
+            27.567733
+          ],
+          "source": "https://bestbelarus.by/services/all/belarussian-state-circus/"
+        }
+      ]
+    },
+    {
+      "id": "statehood-museum",
+      "title": "当代白俄罗斯国家博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.899878,
+            27.565059
+          ],
+          "label": "当代白俄罗斯国家博物馆 · 基洛夫街一侧",
+          "hint": "地图指向基洛夫街 43 号；访客入口请向场馆确认。",
+          "source": "https://yandex.com/maps/org/1203482669/"
+        }
+      ]
+    },
+    {
+      "id": "dinamo",
+      "title": "迪纳摩室内攀岩",
+      "points": [
+        {
+          "coordinates": [
+            53.896621,
+            27.559717
+          ],
+          "source": "https://yandex.com/maps/org/100596517679/"
+        }
+      ]
+    },
+    {
+      "id": "bowling",
+      "title": "Bowling Haus 保龄球",
+      "points": [
+        {
+          "coordinates": [
+            53.93134,
+            27.637433
+          ],
+          "source": "https://yandex.com/maps/org/1060010597/"
+        }
+      ]
+    },
+    {
+      "id": "aviation-museum",
+      "title": "航空技术博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.907252,
+            27.702684
+          ],
+          "source": "https://yandex.com/maps/org/88426963089/"
+        }
+      ]
+    },
+    {
+      "id": "minsk-sea",
+      "title": "明斯克海的极光记录",
+      "points": [
+        {
+          "coordinates": [
+            53.980188,
+            27.387082
+          ],
+          "label": "明斯克海水库区域",
+          "hint": "标记为水库参考位置，具体观景点请从当天路线选定。"
+        }
+      ]
+    },
+    {
+      "id": "olympic-pool",
+      "title": "奥林匹克泳池和桑拿",
+      "points": [
+        {
+          "coordinates": [
+            53.919197,
+            27.606735
+          ],
+          "source": "https://yandex.com/maps/org/1112910658/"
+        }
+      ]
+    },
+    {
+      "id": "husky",
+      "title": "白俄罗斯阿拉斯加狗拉雪橇",
+      "points": [
+        {
+          "coordinates": [
+            55.156,
+            28.0586
+          ],
+          "label": "白俄罗斯阿拉斯加 · Utrina 庄园",
+          "hint": "维捷布斯克州莫尔吉村，ул. Подлесная, 7。体验集合时间请向庄园确认。",
+          "destination": "Утрина, деревня Морги, ул. Подлесная, 7, Беларусь",
+          "source": "https://bestbelarus.by/services/all/turisticheskiy-kompleks-utrina/"
+        }
+      ]
+    },
+    {
+      "id": "aquapark",
+      "title": "Lebyazhiy 水上乐园",
+      "points": [
+        {
+          "coordinates": [
+            53.953525,
+            27.45224
+          ],
+          "source": "https://yandex.com/maps/org/1237100308/"
+        }
+      ]
+    },
+    {
+      "id": "legendarium",
+      "title": "Legendarium 奇幻互动博物馆",
+      "points": [
+        {
+          "coordinates": [
+            53.901032,
+            27.552351
+          ],
+          "source": "https://yandex.com/maps/org/233736451260/"
+        }
+      ]
+    }
+  ]
+};

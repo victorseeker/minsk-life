@@ -1,0 +1,312 @@
+(() => {
+  const { campus, entries } = window.minskMapPlaces;
+  const notesByTitle = new Map([...notes, campus.note].map(note => [note.title, note]));
+  const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
+  const byId = new Map(places.map(place => [place.id, place]));
+  const byTitle = new Map(places.map(place => [place.title, place]));
+  const campusPlace = byId.get(campus.id);
+  const storageKey = 'minsk-life-day-plan-v1';
+  const dialog = document.querySelector('#guide-dialog');
+  const mapPanel = document.querySelector('#map-panel');
+  const planPanel = document.querySelector('#plan-panel');
+  const mapSearch = document.querySelector('#map-search');
+  const mapList = document.querySelector('#map-list');
+  const planList = document.querySelector('#plan-stops');
+  const dateInput = document.querySelector('#plan-date');
+  const countLabel = document.querySelector('#plan-count');
+  const feedback = document.querySelector('#plan-feedback');
+  let plan = { date: '', stops: [] };
+  let storageAvailable = true;
+  let map;
+  let markers;
+  const markersForPlace = new Map();
+  let usePlan = false;
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (saved && Array.isArray(saved.stops)) {
+      plan.date = /^\d{4}-\d{2}-\d{2}$/.test(saved.date) ? saved.date : '';
+      const seen = new Set();
+      for (const stop of saved.stops) {
+        if (!stop || !byId.has(stop.id) || seen.has(stop.id)) continue;
+        seen.add(stop.id);
+        plan.stops.push({ id: stop.id, time: /^([01]\d|2[0-3]):[0-5]\d$/.test(stop.time) ? stop.time : '' });
+      }
+    }
+  } catch {
+    storageAvailable = false;
+  }
+
+  function button(label, handler, className) {
+    const element = document.createElement('button');
+    element.type = 'button';
+    element.textContent = label;
+    if (className) element.className = className;
+    if (handler) element.addEventListener('click', handler);
+    return element;
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(plan));
+      storageAvailable = true;
+    } catch {
+      storageAvailable = false;
+    }
+    document.querySelector('#plan-storage').textContent = storageAvailable ?
+      '计划保存在当前浏览器。' : '当前浏览器无法保存，关闭页面前请记下计划。';
+  }
+
+  function updateButton(element) {
+    const place = byTitle.get(element.dataset.planPlace);
+    if (!place) return;
+    const added = plan.stops.some(stop => stop.id === place.id);
+    element.textContent = added ? '✓ 已加入计划' : '＋ 加入计划';
+    element.setAttribute('aria-pressed', String(added));
+    element.setAttribute('aria-label', (added ? '从计划移除：' : '加入计划：') + place.title);
+  }
+
+  window.minskPlanButton = updateButton;
+
+  function updateCount() {
+    countLabel.hidden = !plan.stops.length;
+    countLabel.textContent = plan.stops.length;
+    document.querySelectorAll('[data-plan-place]').forEach(updateButton);
+  }
+
+  function updatePlan() {
+    save();
+    updateCount();
+    if (!planPanel.hidden) renderPlan();
+    if (!mapPanel.hidden && usePlan) renderMap();
+  }
+
+  function togglePlace(place) {
+    const index = plan.stops.findIndex(stop => stop.id === place.id);
+    if (index < 0) plan.stops.push({ id: place.id, time: '' });
+    else plan.stops.splice(index, 1);
+    updatePlan();
+    feedback.textContent = place.title + (index < 0 ? '已加入一日计划。' : '已从一日计划移除。');
+  }
+
+  document.addEventListener('click', event => {
+    const action = event.target.closest('button[data-plan-place]');
+    const place = action && byTitle.get(action.dataset.planPlace);
+    if (place) togglePlace(place);
+  });
+
+  function planButton(place) {
+    const add = button('', null, 'add-stop');
+    add.dataset.planPlace = place.title;
+    updateButton(add);
+    return add;
+  }
+
+  function showPanel(panel) {
+    mapPanel.hidden = panel !== 'map';
+    planPanel.hidden = panel !== 'plan';
+    document.querySelector('#guide-title').textContent = panel === 'map' ? '地点地图' : '一日计划';
+    if (!dialog.open) dialog.showModal();
+    else document.querySelector('#guide-title').focus();
+    dialog.scrollTop = 0;
+    if (panel === 'plan') {
+      dateInput.value = plan.date;
+      renderPlan();
+    }
+  }
+
+  function itineraryMap() {
+    return plan.stops.map(stop => byId.get(stop.id));
+  }
+
+  function routeLink(place) {
+    const target = place.points[0]?.destination || place.note.destination;
+    if (!target) return null;
+    return externalLink('导航 ↗', 'https://www.google.com/maps/dir/?api=1&dir_action=navigate&destination=' + encodeURIComponent(target));
+  }
+
+  function moveStop(index, offset) {
+    const next = index + offset;
+    [plan.stops[next], plan.stops[index]] = [plan.stops[index], plan.stops[next]];
+    updatePlan();
+    const row = planList.children[next];
+    const action = row.querySelector(offset < 0 ? '[data-move-up]' : '[data-move-down]');
+    (action.disabled ? row.querySelector('.stop-title') : action).focus();
+  }
+
+  function renderPlan() {
+    document.querySelector('#plan-empty').hidden = plan.stops.length > 0;
+    document.querySelector('#plan-map').disabled = !plan.stops.length;
+    document.querySelector('#plan-storage').textContent = storageAvailable ?
+      '计划保存在当前浏览器。' : '当前浏览器无法保存，关闭页面前请记下计划。';
+    planList.replaceChildren(...plan.stops.map((stop, index) => {
+      const place = byId.get(stop.id);
+      const row = document.createElement('li');
+      const title = button(place.title, () => openNote(place.note), 'stop-title');
+      const timeLabel = document.createElement('label');
+      timeLabel.textContent = '到达时间';
+      const time = document.createElement('input');
+      time.type = 'time';
+      time.value = stop.time;
+      time.setAttribute('aria-label', place.title + ' 到达时间');
+      time.addEventListener('change', () => {
+        stop.time = time.value;
+        save();
+      });
+      timeLabel.append(time);
+      const actions = document.createElement('div');
+      actions.className = 'stop-actions';
+      const up = button('上移', () => moveStop(index, -1));
+      const down = button('下移', () => moveStop(index, 1));
+      up.dataset.moveUp = '';
+      down.dataset.moveDown = '';
+      up.disabled = index === 0;
+      down.disabled = index === plan.stops.length - 1;
+      const remove = button('移除', () => {
+        togglePlace(place);
+        const next = planList.children[Math.min(index, plan.stops.length - 1)];
+        (next?.querySelector('.stop-title') ?? dateInput).focus();
+      });
+      for (const action of [up, down, remove]) action.setAttribute('aria-label', action.textContent + '：' + place.title);
+      actions.append(up, down, remove);
+      const navigation = routeLink(place);
+      if (navigation) actions.append(navigation);
+      row.append(title, timeLabel, actions);
+      return row;
+    }));
+  }
+
+  dateInput.addEventListener('change', () => {
+    plan.date = dateInput.value;
+    save();
+  });
+
+  function initMap() {
+    if (map || !window.L) return;
+    map = L.map('places-map', { scrollWheelZoom: false });
+    const zoom = map.zoomControl;
+    zoom.getContainer().querySelector('.leaflet-control-zoom-in').setAttribute('aria-label', '放大');
+    zoom.getContainer().querySelector('.leaflet-control-zoom-out').setAttribute('aria-label', '缩小');
+    map.attributionControl.setPrefix(false);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    markers = L.layerGroup().addTo(map);
+  }
+
+  function showCampus() {
+    map?.setView(campusPlace.points[0].coordinates, 14);
+  }
+
+  function mapPlaces() {
+    return usePlan ? itineraryMap() : places;
+  }
+
+  function fitPlaces() {
+    if (!map) return;
+    const positions = mapPlaces().flatMap(place => place.points.map(point => point.coordinates));
+    if (positions.length) map.fitBounds(positions, { padding: [34, 34], maxZoom: 15 });
+    else showCampus();
+  }
+
+  function popupContent(place, point) {
+    const popup = document.createElement('div');
+    popup.className = 'map-popup';
+    const title = document.createElement('strong');
+    title.textContent = point.label || place.title;
+    popup.append(title);
+    const description = point.hint || (point.label ? place.title : place.note.address);
+    if (description) {
+      const text = document.createElement('p');
+      text.textContent = description;
+      popup.append(text);
+    }
+    const actions = document.createElement('div');
+    actions.append(button('看详情', () => openNote(place.note)), planButton(place));
+    if (point.source) actions.append(externalLink('点位来源 ↗', point.source));
+    popup.append(actions);
+    return popup;
+  }
+
+  function renderMap() {
+    const entries = mapPlaces();
+    const displayed = entries.includes(campusPlace) ? entries : [...entries, campusPlace];
+    markersForPlace.clear();
+    markers?.clearLayers();
+    for (const [index, place] of displayed.entries()) {
+      const points = [];
+      for (const point of place.points) {
+        if (!map) continue;
+        const isCampus = place.id === campus.id;
+        const number = usePlan && !isCampus ? String(index + 1) : '';
+        const title = point.label || place.title;
+        const icon = L.divIcon({
+          className: isCampus ? 'map-pin map-pin-campus' : 'map-pin',
+          html: isCampus ? 'BNTU' : number,
+          iconSize: isCampus ? [60, 31] : [23, 23],
+          iconAnchor: isCampus ? [30, 35] : [11, 11],
+          popupAnchor: [0, isCampus ? -34 : -10]
+        });
+        const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
+          .bindPopup(() => popupContent(place, point)).addTo(markers);
+        points.push(marker);
+      }
+      markersForPlace.set(place.id, points);
+    }
+    renderMapList();
+  }
+
+  function renderMapList() {
+    const entries = mapPlaces();
+    const term = mapSearch.value.trim().toLocaleLowerCase();
+    const matching = entries.filter(place => [place.title, place.note.address, ...place.points.map(point => point.label || '')]
+      .some(value => value.toLocaleLowerCase().includes(term)));
+    mapList.replaceChildren(...matching.map(place => {
+      const li = document.createElement('li');
+      if (place.id === campus.id) li.className = 'map-campus-row';
+      const points = markersForPlace.get(place.id) ?? [];
+      const name = button(place.title, () => {
+        if (!points.length) openNote(place.note);
+        else if (points.length === 1) {
+          map.setView(points[0].getLatLng(), 16);
+          points[0].openPopup();
+        } else map.fitBounds(points.map(marker => marker.getLatLng()), { padding: [30, 30], maxZoom: 16 });
+      }, 'map-list-name');
+      li.append(name, planButton(place));
+      if (!place.points.length) {
+        const hint = document.createElement('small');
+        hint.textContent = '暂无可确认点位，点击看详情';
+        li.append(hint);
+      }
+      return li;
+    }));
+    const locatable = matching.filter(place => place.points.length).length;
+    document.querySelector('#map-summary').textContent = map ?
+      `${matching.length} 条 · ${locatable} 条有地图点位` : '底图暂时无法加载，仍可从列表查看地点。';
+  }
+
+  function openMap(onlyPlan) {
+    usePlan = onlyPlan;
+    mapSearch.value = '';
+    showPanel('map');
+    initMap();
+    map?.invalidateSize({ pan: false });
+    renderMap();
+    if (onlyPlan) fitPlaces();
+    else showCampus();
+    document.querySelector('#map-all').textContent = onlyPlan ? '切回全部点位' : '查看全部点位';
+  }
+
+  document.querySelector('#open-plan').addEventListener('click', () => showPanel('plan'));
+  document.querySelector('#map-to-plan').addEventListener('click', () => showPanel('plan'));
+  document.querySelector('#open-map').addEventListener('click', () => openMap(false));
+  document.querySelector('#plan-map').addEventListener('click', () => openMap(true));
+  document.querySelector('#map-campus').addEventListener('click', showCampus);
+  document.querySelector('#map-all').addEventListener('click', () => {
+    if (usePlan) openMap(false);
+    fitPlaces();
+  });
+  mapSearch.addEventListener('input', renderMapList);
+  updateCount();
+})();
