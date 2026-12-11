@@ -8,12 +8,12 @@
 <title>Minsk Life</title>
 <link rel="stylesheet" href="./site.css?v=10">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=5">
+<link rel="stylesheet" href="./planner.css?v=6">
 <script src="./notes.js?v=14" defer></script>
 <script src="./site.js?v=8" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./map-places.js?v=6" defer></script>
-<script src="./planner.js?v=5" defer></script>
+<script src="./planner.js?v=6" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -31,6 +31,7 @@
       <button type="button" id="map-all">查看全部点位</button>
       <button type="button" id="map-to-plan">我的一日计划</button>
     </div>
+    <ul id="map-legend" class="map-legend" aria-label="地图标记图例"></ul>
     <div class="map-layout">
       <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
       <div class="map-directory">

@@ -98,15 +98,58 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
   overflow-wrap: anywhere;
 }
 #map-list .add-stop { border-color: transparent; }
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 13px;
+  margin: 0 0 11px;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: .75rem;
+}
+.map-legend li { display: flex; align-items: center; gap: 4px; }
+.map-symbol, .map-pin { background: var(--marker-color, #52634b); color: #fff; }
+.map-symbol {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+}
+.map-symbol svg { width: 13px; height: 13px; }
+.map-pin svg { width: 17px; height: 17px; }
+.map-type-restaurant { --marker-color: #9d3b24; }
+.map-type-coffee { --marker-color: #704625; }
+.map-type-amusement { --marker-color: #00717a; }
+.map-type-stage { --marker-color: #98473a; }
+.map-type-museum { --marker-color: #2e5a9c; }
+.map-type-bar { --marker-color: #78418b; }
+.map-type-outdoors { --marker-color: #3a7148; }
+.map-type-activity { --marker-color: #925016; }
+.map-type-shopping { --marker-color: #9b3a61; }
+.map-type-transport { --marker-color: #475b70; }
 .map-pin {
   display: grid;
   place-items: center;
   border: 2px solid #fff;
   border-radius: 50%;
-  background: #863924;
-  color: white;
   box-shadow: 0 1px 4px #23201980;
   font: 700 12px/1 system-ui, sans-serif;
+}
+.map-pin-order {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  min-width: 16px;
+  padding-inline: 2px;
+  border: 1px solid var(--marker-color);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 10px;
+  line-height: 14px;
+  text-align: center;
 }
 .map-pin-campus {
   border-radius: 4px;

@@ -29,6 +29,59 @@
     car: { label: '驾车', google: 'driving' }
   };
 
+  const markerTypes = {
+    restaurant: { label: '餐厅', path: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>' },
+    coffee: { label: '咖啡与烘焙', path: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>' },
+    amusement: { label: '游乐场馆', path: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>' },
+    stage: { label: '演出场馆', path: '<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/>' },
+    museum: { label: '博物馆', path: '<path d="m3 9 9-5 9 5H3Zm1 11h16M6 18v-6m6 6v-6m6 6v-6"/>' },
+    bar: { label: '酒吧与夜店', path: '<path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8m1-15 2-3"/>' },
+    outdoors: { label: '景点与公园', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
+    activity: { label: '运动体验', path: '<path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z"/>' },
+    shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' },
+    transport: { label: '交通', path: '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14m-7-8v8M8 18l-2 3m10-3 2 3m-9-6h.01m6 0h.01"/>' }
+  };
+  const categoryTypes = {
+    '咖啡与烘焙': 'coffee',
+    '餐饮夜生活': 'restaurant',
+    '景点公园': 'outdoors',
+    '演出博物馆': 'museum',
+    '运动体验': 'activity',
+    '购物与休闲': 'shopping',
+    '交通与生活': 'transport'
+  };
+  const venueTypes = {
+    bardot: 'bar',
+    dudutki: 'museum',
+    silichy: 'activity',
+    'ferris-wheel': 'amusement',
+    aquapark: 'amusement',
+    zoo: 'amusement',
+    bolshoi: 'stage',
+    circus: 'stage'
+  };
+
+  function markerType(place) {
+    if (place.id.startsWith('nightclub-') || place.id.startsWith('nightlife-')) return 'bar';
+    return venueTypes[place.id] ?? categoryTypes[place.note.category] ?? 'outdoors';
+  }
+
+  function markerSymbol(type) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
+      markerTypes[type].path + '</svg>';
+  }
+
+  const legend = document.querySelector('#map-legend');
+  for (const [type, detail] of Object.entries(markerTypes)) {
+    const item = document.createElement('li');
+    const icon = document.createElement('span');
+    icon.className = 'map-symbol map-type-' + type;
+    icon.innerHTML = markerSymbol(type);
+    item.append(icon, detail.label);
+    legend.append(item);
+  }
+
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey));
     if (saved && Array.isArray(saved.stops)) {
@@ -343,14 +396,15 @@
       for (const point of place.points) {
         if (!map) continue;
         const isCampus = place.id === campus.id;
-        const number = usePlan && !isCampus ? String(index + 1) : '';
+        const type = markerType(place);
+        const order = usePlan ? '<span class="map-pin-order">' + (index + 1) + '</span>' : '';
         const title = point.label || place.title;
         const icon = L.divIcon({
-          className: isCampus ? 'map-pin map-pin-campus' : 'map-pin',
-          html: isCampus ? 'BNTU' : number,
-          iconSize: isCampus ? [60, 31] : [23, 23],
-          iconAnchor: isCampus ? [30, 35] : [11, 11],
-          popupAnchor: [0, isCampus ? -34 : -10]
+          className: isCampus ? 'map-pin map-pin-campus' : 'map-pin map-type-' + type,
+          html: isCampus ? 'BNTU' : markerSymbol(type) + order,
+          iconSize: isCampus ? [60, 31] : [27, 27],
+          iconAnchor: isCampus ? [30, 35] : [13, 13],
+          popupAnchor: [0, isCampus ? -34 : -13]
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
           .bindPopup(() => popupContent(place, point, marker)).addTo(markers);
