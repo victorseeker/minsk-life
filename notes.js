@@ -1768,45 +1768,6 @@ window.minskNotes = [
   },
   {
     "category": "餐饮夜生活",
-    "title": "Club 58（已停业）",
-    "summary": "原帖提到的独立大道夜店。地图和商家目录均显示已停业，地址保留作原址参考。",
-    "place": "просп. Независимости, 58, корп. 1",
-    "tip": "",
-    "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
-    "image": "./media/nightclub-club58.webp",
-    "activities": "原俱乐部位于独立大道 58 号 1 栋，靠近雅库布·科拉斯广场。旧图集还能看到入口招牌和店内座位。",
-    "price": "俱乐部已停业，暂无现行消费价格。",
-    "address": "просп. Независимости, 58, корп. 1，明斯克",
-    "destination": "проспект Независимости 58 корпус 1, Минск, Беларусь",
-    "yandex": "https://yandex.com/maps/org/31495647597/",
-    "sources": [
-      [
-        "地图营业状态",
-        "https://yandex.by/maps/org/klub_58/31495647597/"
-      ],
-      [
-        "商家目录营业状态",
-        "https://restaurantguru.ru/Club-58-Minsk"
-      ],
-      [
-        "封面：原俱乐部门口",
-        "https://yandex.com/maps/org/klub_58/31495647597/gallery/"
-      ]
-    ],
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
-    ],
-    "gallery": [
-      {
-        "image": "./media/nightclub-club58-detail.webp",
-        "description": "原俱乐部室内座位",
-        "credit": "Yandex Maps 俱乐部旧图集",
-        "source": "https://yandex.com/maps/org/klub_58/31495647597/gallery/"
-      }
-    ]
-  },
-  {
-    "category": "餐饮夜生活",
     "title": "Madmen 夜店",
     "summary": "上城国际街的一家酒吧夜店。想找 DJ、舞池和酒吧，可以先看周末安排。",
     "place": "ул. Интернациональная, 25А",
