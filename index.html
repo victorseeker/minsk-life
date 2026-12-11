@@ -8,12 +8,12 @@
 <title>Minsk Life</title>
 <link rel="stylesheet" href="./site.css?v=10">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=8">
+<link rel="stylesheet" href="./planner.css?v=9">
 <script src="./notes.js?v=17" defer></script>
-<script src="./site.js?v=10" defer></script>
+<script src="./site.js?v=11" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./map-places.js?v=8" defer></script>
-<script src="./planner.js?v=9" defer></script>
+<script src="./map-places.js?v=9" defer></script>
+<script src="./planner.js?v=10" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -25,11 +25,10 @@
       <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
-  <section class="location-map" id="map-panel" aria-label="明斯克互动地图" tabindex="-1">
+  <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <div class="map-toolbar">
       <button type="button" id="map-campus">以 BNTU 为中心</button>
       <button type="button" id="map-all">查看全部点位</button>
-      <button type="button" id="map-to-plan">我的一日计划</button>
     </div>
     <ul id="map-legend" class="map-legend" aria-label="地图标记图例"></ul>
     <div class="map-layout">
@@ -52,11 +51,7 @@
     </div>
     <div class="directory-tools">
       <p class="count" id="count" role="status"></p>
-      <div class="guide-actions">
-        <button type="button" id="open-plan" aria-haspopup="dialog">一日计划 <span id="plan-count" hidden></span></button>
-      </div>
     </div>
-    <p class="sr" id="plan-feedback" role="status"></p>
     <div class="grid" id="cards"></div>
     <p class="empty" id="empty" hidden>没有匹配结果。试试更短的地名或切回「全部」。</p>
     <noscript>请启用 JavaScript 查看收藏笔记。</noscript>
@@ -82,7 +77,6 @@
       <h3>地点</h3>
       <p id="note-address"></p>
       <div class="map-links" id="note-maps"></div>
-      <button class="add-stop note-add" type="button" data-plan-place>＋ 加入计划</button>
       <p class="note-tip" id="note-tip" hidden></p>
       <section class="note-gallery" aria-labelledby="note-gallery-title" hidden>
         <h3 id="note-gallery-title">实景照片</h3>
@@ -94,21 +88,6 @@
     </div>
   </article>
 </dialog>
-<dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
-  <header class="guide-header">
-    <h2 id="guide-title">一日计划</h2>
-    <form method="dialog"><button class="guide-close" aria-label="关闭一日计划" autofocus>×</button></form>
-  </header>
-  <section id="plan-panel">
-    <div class="plan-toolbar">
-      <label for="plan-date">出发日期 <input type="date" id="plan-date"></label>
-      <button type="button" id="plan-map">在地图查看计划</button>
-    </div>
-    <p id="plan-empty">在地点卡片或地图里点击「加入计划」，把想去的地方加到这里。</p>
-    <ol id="plan-stops"></ol>
-    <p class="plan-storage" id="plan-storage"></p>
-  </section>
-</dialog>
 <template id="card-template">
   <article class="card">
     <div class="card-image"><img alt="" width="480" height="320" loading="lazy" decoding="async"></div>
@@ -119,7 +98,6 @@
       <p class="place"></p>
       <div class="card-controls">
         <button class="card-open" type="button" aria-haspopup="dialog">查看详情<span class="card-photo-count" hidden></span> <span aria-hidden="true">↗</span></button>
-        <button class="add-stop card-add" type="button" data-plan-place>＋ 加入计划</button>
       </div>
     </div>
   </article>
