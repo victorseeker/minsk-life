@@ -120,6 +120,7 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 .map-symbol svg { width: 13px; height: 13px; }
 .map-pin svg { width: 17px; height: 17px; }
 .map-type-restaurant { --marker-color: #9d3b24; }
+.map-type-chinese { --marker-color: #13634f; }
 .map-type-coffee { --marker-color: #704625; }
 .map-type-amusement { --marker-color: #00717a; }
 .map-type-stage { --marker-color: #98473a; }

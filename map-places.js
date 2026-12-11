@@ -40,6 +40,71 @@ window.minskMapPlaces = {
       ]
     },
     {
+      "id": "chinese-nihao",
+      "title": "Ni Hao 中式自助餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.899015,
+            27.561074
+          ],
+          "source": "https://yandex.com/maps/org/106859838930/"
+        }
+      ]
+    },
+    {
+      "id": "chinese-si-yue",
+      "title": "Si Yue 中餐馆",
+      "points": [
+        {
+          "coordinates": [
+            53.92189,
+            27.566526
+          ],
+          "source": "https://yandex.com/maps/org/57358418918/"
+        }
+      ]
+    },
+    {
+      "id": "chinese-kungfu",
+      "title": "Kungfu 中餐小馆",
+      "points": [
+        {
+          "coordinates": [
+            53.897904,
+            27.526962
+          ],
+          "source": "https://yandex.com/maps/org/234354141092/"
+        }
+      ]
+    },
+    {
+      "id": "chinese-yangtze",
+      "title": "Yangtze 扬子中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.903998,
+            27.556189
+          ],
+          "source": "https://yandex.com/maps/org/1231432787/"
+        }
+      ]
+    },
+    {
+      "id": "chinese-malatang",
+      "title": "Malatang 麻辣烫（独立广场店）",
+      "points": [
+        {
+          "coordinates": [
+            53.893485,
+            27.542044
+          ],
+          "source": "https://yandex.com/maps/org/35249671794/"
+        }
+      ]
+    },
+    {
       "id": "zerno",
       "title": "Zerno 咖啡（独立大道店）",
       "points": [

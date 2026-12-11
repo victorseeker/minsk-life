@@ -1,5 +1,206 @@
 window.minskNotes = [
   {
+    "category": "中餐厅",
+    "title": "Ni Hao 中式自助餐厅",
+    "summary": "列宁街上、国家美术馆对面的中餐厅，适合逛完展过来吃顿饭。",
+    "place": "ул. Ленина, 13，2 号入口",
+    "tip": "店所在的转角楼也会标成卡尔·马克思街 30 号，找列宁街一侧的餐厅招牌。",
+    "originalTitle": "",
+    "image": "./media/chinese-nihao.webp",
+    "activities": "当地媒体体验过店内的中式自助，报导提到鱼、肉丸、炒菜和凉菜。想吃自助的话，进门先问当天供应的时段和计费方式。",
+    "price": "Onlíner 2025 年探店记录的两小时自助为 30 BYN，饮料另计。当前自助价格请向店家确认。",
+    "address": "ул. Ленина, 13，2 号入口，明斯克",
+    "destination": "НиХао, ул. Ленина, 13, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/106859838930/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/1075-nihao-0cfe5d"
+      ],
+      [
+        "当地报道与历史自助参考价",
+        "https://people.onliner.by/2025/08/14/bezlimitnye-zavedeniya"
+      ],
+      [
+        "入口地图与营业资料",
+        "https://yandex.by/maps/org/nikhao/106859838930/"
+      ],
+      [
+        "封面：餐厅入口",
+        "https://yandex.by/maps/org/nikhao/106859838930/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/chinese-nihao-detail.webp",
+        "description": "餐厅内的自助餐台",
+        "credit": "场地实景图",
+        "source": "https://www.websmi.by/2025/02/aziya-v-minske-aromaty-i-vkusy-restorana-ni-hao/"
+      }
+    ]
+  },
+  {
+    "category": "中餐厅",
+    "title": "Si Yue 中餐馆",
+    "summary": "维拉·霍鲁热伊街的中餐馆。几个人来，可以点份凉菜再分两样热菜。",
+    "place": "ул. Веры Хоружей, 22",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/chinese-si-yue.webp",
+    "activities": "公开菜单有蒜味拍黄瓜、宫保鸡丁和脆皮鹌鹑。怕辣可以先问店员哪些菜可以调整辣度，再决定怎么搭配。",
+    "price": "已查到公开菜式，菜单将价格列为询价。出发前可向店家问当日菜单。",
+    "address": "ул. Веры Хоружей, 22，明斯克",
+    "destination": "Си Юе, ул. Веры Хоружей, 22, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/57358418918/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/880-ci-yue-9e23fc"
+      ],
+      [
+        "公开菜式与报价方式",
+        "https://ciue.relax.by/pricing/"
+      ],
+      [
+        "场地资料",
+        "https://ciue.relax.by/"
+      ],
+      [
+        "封面：餐厅外观",
+        "https://yandex.com/maps/org/si_yue/57358418918/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "中餐厅",
+    "title": "Kungfu 中餐小馆",
+    "summary": "卡尔·李卜克内西特街 70 号的小馆，适合想简单吃顿中餐的时候。",
+    "place": "ул. Карла Либкнехта, 70，1 层",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/chinese-kungfu.webp",
+    "activities": "从巴胡舍维奇广场一带过去，可以先看看当天的热菜和套餐。地图食客多次提到分量足，两人来可以先点一两份分着吃，吃完再补。",
+    "price": "Restaurant Guru 给出每位最高约 29 BYN 的预算参考。实际菜价和套餐以当天菜单为准。",
+    "address": "ул. Карла Либкнехта, 70，1 层，明斯克",
+    "destination": "Кунг-фу, ул. Карла Либкнехта, 70, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/234354141092/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/745-kungfu-01675f"
+      ],
+      [
+        "商家目录与预算参考",
+        "https://restaurantguru.ru/Kafe-KungFu-Minsk"
+      ],
+      [
+        "店址与入口",
+        "https://yandex.by/maps/org/kung_fu/234354141092/"
+      ],
+      [
+        "封面：餐厅门面",
+        "https://yandex.com/maps/org/kung_fu/234354141092/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/chinese-kungfu-detail.webp",
+        "description": "该店地图图集里的餐点",
+        "credit": "场地实景图",
+        "source": "https://yandex.com/maps/org/kung_fu/234354141092/"
+      }
+    ]
+  },
+  {
+    "category": "中餐厅",
+    "title": "Yangtze 扬子中餐厅",
+    "summary": "自由广场 8 号的中式桌餐餐厅，从上城散步回来可以在这里坐下来吃。",
+    "place": "пл. Свободы, 8，1 层",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/chinese-yangtze.webp",
+    "activities": "想尝几道菜，可以先点一份扬州炒饭配两道热菜，大家分着吃。想吃特定菜品或周末多人用餐，可提前问当天供应情况。",
+    "price": "Yandex Maps 中餐厅目录列人均 40–55 BYN，属于预算参考。",
+    "address": "пл. Свободы, 8，1 层，明斯克",
+    "destination": "Янцзы, площадь Свободы, 8, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/1231432787/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/924-yanczy-44e1a4"
+      ],
+      [
+        "餐厅官网",
+        "https://yangtze.by/"
+      ],
+      [
+        "人均预算参考",
+        "https://yandex.com/maps/157/minsk/category/restaurant/184106394/filter/type_cuisine/chinese_cuisine/"
+      ],
+      [
+        "菜式与分店信息",
+        "https://restaurantguru.ru/Yanszy-Minsk"
+      ],
+      [
+        "封面：餐厅用餐区",
+        "https://yangtze.by/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/chinese-yangtze-detail.webp",
+        "description": "自由广场的临街门面",
+        "credit": "场地实景图",
+        "source": "https://yangtze.by/"
+      }
+    ]
+  },
+  {
+    "category": "中餐厅",
+    "title": "Malatang 麻辣烫（独立广场店）",
+    "summary": "苏维埃街 2 号的称重麻辣烫，想吃什么先自己夹，再选汤底。",
+    "place": "ул. Советская, 2",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/chinese-malatang.webp",
+    "activities": "从冷柜挑肉片、豆腐、菌菇、菜和面后称重。第一次去可以先少夹一点，到称重台再确认辣度、汤底费用和总价。",
+    "price": "该分店的用餐反馈曾记录食材 6 BYN／100 克、汤底 3 BYN。以店内当日称重价目为准。",
+    "address": "ул. Советская, 2，明斯克",
+    "destination": "Малатан, Советская улица, 2, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/35249671794/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/216432-malatan-d8619b"
+      ],
+      [
+        "分店地址与营业信息",
+        "https://yandex.by/maps/org/malatan/35249671794/"
+      ],
+      [
+        "该分店用餐参考价",
+        "https://yandex.by/maps/org/malatan/35249671794/panorama/"
+      ],
+      [
+        "封面：店铺临街外观",
+        "https://yandex.com/maps/org/malatan/35249671794/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/chinese-malatang-detail.webp",
+        "description": "自选食材冷柜",
+        "credit": "场地实景图",
+        "source": "https://yandex.com/maps/org/malatan/35249671794/"
+      }
+    ]
+  },
+  {
     "category": "咖啡与烘焙",
     "title": "Zerno 咖啡（独立大道店）",
     "summary": "逛完胜利广场，可以沿独立大道走来喝杯咖啡。",

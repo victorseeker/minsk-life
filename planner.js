@@ -31,6 +31,7 @@
 
   const markerTypes = {
     restaurant: { label: '餐厅', path: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>' },
+    chinese: { label: '中餐厅', path: '<path d="M3 12h18c0 5-3 8-7 8h-4c-4 0-7-3-7-8Zm5 10h8M4 5l15 4M7 2l13 4"/>' },
     coffee: { label: '咖啡与烘焙', path: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>' },
     amusement: { label: '游乐体验', path: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>' },
     stage: { label: '演出场馆', path: '<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/>' },
@@ -46,6 +47,7 @@
   const categoryTypes = {
     '咖啡与烘焙': 'coffee',
     '餐饮夜生活': 'restaurant',
+    '中餐厅': 'chinese',
     '景点公园': 'outdoors',
     '游乐体验': 'amusement',
     '演出博物馆': 'museum',
