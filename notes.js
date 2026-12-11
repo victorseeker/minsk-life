@@ -1768,54 +1768,118 @@ window.minskNotes = [
   },
   {
     "category": "餐饮夜生活",
-    "title": "明斯克夜店路线",
-    "summary": "原帖把市中心和城市西边的场地对照介绍，点名 Club 58、Madmen 和 Re:Public。",
-    "place": "独立大道 · 上城 · Кунцевщина",
-    "tip": "营业日期、着装要求和返程交通建议当晚确认。",
+    "title": "Club 58（已停业）",
+    "summary": "原帖提到的独立大道夜店。地图和商家目录均显示已停业，地址保留作原址参考。",
+    "place": "просп. Независимости, 58, корп. 1",
+    "tip": "",
     "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
-    "image": "./media/minsk-nightlife.webp",
-    "activities": "原帖将 Club 58、Madmen 和 Re:Public 作为几种夜间去处。可按当晚演出、DJ 和返程线路选一家，出发前查看着装、年龄和入场规定。",
-    "price": "Club 58 地图页列人均 40 BYN 起，属于消费参考。门票、卡座和其他场地按当晚活动确认。",
-    "address": "Club 58、Madmen 和 Re:Public 分布于明斯克不同街区，以下来源可分别打开。",
-    "destination": "",
+    "image": "./media/nightclub-club58.webp",
+    "activities": "原俱乐部位于独立大道 58 号 1 栋，靠近雅库布·科拉斯广场。旧图集还能看到入口招牌和店内座位。",
+    "price": "俱乐部已停业，暂无现行消费价格。",
+    "address": "просп. Независимости, 58, корп. 1，明斯克",
+    "destination": "проспект Независимости 58 корпус 1, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/31495647597/",
     "sources": [
       [
-        "Club 58 地图与费用",
+        "地图营业状态",
         "https://yandex.by/maps/org/klub_58/31495647597/"
       ],
       [
-        "Madmen 地图",
-        "https://yandex.by/maps/org/madmen/207516726147/"
+        "商家目录营业状态",
+        "https://restaurantguru.ru/Club-58-Minsk"
       ],
       [
-        "Re:Public 场地资料",
-        "https://re-public.relax.by/"
-      ],
-      [
-        "封面：明斯克河畔夜景",
-        "https://www.pexels.com/photo/evening-cityscape-in-minsk-by-the-river-33679903/"
+        "封面：原俱乐部门口",
+        "https://yandex.com/maps/org/klub_58/31495647597/gallery/"
       ]
     ],
-    "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
     ],
     "gallery": [
       {
-        "image": "./media/gallery/26-commons-2.webp",
-        "description": "明斯克上城 Zybitskaya 街的露台",
-        "credit": "摄影：Homoatrox",
-        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p04.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
+        "image": "./media/nightclub-club58-detail.webp",
+        "description": "原俱乐部室内座位",
+        "credit": "Yandex Maps 俱乐部旧图集",
+        "source": "https://yandex.com/maps/org/klub_58/31495647597/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Madmen 夜店",
+    "summary": "上城国际街的一家酒吧夜店。想找 DJ、舞池和酒吧，可以先看周末安排。",
+    "place": "ул. Интернациональная, 25А",
+    "tip": "场地电话 +375 29 687-99-99。",
+    "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
+    "image": "./media/nightclub-madmen.webp",
+    "activities": "从十月广场地铁站步行可到。公开资料列有舞池、DJ 和电子舞曲。同行人数多的话，先问当晚入场规则、着装要求和座位预订条件。",
+    "price": "地图资料列啤酒 6–20 BYN，供酒水预算参考。门票和订桌费用按当晚安排确认。",
+    "address": "ул. Интернациональная, 25А，明斯克",
+    "destination": "Madmen, ул. Интернациональная, 25А, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/207516726147/",
+    "sources": [
+      [
+        "地址、节目类型与酒水价",
+        "https://yandex.com/maps/org/madmen/207516726147/"
+      ],
+      [
+        "场地目录",
+        "https://madmen.relax.by/"
+      ],
+      [
+        "封面：室内吧台与座位",
+        "https://zabava.by/madmen"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
+    ],
+    "gallery": [
       {
-        "image": "./media/gallery/26-commons-4.webp",
-        "description": "从高处看上城酒吧街",
-        "credit": "摄影：Homoatrox",
-        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        "image": "./media/nightclub-madmen-detail.webp",
+        "description": "吧台近景",
+        "credit": "Zabava 场地实景图",
+        "source": "https://zabava.by/madmen"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Re:Public 音乐俱乐部",
+    "summary": "明斯克西边的演出和舞池场地，靠近 Кунцевщина 地铁站，常有复古迪斯科。",
+    "place": "ул. Притыцкого, 62М",
+    "tip": "场次与订桌咨询 +375 29 110-35-35。",
+    "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
+    "image": "./media/nightclub-republic.webp",
+    "activities": "想去跳舞，可以先看官网上的 80、90、00 年代舞曲之夜。想听现场就按当期演出选日期。晚上出门前看清门票、入场时间和返程安排。",
+    "price": "官网 2026 年 12 月 11 日和 12 日复古舞会列入场 30 BYN，订桌另计。其他场次以对应活动为准。",
+    "address": "ул. Притыцкого, 62М，明斯克",
+    "destination": "Re:Public, ул. Притыцкого, 62М, Минск, Беларусь",
+    "yandex": "https://yandex.com/maps/org/1098018404/",
+    "sources": [
+      [
+        "官网活动与票价",
+        "https://republic-club.by/"
+      ],
+      [
+        "场地地址与近期公告",
+        "https://yandex.by/maps/org/re_public/1098018404/"
+      ],
+      [
+        "封面：俱乐部入口",
+        "https://yandex.by/maps/org/re_public/1098018404/"
+      ]
+    ],
+    "originals": [
+      "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
+    ],
+    "gallery": [
+      {
+        "image": "./media/nightclub-republic-detail.webp",
+        "description": "舞池活动现场",
+        "credit": "Re:Public 官网",
+        "source": "https://republic-club.by/"
       }
     ]
   },

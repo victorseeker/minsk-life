@@ -532,31 +532,41 @@ window.minskMapPlaces = {
       ]
     },
     {
-      "id": "nightclub-guide",
-      "title": "明斯克夜店路线",
+      "id": "nightclub-club58",
+      "title": "Club 58（已停业）",
       "points": [
         {
           "coordinates": [
             53.917821,
             27.591122
           ],
-          "label": "Club 58",
-          "source": "https://yandex.com/maps/org/31495647597/"
-        },
+          "source": "https://yandex.com/maps/org/31495647597/",
+          "hint": "俱乐部已停业，标记为原址。"
+        }
+      ]
+    },
+    {
+      "id": "nightclub-madmen",
+      "title": "Madmen 夜店",
+      "points": [
         {
           "coordinates": [
             53.904233,
             27.5588
           ],
-          "label": "Madmen",
           "source": "https://yandex.com/maps/org/207516726147/"
-        },
+        }
+      ]
+    },
+    {
+      "id": "nightclub-republic",
+      "title": "Re:Public 音乐俱乐部",
+      "points": [
         {
           "coordinates": [
             53.907873,
             27.458593
           ],
-          "label": "Re:Public",
           "source": "https://yandex.com/maps/org/1098018404/"
         }
       ]
@@ -729,6 +739,92 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/233736451260/"
         }
       ]
+    }
+  ],
+  "archived": [
+    {
+      "id": "nightclub-guide",
+      "title": "明斯克夜店路线",
+      "points": [
+        {
+          "coordinates": [
+            53.917821,
+            27.591122
+          ],
+          "label": "Club 58",
+          "source": "https://yandex.com/maps/org/31495647597/",
+          "hint": "俱乐部已停业，标记为原址。"
+        },
+        {
+          "coordinates": [
+            53.904233,
+            27.5588
+          ],
+          "label": "Madmen",
+          "source": "https://yandex.com/maps/org/207516726147/"
+        },
+        {
+          "coordinates": [
+            53.907873,
+            27.458593
+          ],
+          "label": "Re:Public",
+          "source": "https://yandex.com/maps/org/1098018404/"
+        }
+      ],
+      "note": {
+        "category": "餐饮夜生活",
+        "title": "明斯克夜店路线",
+        "summary": "原帖提到 Club 58、Madmen 和 Re:Public，首页已为三家分别设立独立卡片。",
+        "place": "独立大道 · 上城 · Кунцевщина",
+        "tip": "营业日期、着装要求和返程交通建议当晚确认。",
+        "originalTitle": "白俄罗斯自由行明斯克夜店攻略（一篇就够）",
+        "image": "./media/minsk-nightlife.webp",
+        "activities": "Club 58 现已停业，原址留作参考。Madmen 和 Re:Public 的当期节目与入场信息见各自卡片。",
+        "price": "消费和票价请看各场地当前信息。",
+        "address": "Club 58、Madmen 和 Re:Public 分布于明斯克不同街区，以下来源可分别打开。",
+        "destination": "",
+        "sources": [
+          [
+            "Club 58 地图与费用",
+            "https://yandex.by/maps/org/klub_58/31495647597/"
+          ],
+          [
+            "Madmen 地图",
+            "https://yandex.by/maps/org/madmen/207516726147/"
+          ],
+          [
+            "Re:Public 场地资料",
+            "https://re-public.relax.by/"
+          ],
+          [
+            "封面：明斯克河畔夜景",
+            "https://www.pexels.com/photo/evening-cityscape-in-minsk-by-the-river-33679903/"
+          ]
+        ],
+        "yandex": "",
+        "originals": [
+          "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
+        ],
+        "gallery": [
+          {
+            "image": "./media/gallery/26-commons-2.webp",
+            "description": "明斯克上城 Zybitskaya 街的露台",
+            "credit": "摄影：Homoatrox",
+            "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p04.jpg",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          {
+            "image": "./media/gallery/26-commons-4.webp",
+            "description": "从高处看上城酒吧街",
+            "credit": "摄影：Homoatrox",
+            "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ]
+      }
     }
   ]
 };

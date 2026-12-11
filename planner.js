@@ -1,9 +1,9 @@
 (() => {
-  const { campus, entries } = window.minskMapPlaces;
+  const { campus, entries, archived = [] } = window.minskMapPlaces;
   const notesByTitle = new Map([...notes, campus.note].map(note => [note.title, note]));
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
-  const byId = new Map(places.map(place => [place.id, place]));
-  const byTitle = new Map(places.map(place => [place.title, place]));
+  const byId = new Map([...places, ...archived].map(place => [place.id, place]));
+  const byTitle = new Map([...places, ...archived].map(place => [place.title, place]));
   const campusPlace = byId.get(campus.id);
   const storageKey = 'minsk-life-day-plan-v1';
   const dialog = document.querySelector('#guide-dialog');
