@@ -97,7 +97,15 @@ button { cursor: pointer; }
 .card h3 { margin-top: 5px; font: 700 clamp(1.15rem, 2.1vw, 1.58rem)/1.33 var(--serif); overflow-wrap: anywhere; }
 .summary { margin-top: 7px; color: #3e392f; font-size: .91rem; line-height: 1.68; }
 .place { margin-top: 9px; color: var(--muted); font-size: .76rem; overflow-wrap: anywhere; }
-.card-walk { margin-top: 3px; color: var(--muted); font-size: .76rem; }
+.card-travel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+  margin-top: 5px;
+  color: var(--accent);
+  font-size: .82rem;
+  font-weight: 700;
+}
 .card-open {
   margin-top: auto;
   padding: 12px 0 0;

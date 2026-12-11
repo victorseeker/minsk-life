@@ -51,7 +51,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/"
         }
       ],
-      "walkFromCampus": 722
+      "walkFromCampus": 722,
+      "taxiFromCampus": 230
     },
     {
       "id": "service-city-hospital",
@@ -66,7 +67,8 @@ window.minskMapPlaces = {
           "label": "第一市立临床医院 · 3 号内科楼"
         }
       ],
-      "walkFromCampus": 279
+      "walkFromCampus": 279,
+      "taxiFromCampus": 174
     },
     {
       "id": "service-pharmacy-87",
@@ -80,7 +82,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/"
         }
       ],
-      "walkFromCampus": 702
+      "walkFromCampus": 702,
+      "taxiFromCampus": 301
     },
     {
       "id": "service-pharmacy-surganova",
@@ -94,7 +97,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/"
         }
       ],
-      "walkFromCampus": 1366
+      "walkFromCampus": 1366,
+      "taxiFromCampus": 368
     },
     {
       "id": "service-police",
@@ -108,7 +112,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/"
         }
       ],
-      "walkFromCampus": 440
+      "walkFromCampus": 440,
+      "taxiFromCampus": 131
     },
     {
       "id": "service-post-office",
@@ -122,7 +127,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/belpochta_220013/1089659360/"
         }
       ],
-      "walkFromCampus": 444
+      "walkFromCampus": 444,
+      "taxiFromCampus": 163
     },
     {
       "id": "bntu-canteen",
@@ -136,7 +142,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/"
         }
       ],
-      "walkFromCampus": 421
+      "walkFromCampus": 421,
+      "taxiFromCampus": 110
     },
     {
       "id": "bntu-esh-pi",
@@ -150,7 +157,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/yesh_p_/147002131906/"
         }
       ],
-      "walkFromCampus": 1010
+      "walkFromCampus": 1010,
+      "taxiFromCampus": 242
     },
     {
       "id": "bntu-vasilki",
@@ -164,7 +172,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/vasilki/1190776897/"
         }
       ],
-      "walkFromCampus": 798
+      "walkFromCampus": 798,
+      "taxiFromCampus": 274
     },
     {
       "id": "bntu-versailles",
@@ -178,7 +187,8 @@ window.minskMapPlaces = {
           "source": "https://maps.google.com/maps/?daddr=53.9201%2C27.6035"
         }
       ],
-      "walkFromCampus": 876
+      "walkFromCampus": 876,
+      "taxiFromCampus": 361
     },
     {
       "id": "bntu-kofeynik",
@@ -192,7 +202,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/kofeynik/223389188334/"
         }
       ],
-      "walkFromCampus": 356
+      "walkFromCampus": 356,
+      "taxiFromCampus": 167
     },
     {
       "id": "bntu-kofeyok",
@@ -206,7 +217,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/kofeyok/167038615871/"
         }
       ],
-      "walkFromCampus": 716
+      "walkFromCampus": 716,
+      "taxiFromCampus": 227
     },
     {
       "id": "bntu-stolle",
@@ -220,7 +232,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/shtolle/1032930668/"
         }
       ],
-      "walkFromCampus": 490
+      "walkFromCampus": 490,
+      "taxiFromCampus": 188
     },
     {
       "id": "bntu-chelyuskintsev",
@@ -234,7 +247,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/"
         }
       ],
-      "walkFromCampus": 1710
+      "walkFromCampus": 1710,
+      "taxiFromCampus": 292,
+      "taxiNearby": true
     },
     {
       "id": "bntu-friendship",
@@ -248,7 +263,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/"
         }
       ],
-      "walkFromCampus": 2056
+      "walkFromCampus": 2056,
+      "taxiFromCampus": 339,
+      "taxiNearby": true
     },
     {
       "id": "bntu-october",
@@ -262,7 +279,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/zhovten/1049731182/"
         }
       ],
-      "walkFromCampus": 314
+      "walkFromCampus": 314,
+      "taxiFromCampus": 221
     },
     {
       "id": "bntu-academic-book",
@@ -276,7 +294,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/"
         }
       ],
-      "walkFromCampus": 644
+      "walkFromCampus": 644,
+      "taxiFromCampus": 198
     },
     {
       "id": "bntu-freestyle",
@@ -290,7 +309,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/"
         }
       ],
-      "walkFromCampus": 1049
+      "walkFromCampus": 1049,
+      "taxiFromCampus": 341
     },
     {
       "id": "chinese-tang-house",
@@ -304,7 +324,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.by/maps/org/domik_tan/177775475276/"
         }
       ],
-      "walkFromCampus": 1286
+      "walkFromCampus": 1286,
+      "taxiFromCampus": 240
     },
     {
       "id": "chinese-nihao",
@@ -318,7 +339,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/106859838930/"
         }
       ],
-      "walkFromCampus": 2761
+      "walkFromCampus": 2761,
+      "taxiFromCampus": 468
     },
     {
       "id": "chinese-si-yue",
@@ -332,7 +354,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/57358418918/"
         }
       ],
-      "walkFromCampus": 1880
+      "walkFromCampus": 1880,
+      "taxiFromCampus": 363
     },
     {
       "id": "chinese-kungfu",
@@ -346,7 +369,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/234354141092/"
         }
       ],
-      "walkFromCampus": 4858
+      "walkFromCampus": 4858,
+      "taxiFromCampus": 631
     },
     {
       "id": "chinese-yangtze",
@@ -360,7 +384,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1231432787/"
         }
       ],
-      "walkFromCampus": 2767
+      "walkFromCampus": 2767,
+      "taxiFromCampus": 444
     },
     {
       "id": "chinese-malatang",
@@ -374,7 +399,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/35249671794/"
         }
       ],
-      "walkFromCampus": 3782
+      "walkFromCampus": 3782,
+      "taxiFromCampus": 486
     },
     {
       "id": "zerno",
@@ -388,7 +414,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1264246859/"
         }
       ],
-      "walkFromCampus": 1124
+      "walkFromCampus": 1124,
+      "taxiFromCampus": 353
     },
     {
       "id": "brioche",
@@ -402,7 +429,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/233823810455/"
         }
       ],
-      "walkFromCampus": 4471
+      "walkFromCampus": 4471,
+      "taxiFromCampus": 528
     },
     {
       "id": "thierry",
@@ -416,7 +444,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/19560120977/"
         }
       ],
-      "walkFromCampus": 9462
+      "walkFromCampus": 9462,
+      "taxiFromCampus": 1044
     },
     {
       "id": "varka",
@@ -430,7 +459,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/83168319581/"
         }
       ],
-      "walkFromCampus": 4884
+      "walkFromCampus": 4884,
+      "taxiFromCampus": 679
     },
     {
       "id": "kuhmistr",
@@ -444,7 +474,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1295125111/"
         }
       ],
-      "walkFromCampus": 2445
+      "walkFromCampus": 2445,
+      "taxiFromCampus": 411
     },
     {
       "id": "kamyanitsa",
@@ -458,7 +489,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1105966752/"
         }
       ],
-      "walkFromCampus": 2469
+      "walkFromCampus": 2469,
+      "taxiFromCampus": 384
     },
     {
       "id": "brovar",
@@ -472,7 +504,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1209260725/"
         }
       ],
-      "walkFromCampus": 3204
+      "walkFromCampus": 3204,
+      "taxiFromCampus": 637
     },
     {
       "id": "lido",
@@ -486,7 +519,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/105125762303/"
         }
       ],
-      "walkFromCampus": 3202
+      "walkFromCampus": 3202,
+      "taxiFromCampus": 444
     },
     {
       "id": "belkniga",
@@ -500,7 +534,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1077598416/"
         }
       ],
-      "walkFromCampus": 2814
+      "walkFromCampus": 2814,
+      "taxiFromCampus": 375
     },
     {
       "id": "stolitsa",
@@ -514,7 +549,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1206735164/"
         }
       ],
-      "walkFromCampus": 3363
+      "walkFromCampus": 3363,
+      "taxiFromCampus": 436
     },
     {
       "id": "azgur",
@@ -528,7 +564,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1064662334/"
         }
       ],
-      "walkFromCampus": 2608
+      "walkFromCampus": 2608,
+      "taxiFromCampus": 379
     },
     {
       "id": "theatre-museum",
@@ -542,7 +579,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1068276214/"
         }
       ],
-      "walkFromCampus": 2532
+      "walkFromCampus": 2532,
+      "taxiFromCampus": 426
     },
     {
       "id": "national-library",
@@ -556,7 +594,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/136063584592/"
         }
       ],
-      "walkFromCampus": 3308
+      "walkFromCampus": 3308,
+      "taxiFromCampus": 570
     },
     {
       "id": "market",
@@ -570,7 +609,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1243559017/"
         }
       ],
-      "walkFromCampus": 1241
+      "walkFromCampus": 1241,
+      "taxiFromCampus": 267
     },
     {
       "id": "october-street",
@@ -584,7 +624,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/76875993114/"
         }
       ],
-      "walkFromCampus": 3712
+      "walkFromCampus": 3712,
+      "taxiFromCampus": 560
     },
     {
       "id": "art-museum",
@@ -598,7 +639,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/116256766147/"
         }
       ],
-      "walkFromCampus": 2795
+      "walkFromCampus": 2795,
+      "taxiFromCampus": 465
     },
     {
       "id": "dudutki",
@@ -612,7 +654,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1148553172/"
         }
       ],
-      "walkFromCampus": 37983
+      "walkFromCampus": 37983,
+      "taxiFromCampus": 3274
     },
     {
       "id": "botanical-garden",
@@ -626,7 +669,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1118304642/"
         }
       ],
-      "walkFromCampus": 1674
+      "walkFromCampus": 1674,
+      "taxiFromCampus": 260,
+      "taxiNearby": true
     },
     {
       "id": "loshitsa",
@@ -640,7 +685,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/68942779547/"
         }
       ],
-      "walkFromCampus": 7647
+      "walkFromCampus": 7647,
+      "taxiFromCampus": 896,
+      "taxiNearby": true
     },
     {
       "id": "gates",
@@ -654,7 +701,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/43868127704/"
         }
       ],
-      "walkFromCampus": 3678
+      "walkFromCampus": 3678,
+      "taxiFromCampus": 489
     },
     {
       "id": "gum",
@@ -668,7 +716,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1272491908/"
         }
       ],
-      "walkFromCampus": 2679
+      "walkFromCampus": 2679,
+      "taxiFromCampus": 362
     },
     {
       "id": "ferris-wheel",
@@ -682,7 +731,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/226660023321/"
         }
       ],
-      "walkFromCampus": 2103
+      "walkFromCampus": 2103,
+      "taxiFromCampus": 391,
+      "taxiNearby": true
     },
     {
       "id": "cat-museum",
@@ -696,7 +747,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1034023234/"
         }
       ],
-      "walkFromCampus": 2590
+      "walkFromCampus": 2590,
+      "taxiFromCampus": 376
     },
     {
       "id": "war-museum",
@@ -710,7 +762,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1082640705/"
         }
       ],
-      "walkFromCampus": 3389
+      "walkFromCampus": 3389,
+      "taxiFromCampus": 399,
+      "taxiNearby": true
     },
     {
       "id": "bardot",
@@ -724,7 +778,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/222761040821/"
         }
       ],
-      "walkFromCampus": 3298
+      "walkFromCampus": 3298,
+      "taxiFromCampus": 543
     },
     {
       "id": "outleto",
@@ -738,7 +793,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1243149652/"
         }
       ],
-      "walkFromCampus": 6041
+      "walkFromCampus": 6041,
+      "taxiFromCampus": 756
     },
     {
       "id": "sunny-valley",
@@ -752,7 +808,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/71750075687/"
         }
       ],
-      "walkFromCampus": 8593
+      "walkFromCampus": 8593,
+      "taxiFromCampus": 1051,
+      "taxiNearby": true
     },
     {
       "id": "katay",
@@ -766,7 +824,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1334127637/"
         }
       ],
-      "walkFromCampus": 5933
+      "walkFromCampus": 5933,
+      "taxiFromCampus": 882
     },
     {
       "id": "zoo",
@@ -780,7 +839,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1084272096/"
         }
       ],
-      "walkFromCampus": 7867
+      "walkFromCampus": 7867,
+      "taxiFromCampus": 1016
     },
     {
       "id": "misuli",
@@ -796,7 +856,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/156078089644/"
         }
       ],
-      "walkFromCampus": 5396
+      "walkFromCampus": 5396,
+      "taxiFromCampus": 656
     },
     {
       "id": "bolshoi",
@@ -810,7 +871,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1090167548/"
         }
       ],
-      "walkFromCampus": 2239
+      "walkFromCampus": 2239,
+      "taxiFromCampus": 337
     },
     {
       "id": "horse-riding",
@@ -829,7 +891,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1113103649/"
         }
       ],
-      "walkFromCampus": 25488
+      "walkFromCampus": 25488,
+      "taxiFromCampus": 2059
     },
     {
       "id": "nemiga-ice",
@@ -843,7 +906,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1370199110/"
         }
       ],
-      "walkFromCampus": 3177
+      "walkFromCampus": 3177,
+      "taxiFromCampus": 524
     },
     {
       "id": "falcon",
@@ -857,7 +921,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/228076433296/"
         }
       ],
-      "walkFromCampus": 5079
+      "walkFromCampus": 5079,
+      "taxiFromCampus": 636
     },
     {
       "id": "silichy",
@@ -871,7 +936,9 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/33457072665/"
         }
       ],
-      "walkFromCampus": 31724
+      "walkFromCampus": 31724,
+      "taxiFromCampus": 1899,
+      "taxiNearby": true
     },
     {
       "id": "nightclub-madmen",
@@ -885,7 +952,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/207516726147/"
         }
       ],
-      "walkFromCampus": 2586
+      "walkFromCampus": 2586,
+      "taxiFromCampus": 401
     },
     {
       "id": "nightclub-republic",
@@ -899,7 +967,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1098018404/"
         }
       ],
-      "walkFromCampus": 8079
+      "walkFromCampus": 8079,
+      "taxiFromCampus": 946
     },
     {
       "id": "skykart",
@@ -913,7 +982,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/9371083330/"
         }
       ],
-      "walkFromCampus": 3374
+      "walkFromCampus": 3374,
+      "taxiFromCampus": 542
     },
     {
       "id": "nightlife-pin-code",
@@ -927,7 +997,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1285882639/"
         }
       ],
-      "walkFromCampus": 3762
+      "walkFromCampus": 3762,
+      "taxiFromCampus": 522
     },
     {
       "id": "nightlife-laguna",
@@ -941,7 +1012,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1046604881/"
         }
       ],
-      "walkFromCampus": 6417
+      "walkFromCampus": 6417,
+      "taxiFromCampus": 740
     },
     {
       "id": "nightlife-hot-coffee",
@@ -955,7 +1027,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1710237403/"
         }
       ],
-      "walkFromCampus": 3506
+      "walkFromCampus": 3506,
+      "taxiFromCampus": 637
     },
     {
       "id": "nightlife-gentlemens",
@@ -969,7 +1042,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/194492765048/"
         }
       ],
-      "walkFromCampus": 2573
+      "walkFromCampus": 2573,
+      "taxiFromCampus": 436
     },
     {
       "id": "nightlife-lollipop",
@@ -983,7 +1057,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/61592190451/"
         }
       ],
-      "walkFromCampus": 3530
+      "walkFromCampus": 3530,
+      "taxiFromCampus": 561
     },
     {
       "id": "nightlife-zodiac",
@@ -997,7 +1072,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/23525607334/"
         }
       ],
-      "walkFromCampus": 2590
+      "walkFromCampus": 2590,
+      "taxiFromCampus": 457
     },
     {
       "id": "nightlife-bla-bla",
@@ -1012,7 +1088,8 @@ window.minskMapPlaces = {
           "hint": "标记为酒吧所在楼宇。到达后认准 Bla Bla Bar 招牌。"
         }
       ],
-      "walkFromCampus": 2504
+      "walkFromCampus": 2504,
+      "taxiFromCampus": 442
     },
     {
       "id": "kayak",
@@ -1027,7 +1104,8 @@ window.minskMapPlaces = {
           "hint": "原帖集合点；请与当期运营方确认。"
         }
       ],
-      "walkFromCampus": 7680
+      "walkFromCampus": 7680,
+      "taxiFromCampus": 836
     },
     {
       "id": "circus",
@@ -1041,7 +1119,8 @@ window.minskMapPlaces = {
           "source": "https://bestbelarus.by/services/all/belarussian-state-circus/"
         }
       ],
-      "walkFromCampus": 2136
+      "walkFromCampus": 2136,
+      "taxiFromCampus": 377
     },
     {
       "id": "statehood-museum",
@@ -1057,7 +1136,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1203482669/"
         }
       ],
-      "walkFromCampus": 2627
+      "walkFromCampus": 2627,
+      "taxiFromCampus": 444
     },
     {
       "id": "dinamo",
@@ -1071,7 +1151,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/100596517679/"
         }
       ],
-      "walkFromCampus": 3067
+      "walkFromCampus": 3067,
+      "taxiFromCampus": 534
     },
     {
       "id": "bowling",
@@ -1085,7 +1166,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1060010597/"
         }
       ],
-      "walkFromCampus": 2668
+      "walkFromCampus": 2668,
+      "taxiFromCampus": 472
     },
     {
       "id": "aviation-museum",
@@ -1099,7 +1181,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/88426963089/"
         }
       ],
-      "walkFromCampus": 7202
+      "walkFromCampus": 7202,
+      "taxiFromCampus": 1015
     },
     {
       "id": "minsk-sea",
@@ -1128,7 +1211,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1112910658/"
         }
       ],
-      "walkFromCampus": 1101
+      "walkFromCampus": 1101,
+      "taxiFromCampus": 341
     },
     {
       "id": "aquapark",
@@ -1142,7 +1226,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/1237100308/"
         }
       ],
-      "walkFromCampus": 8996
+      "walkFromCampus": 8996,
+      "taxiFromCampus": 1064
     },
     {
       "id": "legendarium",
@@ -1156,7 +1241,8 @@ window.minskMapPlaces = {
           "source": "https://yandex.com/maps/org/233736451260/"
         }
       ],
-      "walkFromCampus": 3017
+      "walkFromCampus": 3017,
+      "taxiFromCampus": 438
     }
   ],
   "archived": [

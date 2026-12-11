@@ -144,7 +144,9 @@ function openNote(note) {
     note.originals.length === 1 ? '小红书原帖' : '小红书原帖 ' + (index + 1), original
   ]);
   const sourceLinks = [...note.sources, ...originals];
-  if (place?.walkFromCampus) sourceLinks.push(['步行路线估算 · FOSSGIS / OpenStreetMap', 'https://routing.openstreetmap.de/about.html']);
+  if (place?.walkFromCampus || place?.taxiFromCampus) {
+    sourceLinks.push(['路线时间估算 · FOSSGIS / OpenStreetMap', 'https://routing.openstreetmap.de/about.html']);
+  }
   sources.replaceChildren(...sourceLinks.map(([label, href]) => {
     const item = document.createElement('li');
     item.append(externalLink(label, href));
@@ -162,11 +164,19 @@ function makeCard(note) {
   card.querySelector('h3').textContent = note.title;
   card.querySelector('.summary').textContent = note.summary;
   card.querySelector('.place').textContent = note.place;
-  const walkSeconds = placesByTitle.get(note.title)?.walkFromCampus;
-  if (walkSeconds) {
-    const walk = card.querySelector('.card-walk');
-    walk.textContent = '从 BNTU 步行约 ' + formatTravelTime(walkSeconds);
-    walk.hidden = false;
+  const place = placesByTitle.get(note.title);
+  const { walkFromCampus, taxiFromCampus, taxiNearby } = place ?? {};
+  const travel = card.querySelector('.card-travel');
+  const walk = travel.querySelector('.card-walk');
+  const taxi = travel.querySelector('.card-taxi');
+  travel.hidden = !walkFromCampus && !taxiFromCampus;
+  walk.hidden = !walkFromCampus;
+  taxi.hidden = !taxiFromCampus;
+  if (walkFromCampus) walk.textContent = '从 BNTU 步行约 ' + formatTravelTime(walkFromCampus);
+  if (taxiFromCampus) {
+    const label = taxiNearby ? '打车到附近约 ' : '打车约 ';
+    taxi.textContent = (walkFromCampus ? '' : '从 BNTU ') + label + formatTravelTime(taxiFromCampus);
+    if (taxiNearby) taxi.title = '按附近可通车道路估算，不含等车和下车后的步行时间';
   }
   const button = card.querySelector('.card-open');
   const photoCount = note.gallery?.length ?? 0;

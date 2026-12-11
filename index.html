@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life</title>
-<link rel="stylesheet" href="./site.css?v=16">
+<link rel="stylesheet" href="./site.css?v=17">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=15">
 <script src="./notes.js?v=22" defer></script>
-<script src="./map-places.js?v=13" defer></script>
-<script src="./site.js?v=18" defer></script>
+<script src="./map-places.js?v=14" defer></script>
+<script src="./site.js?v=19" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./planner.js?v=18" defer></script>
 </head>
@@ -105,7 +105,10 @@
       <h3></h3>
       <p class="summary"></p>
       <p class="place"></p>
-      <p class="card-walk" hidden></p>
+      <p class="card-travel" hidden>
+        <span class="card-walk" hidden></span>
+        <span class="card-taxi" title="按驾车路线估算，不含等车时间" hidden></span>
+      </p>
       <div class="card-controls">
         <button class="card-open" type="button" aria-haspopup="dialog">查看详情<span class="card-photo-count" hidden></span> <span aria-hidden="true">↗</span></button>
       </div>
