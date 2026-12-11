@@ -6,6 +6,7 @@
   const mapElement = document.querySelector('#places-map');
   const mapSearch = document.querySelector('#map-search');
   const mapList = document.querySelector('#map-list');
+  let selectedType = null;
   let map;
   let markers;
   const markersForPlace = new Map();
@@ -67,10 +68,14 @@
   const legend = document.querySelector('#map-legend');
   for (const [type, detail] of Object.entries(markerTypes)) {
     const item = document.createElement('li');
+    const toggle = button(detail.label, () => filterMap(selectedType === type ? null : type));
+    toggle.dataset.type = type;
+    toggle.setAttribute('aria-pressed', 'false');
     const icon = document.createElement('span');
     icon.className = 'map-symbol map-type-' + type;
     icon.innerHTML = markerSymbol(type);
-    item.append(icon, detail.label);
+    toggle.prepend(icon);
+    item.append(toggle);
     legend.append(item);
   }
 
@@ -101,9 +106,23 @@
     map?.setView(campusPlace.points[0].coordinates, 14);
   }
 
+  function visiblePlaces() {
+    return selectedType ? places.filter(place => place === campusPlace || markerType(place) === selectedType) : places;
+  }
+
+  function filterMap(type) {
+    selectedType = type;
+    for (const toggle of legend.querySelectorAll('button')) {
+      toggle.setAttribute('aria-pressed', String(toggle.dataset.type === type));
+    }
+    if (map) renderMap();
+    else showMap();
+    fitPlaces();
+  }
+
   function fitPlaces() {
     if (!map) return;
-    const positions = places.flatMap(place => place.points.map(point => point.coordinates));
+    const positions = visiblePlaces().flatMap(place => place.points.map(point => point.coordinates));
     if (positions.length) map.fitBounds(positions, { padding: [34, 34], maxZoom: 15 });
     else showCampus();
   }
@@ -233,7 +252,7 @@
   function renderMap() {
     markersForPlace.clear();
     markers?.clearLayers();
-    for (const place of places) {
+    for (const place of visiblePlaces()) {
       const points = [];
       for (const point of place.points) {
         if (!map) continue;
@@ -258,7 +277,7 @@
 
   function renderMapList() {
     const term = mapSearch.value.trim().toLocaleLowerCase();
-    const matching = places.filter(place => [place.title, place.note.address, ...place.points.map(point => point.label || '')]
+    const matching = visiblePlaces().filter(place => [place.title, place.note.address, ...place.points.map(point => point.label || '')]
       .some(value => value.toLocaleLowerCase().includes(term)));
     mapList.replaceChildren(...matching.map(place => {
       const li = document.createElement('li');
@@ -305,8 +324,8 @@
     else showMap();
   });
   document.querySelector('#map-all').addEventListener('click', () => {
-    showMap();
-    fitPlaces();
+    mapSearch.value = '';
+    filterMap(null);
   });
   mapSearch.addEventListener('input', renderMapList);
   renderMapList();
