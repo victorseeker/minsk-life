@@ -40,6 +40,19 @@ window.minskMapPlaces = {
       ]
     },
     {
+      "id": "chinese-tang-house",
+      "title": "唐家小院（Домик Тан）",
+      "points": [
+        {
+          "coordinates": [
+            53.925874,
+            27.606622
+          ],
+          "source": "https://yandex.by/maps/org/domik_tan/177775475276/"
+        }
+      ]
+    },
+    {
       "id": "chinese-nihao",
       "title": "Ni Hao 中式自助餐厅",
       "points": [

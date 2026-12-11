@@ -1,6 +1,53 @@
 window.minskNotes = [
   {
     "category": "中餐厅",
+    "title": "唐家小院（Домик Тан）",
+    "summary": "卡利宁街上的家常中餐馆，离切柳斯金采夫公园地铁站不远，适合几个人一起分菜。",
+    "place": "ул. Калинина, 7",
+    "tip": "晚餐高峰可能排队，人多的话可以先打电话问有没有空桌。",
+    "originalTitle": "",
+    "image": "./media/chinese-tang-house.webp",
+    "activities": "第一次去可以点宫保鸡丁、炒茄子和炒饭。能吃辣的话，可以试试辣椒烧排骨。菜量偏大，几个人可以先点几样分着吃。",
+    "price": "地图平台标注的人均参考为 30–60 BYN，单道菜价格以店内菜单为准。",
+    "address": "ул. Калинина, 7，明斯克",
+    "destination": "Домик Тан, ул. Калинина, 7, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/domik_tan/177775475276/",
+    "sources": [
+      [
+        "中文店名与地址",
+        "https://belarusliuxue.com/local/"
+      ],
+      [
+        "当地厨师推荐菜",
+        "https://openkitchen.eda.yandex/article/places/guides/gde-edyat-shefy-minska"
+      ],
+      [
+        "地图、地址与人均预算",
+        "https://yandex.by/maps/org/domik_tan/177775475276/"
+      ],
+      [
+        "封面与详情实景图",
+        "https://yandex.by/maps/org/domik_tan/177775475276/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/chinese-tang-house-interior.webp",
+        "description": "唐家小院的用餐区",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/domik_tan/177775475276/gallery/"
+      },
+      {
+        "image": "./media/chinese-tang-house-dishes.webp",
+        "description": "唐家小院的菜品实拍",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/domik_tan/177775475276/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "中餐厅",
     "title": "Ni Hao 中式自助餐厅",
     "summary": "列宁街上、国家美术馆对面的中餐厅，适合逛完展过来吃顿饭。",
     "place": "ул. Ленина, 13，2 号入口",
