@@ -15,44 +15,7 @@
 
 .location-map { margin-top: 26px; scroll-margin-top: 16px; }
 .map-toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
-.map-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(238px, .42fr); gap: 14px; }
 #places-map { z-index: 0; height: min(60dvh, 600px); min-height: 270px; background: var(--wash); }
-.map-directory {
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  max-height: max(270px, min(60dvh, 600px));
-}
-.map-search { display: flex; align-items: center; gap: 8px; font-size: .83rem; color: var(--muted); }
-.map-search input {
-  min-width: 0;
-  min-height: 35px;
-  border: 1px solid var(--rule);
-  border-radius: 0;
-  background: transparent;
-  color: var(--ink);
-  padding: 3px 7px;
-  font: inherit;
-}
-.map-search input { flex: 1; font-size: 1rem; }
-.map-search input:focus { outline: none; box-shadow: inset 0 -2px var(--muted); }
-.map-summary, .map-directory small { font-size: .78rem; color: var(--muted); }
-.map-summary { margin: 8px 0; }
-#map-list { list-style: none; margin: 0; padding: 0; overflow: auto; }
-#map-list li {
-  padding: 3px 2px;
-  border-top: 1px solid var(--rule);
-}
-#map-list small { display: block; padding: 0 4px 4px; }
-.map-campus-row { background: #e9dcc6; }
-.location-map .map-list-name {
-  width: 100%;
-  border: 0;
-  text-align: left;
-  color: var(--ink);
-  font-weight: 650;
-  overflow-wrap: anywhere;
-}
 .map-legend {
   display: flex;
   flex-wrap: wrap;
@@ -75,7 +38,7 @@
   background: var(--ink);
   border-color: var(--ink);
 }
-.map-legend button:focus-visible, .directory-jump:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+.map-legend button:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
 .map-symbol, .map-pin { background: var(--marker-color, #52634b); color: #fff; }
 .map-symbol {
   display: grid;
@@ -135,10 +98,8 @@
 .route-links { font-size: .72rem; gap: 4px 9px; }
 
 @media (max-width: 700px) {
-  .location-map { margin-top: 9px; }
-  .map-layout { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  .location-map { margin-top: 21px; }
   #places-map { height: 40dvh; min-height: 205px; }
-  .map-directory { max-height: 182px; }
 }
 @media (max-width: 400px) {
   .map-toolbar { gap: 4px; }

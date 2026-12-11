@@ -155,8 +155,6 @@ button { cursor: pointer; }
 .empty { padding-block: 28px; color: var(--muted); }
 .footer { padding-block: 23px 35px; border-top: 1px solid var(--rule); color: var(--muted); font: italic .95rem/1.5 Georgia, serif; text-align: center; }
 
-.directory-jump { display: none; }
-
 @media (min-width: 1020px) {
   .grid-home .card:first-child { grid-column: span 6; }
   .grid-home .card:nth-child(2), .grid-home .card:nth-child(3) { grid-column: span 3; }
@@ -174,31 +172,9 @@ button { cursor: pointer; }
   .hero { margin-top: 15px; }
   .hero h1 { font-size: clamp(3.15rem, 14.1vw, 6.2rem); }
   .hero-image img { height: clamp(218px, 60vw, 325px); object-position: 50% 49%; }
-  .directory-jump {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 46px;
-    padding-inline-end: 9px;
-    border-bottom: 1px solid var(--rule);
-    color: var(--ink);
-    font-size: .875rem;
-    font-weight: 600;
-    text-decoration: none;
-  }
-  .directory-jump-icon {
-    width: 8px;
-    height: 8px;
-    margin-top: -4px;
-    border-right: 1.5px solid currentColor;
-    border-bottom: 1.5px solid currentColor;
-    color: var(--muted);
-    transform: rotate(45deg);
-  }
   .directory { padding-top: 23px; }
   .directory-controls { grid-template-columns: minmax(0, 1fr); grid-template-areas: "search" "filters"; gap: 0; }
-  .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 12px; scroll-margin-top: 12px; }
-  .filters:focus { outline: none; }
+  .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 12px; }
   .filters button { justify-self: start; }
   .search { min-height: 47px; border-left: 0; border-bottom: 1px solid var(--rule); padding-left: 4px; }
   .search input { font-size: 1rem; }

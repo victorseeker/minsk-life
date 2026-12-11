@@ -4,12 +4,9 @@
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
   const campusPlace = places.find(place => place.id === campus.id);
   const mapElement = document.querySelector('#places-map');
-  const mapSearch = document.querySelector('#map-search');
-  const mapList = document.querySelector('#map-list');
   let selectedType = null;
   let map;
   let markers;
-  const markersForPlace = new Map();
   let routeQueue = Promise.resolve();
   let lastRouteRequest = 0;
   const routeCache = new Map();
@@ -77,17 +74,15 @@
     legend.append(item);
   }
 
-  function button(label, handler, className) {
+  function button(label, handler) {
     const element = document.createElement('button');
     element.type = 'button';
     element.textContent = label;
-    if (className) element.className = className;
     element.addEventListener('click', handler);
     return element;
   }
 
   function initMap() {
-    if (map || !window.L) return;
     map = L.map(mapElement, { scrollWheelZoom: false });
     const zoom = map.zoomControl;
     zoom.getContainer().querySelector('.leaflet-control-zoom-in').setAttribute('aria-label', '放大');
@@ -248,12 +243,9 @@
   }
 
   function renderMap() {
-    markersForPlace.clear();
-    markers?.clearLayers();
+    markers.clearLayers();
     for (const place of visiblePlaces()) {
-      const points = [];
       for (const point of place.points) {
-        if (!map) continue;
         const isCampus = place.id === campus.id;
         const type = markerType(place);
         const title = point.label || place.title;
@@ -266,52 +258,16 @@
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
           .bindPopup(() => popupContent(place, point, marker)).addTo(markers);
-        points.push(marker);
       }
-      markersForPlace.set(place.id, points);
     }
-    renderMapList();
-  }
-
-  function renderMapList() {
-    const term = mapSearch.value.trim().toLocaleLowerCase();
-    const matching = visiblePlaces().filter(place => [place.title, place.note.address, ...place.points.map(point => point.label || '')]
-      .some(value => value.toLocaleLowerCase().includes(term)));
-    mapList.replaceChildren(...matching.map(place => {
-      const li = document.createElement('li');
-      if (place.id === campus.id) li.className = 'map-campus-row';
-      const name = button(place.title, () => {
-        if (!map && window.L && place.points.length) {
-          showMap();
-        }
-        const points = markersForPlace.get(place.id) ?? [];
-        if (!points.length) openNote(place.note);
-        else {
-          const bounds = mapElement.getBoundingClientRect();
-          if (bounds.top < 0 || bounds.bottom > window.innerHeight) {
-            mapElement.scrollIntoView({ block: 'nearest' });
-          }
-          if (points.length === 1) {
-            map.setView(points[0].getLatLng(), 16);
-            points[0].openPopup();
-          } else map.fitBounds(points.map(marker => marker.getLatLng()), { padding: [30, 30], maxZoom: 16 });
-        }
-      }, 'map-list-name');
-      li.append(name);
-      if (!place.points.length) {
-        const hint = document.createElement('small');
-        hint.textContent = '暂无可确认点位，点击看详情';
-        li.append(hint);
-      }
-      return li;
-    }));
-    const locatable = matching.filter(place => place.points.length).length;
-    document.querySelector('#map-summary').textContent = window.L ?
-      `${matching.length} 条 · ${locatable} 条有地图点位` : '底图暂时无法加载，仍可从列表查看地点。';
   }
 
   function showMap() {
     if (map) return;
+    if (!window.L) {
+      mapElement.textContent = '地图暂时无法加载。';
+      return;
+    }
     initMap();
     renderMap();
     showCampus();
@@ -322,11 +278,8 @@
     else showMap();
   });
   document.querySelector('#map-all').addEventListener('click', () => {
-    mapSearch.value = '';
     filterMap(null);
   });
-  mapSearch.addEventListener('input', renderMapList);
-  renderMapList();
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       if (!entries.some(entry => entry.isIntersecting)) return;

@@ -6,14 +6,14 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life</title>
-<link rel="stylesheet" href="./site.css?v=12">
+<link rel="stylesheet" href="./site.css?v=13">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=11">
+<link rel="stylesheet" href="./planner.css?v=12">
 <script src="./notes.js?v=18" defer></script>
 <script src="./site.js?v=12" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./map-places.js?v=10" defer></script>
-<script src="./planner.js?v=12" defer></script>
+<script src="./planner.js?v=13" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -25,21 +25,13 @@
       <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
-  <a class="directory-jump" href="#filters">地点目录<span class="directory-jump-icon" aria-hidden="true"></span></a>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <div class="map-toolbar">
       <button type="button" id="map-campus">以 BNTU 为中心</button>
       <button type="button" id="map-all">查看全部点位</button>
     </div>
     <ul id="map-legend" class="map-legend" aria-label="按地点类型筛选地图"></ul>
-    <div class="map-layout">
-      <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
-      <div class="map-directory">
-        <label class="map-search">查找地图地点 <input type="search" id="map-search" autocomplete="off"></label>
-        <p class="map-summary" id="map-summary" role="status"></p>
-        <ul id="map-list"></ul>
-      </div>
-    </div>
+    <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
   </section>
   <section class="directory" id="directory" aria-label="收藏笔记">
     <div class="directory-controls">
@@ -48,7 +40,7 @@
         <span class="sr">搜索笔记</span>
         <input id="query" type="search" placeholder="搜索地点、活动或街道" autocomplete="off">
       </label>
-      <div class="filters" id="filters" role="group" aria-label="按类别筛选" tabindex="-1"></div>
+      <div class="filters" id="filters" role="group" aria-label="按类别筛选"></div>
     </div>
     <div class="directory-tools">
       <p class="count" id="count" role="status"></p>
