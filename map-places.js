@@ -40,6 +40,85 @@ window.minskMapPlaces = {
       ]
     },
     {
+      "id": "service-student-clinic",
+      "title": "第 33 学生门诊（33-я студенческая поликлиника）",
+      "points": [
+        {
+          "coordinates": [
+            53.925758,
+            27.586529
+          ],
+          "source": "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/"
+        }
+      ]
+    },
+    {
+      "id": "service-city-hospital",
+      "title": "明斯克第一市立临床医院（1-я ГКБ）",
+      "points": [
+        {
+          "coordinates": [
+            53.919603,
+            27.595161
+          ],
+          "source": "https://yandex.by/maps/org/gorodskaya_klinicheskaya_bolnitsa_1_terapevticheskiy_korpus/189164763406/",
+          "label": "第一市立临床医院 · 3 号内科楼"
+        }
+      ]
+    },
+    {
+      "id": "service-pharmacy-87",
+      "title": "Белфармация 24 小时药店（独立大道 87 号）",
+      "points": [
+        {
+          "coordinates": [
+            53.922937,
+            27.604817
+          ],
+          "source": "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/"
+        }
+      ]
+    },
+    {
+      "id": "service-pharmacy-surganova",
+      "title": "Любимая аптека 药店（苏尔加诺夫街）",
+      "points": [
+        {
+          "coordinates": [
+            53.929467,
+            27.580863
+          ],
+          "source": "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/"
+        }
+      ]
+    },
+    {
+      "id": "service-police",
+      "title": "苏维埃区警察局（Советское РУВД）",
+      "points": [
+        {
+          "coordinates": [
+            53.922298,
+            27.586714
+          ],
+          "source": "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/"
+        }
+      ]
+    },
+    {
+      "id": "service-post-office",
+      "title": "白俄罗斯邮政 220013 网点（Белпочта）",
+      "points": [
+        {
+          "coordinates": [
+            53.924147,
+            27.591103
+          ],
+          "source": "https://yandex.by/maps/org/belpochta_220013/1089659360/"
+        }
+      ]
+    },
+    {
       "id": "bntu-canteen",
       "title": "BNTU 二号食堂",
       "points": [

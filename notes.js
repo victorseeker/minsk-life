@@ -3128,5 +3128,233 @@ window.minskNotes = [
         "https://yandex.by/maps/org/legendariy/233736451260/gallery/"
       ]
     ]
+  },
+  {
+    "category": "生活服务",
+    "title": "第 33 学生门诊（33-я студенческая поликлиника）",
+    "summary": "面向学生的成人门诊，位于苏尔加诺夫街 45 号 4 栋。",
+    "place": "ул. Сурганова, 45, корп. 4",
+    "tip": "外国学生可提前备好护照、学生证和保险资料。需要紧急医疗救助时，请拨 103 或 112。",
+    "originalTitle": "",
+    "image": "./media/service-student-clinic.webp",
+    "activities": "日常看诊可以先打公开联系电话，确认学校对应的接诊安排、预约方式和该带的材料。",
+    "price": "挂号、检查项目和保险报销范围请向门诊或保险方确认。",
+    "address": "ул. Сурганова, 45, корп. 4，明斯克",
+    "destination": "Городская студенческая поликлиника № 33, ул. Сурганова, 45, корп. 4, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/",
+    "phones": [
+      [
+        "门诊电话 +375 17 237-30-35",
+        "+375172373035"
+      ],
+      [
+        "急救 103",
+        "103"
+      ],
+      [
+        "紧急救援 112",
+        "112"
+      ]
+    ],
+    "originals": [],
+    "sources": [
+      [
+        "门诊地址、电话及营业时间",
+        "https://minsk-city.by/companies/studencheskaya-poliklinika33"
+      ],
+      [
+        "白俄罗斯急救号码",
+        "https://ambulance.by/o-sluzhbe-smp/vopros-otvet"
+      ],
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/"
+      ],
+      [
+        "封面 · 门诊楼外观",
+        "https://yandex.by/maps/org/gorodskaya_studencheskaya_poliklinika_33/1031182239/gallery/"
+      ]
+    ]
+  },
+  {
+    "category": "生活服务",
+    "title": "明斯克第一市立临床医院（1-я ГКБ）",
+    "summary": "独立大道 64 号的综合医院院区，在 BNTU 主楼附近。",
+    "place": "просп. Независимости, 64",
+    "tip": "需要紧急医疗救助时请拨 103 或 112，由调度人员安排。",
+    "originalTitle": "",
+    "image": "./media/service-city-hospital.webp",
+    "activities": "院区有多栋楼，预约或转诊后应先确认科室、楼号和接诊时间。地图标记是 3 号内科楼的参考点。",
+    "price": "就诊、检查和保险费用以院方和保险机构确认为准。",
+    "address": "просп. Независимости, 64，明斯克",
+    "destination": "Городская клиническая больница № 1, просп. Независимости, 64, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/gorodskaya_klinicheskaya_bolnitsa_1_terapevticheskiy_korpus/189164763406/",
+    "phones": [
+      [
+        "急救 103",
+        "103"
+      ],
+      [
+        "紧急救援 112",
+        "112"
+      ]
+    ],
+    "originals": [],
+    "sources": [
+      [
+        "院区科室与联系资料",
+        "https://1gkb.103.by/"
+      ],
+      [
+        "白俄罗斯急救号码",
+        "https://ambulance.by/o-sluzhbe-smp/vopros-otvet"
+      ],
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/gorodskaya_klinicheskaya_bolnitsa_1_terapevticheskiy_korpus/189164763406/"
+      ],
+      [
+        "封面 · 3 号内科楼入口",
+        "https://yandex.by/maps/org/gorodskaya_klinicheskaya_bolnitsa_1_terapevticheskiy_korpus/189164763406/gallery/"
+      ]
+    ]
+  },
+  {
+    "category": "生活服务",
+    "title": "Белфармация 24 小时药店（独立大道 87 号）",
+    "summary": "独立大道 87 号的 Белфармация 药店，公开地图标注为 24 小时营业。",
+    "place": "просп. Независимости, 87, пом. 4Н",
+    "tip": "同品牌有多家分店，夜间导航时认准独立大道 87 号。",
+    "originalTitle": "",
+    "image": "./media/service-pharmacy-87.webp",
+    "activities": "到店前可以用药品通用名或包装上的名称询问库存，并确认是否需要处方。假日或夜间出发前可核对地图里的营业状态。",
+    "price": "药品价格随品牌、规格和库存变化，以门店报价为准。",
+    "address": "просп. Независимости, 87, пом. 4Н，明斯克",
+    "destination": "Белфармация Минск, просп. Независимости, 87, пом. 4Н, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/",
+    "phones": [],
+    "originals": [],
+    "sources": [
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/"
+      ],
+      [
+        "封面 · 独立大道药店门面",
+        "https://yandex.by/maps/org/belfarmatsiya_minsk/84156580386/gallery/"
+      ]
+    ]
+  },
+  {
+    "category": "生活服务",
+    "title": "Любимая аптека 药店（苏尔加诺夫街）",
+    "summary": "苏尔加诺夫街 57Б 商业楼里的药店，靠近班加罗尔广场一带。",
+    "place": "ул. Сурганова, 57Б",
+    "tip": "认准 57Б，附近还有其他门牌相近的商业楼。",
+    "originalTitle": "",
+    "image": "./media/service-pharmacy-surganova.webp",
+    "activities": "可先打门店电话询问所需药品的库存与处方要求，出发前查看当天营业时间。",
+    "price": "价格以门店报价为准。",
+    "address": "ул. Сурганова, 57Б，明斯克",
+    "destination": "Любимая аптека, ул. Сурганова, 57Б, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/",
+    "phones": [
+      [
+        "药店电话 +375 44 760-14-44",
+        "+375447601444"
+      ]
+    ],
+    "originals": [],
+    "sources": [
+      [
+        "药店连锁信息",
+        "https://minsk-city.by/seti/fitobel"
+      ],
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/"
+      ],
+      [
+        "封面 · 药店所在的商业楼",
+        "https://yandex.by/maps/org/lyubimaya_apteka/213352298989/gallery/"
+      ]
+    ]
+  },
+  {
+    "category": "生活服务",
+    "title": "苏维埃区警察局（Советское РУВД）",
+    "summary": "苏维埃区警务机关，地址为别洛莫尔斯卡娅街 10 号。",
+    "place": "Беломорская ул., 10",
+    "tip": "到访时认准别洛莫尔斯卡娅街 10 号。移民手续有独立的接待部门和地址。",
+    "originalTitle": "",
+    "image": "./media/service-police.webp",
+    "activities": "非紧急报案或咨询时，可先查看区政府公布的接待安排。需要即时出警时拨 102，也可拨打统一紧急救援电话 112。",
+    "price": "报警电话免费。",
+    "address": "Беломорская ул., 10，明斯克",
+    "destination": "УВД администрации Советского района города Минска, Беломорская ул., 10, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/",
+    "phones": [
+      [
+        "报警 102",
+        "102"
+      ],
+      [
+        "紧急救援 112",
+        "112"
+      ]
+    ],
+    "originals": [],
+    "sources": [
+      [
+        "区政府警务部门资料",
+        "https://sov.minsk.gov.by/zakonnost-i-pravoporyadok/ruvd"
+      ],
+      [
+        "紧急报警号码",
+        "https://www.gov.uk/foreign-travel-advice/belarus/getting-help"
+      ],
+      [
+        "统一紧急救援号码",
+        "https://ambulance.by/o-sluzhbe-smp/vopros-otvet"
+      ],
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/"
+      ],
+      [
+        "封面 · 区警察局入口",
+        "https://yandex.by/maps/org/uvd_administratsii_sovetskogo_rayona_goroda_minska/1116780359/gallery/"
+      ]
+    ]
+  },
+  {
+    "category": "生活服务",
+    "title": "白俄罗斯邮政 220013 网点（Белпочта）",
+    "summary": "雅库布·科拉斯街 31 号的一楼邮政网点，靠近 BNTU 宿舍区。",
+    "place": "ул. Якуба Коласа, 31",
+    "tip": "地图上用网点编号 220013 辨认，别走到独立大道上的旧网点。",
+    "originalTitle": "",
+    "image": "./media/service-post-office.webp",
+    "activities": "可以到柜台询问寄件、取件和邮资。寄国际件时带上收件人地址、邮编和联系电话，取件可备好取件通知和证件。",
+    "price": "邮资按目的地、重量和服务类型计算，以柜台报价为准。",
+    "address": "ул. Якуба Коласа, 31，明斯克",
+    "destination": "Белпочта № 220013, ул. Якуба Коласа, 31, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/belpochta_220013/1089659360/",
+    "phones": [],
+    "originals": [],
+    "sources": [
+      [
+        "区内邮局地址及营业时间",
+        "https://minsk-sovetskij.rajon.by/spravka/pochtovye-otdeleniya/"
+      ],
+      [
+        "地图与到访信息",
+        "https://yandex.by/maps/org/belpochta_220013/1089659360/"
+      ],
+      [
+        "封面 · 邮局入口",
+        "https://yandex.by/maps/org/belpochta_220013/1089659360/gallery/"
+      ]
+    ]
   }
 ];

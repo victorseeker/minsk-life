@@ -1,4 +1,4 @@
-const placeCategories = ['景点公园','游乐体验','购物','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松'];
+const placeCategories = ['景点公园','游乐体验','购物','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','生活服务'];
 const notes = window.minskNotes;
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');
@@ -55,6 +55,9 @@ function openNote(note) {
   detail.querySelector('#note-category').textContent = note.category;
   detail.querySelector('#note-title').textContent = note.title;
   detail.querySelector('#note-summary').textContent = note.summary;
+  const isService = note.category === '生活服务';
+  detail.querySelector('#note-activities-title').textContent = isService ? '服务' : '怎么玩';
+  detail.querySelector('#note-price-title').textContent = isService ? '费用' : '价格';
   detail.querySelector('#note-activities').textContent = note.activities;
   detail.querySelector('#note-price').textContent = note.price;
   detail.querySelector('#note-address').textContent = note.address;
@@ -64,6 +67,12 @@ function openNote(note) {
 
   const maps = detail.querySelector('#note-maps');
   maps.replaceChildren();
+  for (const [label, number] of note.phones ?? []) {
+    const call = document.createElement('a');
+    call.href = 'tel:' + number;
+    call.textContent = label;
+    maps.append(call);
+  }
   if (note.destination) {
     const destination = encodeURIComponent(note.destination);
     maps.append(

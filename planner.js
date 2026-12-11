@@ -26,7 +26,12 @@
     outdoors: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>',
     activity: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>',
     wellness: '<path d="M12 20c-4 0-8-3-8-8 4 0 7 2 8 6 1-4 4-6 8-6 0 5-4 8-8 8Zm0-2c-3-3-3-7 0-11 3 4 3 8 0 11Z"/>',
-    shopping: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>'
+    shopping: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>',
+    services: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>',
+    clinic: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8m-4-4h8"/>',
+    pharmacy: '<path d="m8 5 10 10m.5-9.5a5 5 0 0 1 0 7l-6 6a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 0Z"/>',
+    police: '<path d="M12 3c3 2 6 3 8 3v5c0 5-3 8-8 10-5-2-8-5-8-10V6c2 0 5-1 8-3Z"/>',
+    post: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>'
   };
   const categoryTypes = {
     '咖啡与烘焙': 'coffee',
@@ -38,7 +43,8 @@
     '演出博物馆': 'museum',
     '运动体验': 'activity',
     '购物': 'shopping',
-    '按摩与放松': 'wellness'
+    '按摩与放松': 'wellness',
+    '生活服务': 'services'
   };
   const venueTypes = {
     gates: 'landmark',
@@ -46,7 +52,13 @@
     'october-street': 'landmark',
     bolshoi: 'stage',
     circus: 'stage',
-    'bntu-october': 'stage'
+    'bntu-october': 'stage',
+    'service-student-clinic': 'clinic',
+    'service-city-hospital': 'clinic',
+    'service-pharmacy-87': 'pharmacy',
+    'service-pharmacy-surganova': 'pharmacy',
+    'service-police': 'police',
+    'service-post-office': 'post'
   };
 
   function markerType(place) {

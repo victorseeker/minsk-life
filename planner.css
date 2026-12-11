@@ -67,6 +67,10 @@
 .map-type-activity { --marker-color: #925016; }
 .map-type-wellness { --marker-color: #63537d; }
 .map-type-shopping { --marker-color: #9b3a61; }
+.map-type-services, .map-type-police { --marker-color: #374c67; }
+.map-type-clinic { --marker-color: #285c9a; }
+.map-type-pharmacy { --marker-color: #287857; }
+.map-type-post { --marker-color: #936029; }
 .map-pin {
   display: grid;
   place-items: center;
