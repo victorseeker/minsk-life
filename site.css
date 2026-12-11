@@ -173,7 +173,8 @@ button { cursor: pointer; }
   .hero-image img { height: clamp(218px, 60vw, 325px); object-position: 50% 49%; }
   .directory { padding-top: 23px; }
   .directory-controls { grid-template-columns: minmax(0, 1fr); grid-template-areas: "search" "filters"; gap: 0; }
-  .filters { flex-wrap: nowrap; gap: 0 17px; overflow-x: auto; scrollbar-width: thin; }
+  .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 12px; }
+  .filters button { justify-self: start; }
   .search { min-height: 47px; border-left: 0; border-bottom: 1px solid var(--rule); padding-left: 4px; }
   .search input { font-size: 1rem; }
   .count { margin-block: 13px 18px; }
