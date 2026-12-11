@@ -110,7 +110,19 @@ function render() {
   const term = query.value.trim().toLocaleLowerCase();
   const results = notes.filter(note => (category === '全部' || note.category === category) &&
     [note.title, note.originalTitle, note.summary, note.place, note.address, note.category].some(value => value.toLocaleLowerCase().includes(term)));
-  cards.replaceChildren(...results.map(makeCard));
+  const onHome = category === '全部' && !term;
+  let shown = results;
+  if (onHome) {
+    const coverStories = [
+      './media/guide-library.webp',
+      './media/kramba-brioche.webp',
+      './media/kramba-kamyanitsa.webp'
+    ];
+    const featured = coverStories.map(image => results.find(note => note.image === image)).filter(Boolean);
+    shown = [...featured, ...results.filter(note => !featured.includes(note))];
+  }
+  cards.classList.toggle('grid-home', onHome);
+  cards.replaceChildren(...shown.map(makeCard));
   count.textContent = results.length + ' 条笔记';
   empty.hidden = results.length !== 0;
 }
