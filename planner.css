@@ -45,7 +45,7 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
   justify-content: space-between;
 }
 .guide-header { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
-.guide-header h2, .location-map h2 { font: 700 clamp(1.4rem, 3vw, 2rem)/1.24 var(--serif); }
+.guide-header h2 { font: 700 clamp(1.4rem, 3vw, 2rem)/1.24 var(--serif); }
 .guide-dialog .guide-close {
   width: 42px;
   height: 42px;
@@ -55,7 +55,6 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 }
 .guide-dialog .guide-close:focus-visible { outline-color: var(--muted); outline-offset: -4px; }
 .location-map { margin-top: 26px; scroll-margin-top: 16px; }
-.location-map h2 { padding-bottom: 9px; border-bottom: 1px solid var(--rule); }
 .map-toolbar, .plan-toolbar { flex-wrap: wrap; justify-content: flex-start; margin: 12px 0; }
 .map-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(238px, .42fr); gap: 14px; }
 #places-map { z-index: 0; height: min(60dvh, 600px); min-height: 270px; background: var(--wash); }

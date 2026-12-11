@@ -414,8 +414,7 @@
   function showItineraryMap() {
     dialog.close();
     showMap(true);
-    const title = mapPanel.querySelector('h2');
-    title.focus({ preventScroll: true });
+    mapPanel.focus({ preventScroll: true });
     mapPanel.scrollIntoView({ block: 'start' });
   }
 
