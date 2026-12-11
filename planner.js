@@ -4,7 +4,6 @@
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
   const campusPlace = places.find(place => place.id === campus.id);
   const mapElement = document.querySelector('#places-map');
-  let selectedCategory = null;
   let map;
   let markers;
   let routeQueue = Promise.resolve();
@@ -38,13 +37,13 @@
     '游乐体验': 'amusement',
     '演出博物馆': 'museum',
     '运动体验': 'activity',
-    '购物与休闲': 'shopping'
+    '购物': 'shopping',
+    '按摩与放松': 'wellness'
   };
   const venueTypes = {
     gates: 'landmark',
     'national-library': 'landmark',
     'october-street': 'landmark',
-    misuli: 'wellness',
     bolshoi: 'stage',
     circus: 'stage',
     'bntu-october': 'stage'
@@ -64,9 +63,12 @@
   for (const category of placeCategories) {
     const type = categoryTypes[category];
     const item = document.createElement('li');
-    const toggle = button(category, () => filterMap(selectedCategory === category ? null : category));
+    const toggle = button(category, () => {
+      toggleCategory(category);
+      showMap();
+    });
     toggle.dataset.category = category;
-    toggle.setAttribute('aria-pressed', 'false');
+    toggle.setAttribute('aria-pressed', String(category === selectedCategory));
     const icon = document.createElement('span');
     icon.className = 'map-symbol map-type-' + type;
     icon.innerHTML = markerSymbol(type);
@@ -101,18 +103,18 @@
   }
 
   function visiblePlaces() {
-    return selectedCategory ? places.filter(place => place === campusPlace || place.note.category === selectedCategory) : places;
+    return selectedCategory === '全部' ? places :
+      places.filter(place => place === campusPlace || place.note.category === selectedCategory);
   }
 
-  function filterMap(category) {
-    selectedCategory = category;
+  document.addEventListener('minsk-category-change', () => {
     for (const toggle of legend.querySelectorAll('button')) {
-      toggle.setAttribute('aria-pressed', String(toggle.dataset.category === category));
+      toggle.setAttribute('aria-pressed', String(toggle.dataset.category === selectedCategory));
     }
-    if (map) renderMap();
-    else showMap();
+    if (!map) return;
+    renderMap();
     fitPlaces();
-  }
+  });
 
   function fitPlaces() {
     if (!map) return;
@@ -271,15 +273,21 @@
     }
     initMap();
     renderMap();
-    showCampus();
+    if (selectedCategory === '全部') showCampus();
+    else fitPlaces();
   }
 
   document.querySelector('#map-campus').addEventListener('click', () => {
-    if (map) showCampus();
-    else showMap();
+    showMap();
+    showCampus();
   });
   document.querySelector('#map-all').addEventListener('click', () => {
-    filterMap(null);
+    const shouldFit = !map || selectedCategory === '全部';
+    selectCategory('全部');
+    if (shouldFit) {
+      showMap();
+      fitPlaces();
+    }
   });
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {

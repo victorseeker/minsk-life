@@ -1,4 +1,4 @@
-const placeCategories = ['景点公园','游乐体验','购物与休闲','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆'];
+const placeCategories = ['景点公园','游乐体验','购物','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松'];
 const notes = window.minskNotes;
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');
@@ -7,7 +7,7 @@ const count = document.querySelector('#count');
 const empty = document.querySelector('#empty');
 const template = document.querySelector('#card-template');
 const detail = document.querySelector('#note-detail');
-let category = '全部';
+let selectedCategory = '全部';
 
 function externalLink(label, href) {
   const link = document.createElement('a');
@@ -108,9 +108,9 @@ function makeCard(note) {
 
 function render() {
   const term = query.value.trim().toLocaleLowerCase();
-  const results = notes.filter(note => (category === '全部' || note.category === category) &&
+  const results = notes.filter(note => (selectedCategory === '全部' || note.category === selectedCategory) &&
     note.title.toLocaleLowerCase().includes(term));
-  const onHome = category === '全部' && !term;
+  const onHome = selectedCategory === '全部' && !term;
   let shown = results;
   if (onHome) {
     const coverStories = [
@@ -127,18 +127,27 @@ function render() {
   empty.hidden = results.length !== 0;
 }
 
+function selectCategory(category) {
+  if (category === selectedCategory) return;
+  selectedCategory = category;
+  for (const choice of filters.children) {
+    choice.setAttribute('aria-pressed', String(choice.dataset.category === category));
+  }
+  render();
+  document.dispatchEvent(new Event('minsk-category-change'));
+}
+
+function toggleCategory(category) {
+  selectCategory(selectedCategory === category ? '全部' : category);
+}
+
 for (const label of ['全部', ...placeCategories]) {
   const button = document.createElement('button');
   button.type = 'button';
   button.textContent = label;
-  button.setAttribute('aria-pressed', String(label === category));
-  button.addEventListener('click', () => {
-    category = label;
-    for (const choice of filters.children) {
-      choice.setAttribute('aria-pressed', String(choice === button));
-    }
-    render();
-  });
+  button.dataset.category = label;
+  button.setAttribute('aria-pressed', String(label === selectedCategory));
+  button.addEventListener('click', () => toggleCategory(label));
   filters.append(button);
 }
 

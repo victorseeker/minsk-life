@@ -342,7 +342,7 @@ window.minskNotes = [
     "originals": []
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "学术书店（Академическая книга）",
     "summary": "独立大道上的书店，适合在科学院地铁站附近逛一逛，顺手找俄语读物。",
     "place": "просп. Независимости, 72",
@@ -976,7 +976,7 @@ window.minskNotes = [
     "originals": []
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "Belkniga 中央书店",
     "summary": "独立大道上的老书店，适合找一本把明斯克带回家的书。",
     "place": "просп. Независимости, 19",
@@ -1009,7 +1009,7 @@ window.minskNotes = [
     "originals": []
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "Stolitsa 地下购物中心",
     "summary": "独立广场下面的地下商场，遇上雨雪可以顺路下去逛一圈。",
     "place": "просп. Независимости, 3，独立广场地下",
@@ -1213,7 +1213,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "科马罗夫斯基市场",
     "summary": "逛一圈拱顶市场，看看本地人怎么买奶酪、面包、蜂蜜和当季食材。",
     "place": "维拉·霍鲁扎娅街 8 号",
@@ -1618,7 +1618,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "明斯克 GUM 国营百货",
     "summary": "独立大道上的老百货，能顺路看看本地品牌、服饰和日用品。",
     "place": "独立大道 21 号",
@@ -1885,7 +1885,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "购物与休闲",
+    "category": "购物",
     "title": "Outleto 折扣商场",
     "summary": "作者逛了服饰折扣店和商场里的手拉手超市，原帖配图有实拍商品和价签。地址来自作者在评论区的回复。",
     "place": "Zhukava Avenue, 44",
@@ -2066,7 +2066,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "购物与休闲",
+    "category": "按摩与放松",
     "title": "Misuli 中式按摩馆",
     "summary": "原帖探访了一家提供推拿和精油按摩的沙龙，提到有双人房，入口和二楼路线见原帖地图。",
     "place": "Misuli",
