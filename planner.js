@@ -21,6 +21,13 @@
   let markers;
   const markersForPlace = new Map();
   let usePlan = false;
+  let routeQueue = Promise.resolve();
+  let lastRouteRequest = 0;
+  const routeCache = new Map();
+  const travelModes = {
+    foot: { label: '步行', google: 'walking' },
+    car: { label: '驾车', google: 'driving' }
+  };
 
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey));
@@ -184,7 +191,7 @@
     map.attributionControl.setPrefix(false);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://www.openstreetmap.org/fixthemap">纠正地图</a>'
     }).addTo(map);
     markers = L.layerGroup().addTo(map);
   }
@@ -204,7 +211,109 @@
     else showCampus();
   }
 
-  function popupContent(place, point) {
+  function campusRoute(mode, destination, isCurrent) {
+    const key = mode + ':' + destination.join(',');
+    const request = routeQueue.then(async () => {
+      if (!isCurrent()) return null;
+      if (routeCache.has(key)) return routeCache.get(key);
+      const waitTime = Math.max(0, lastRouteRequest + 1100 - Date.now());
+      if (waitTime) await new Promise(resolve => setTimeout(resolve, waitTime));
+      if (!isCurrent()) return null;
+      const coordinates = [campusPlace.points[0].coordinates, destination]
+        .map(([lat, lon]) => lon + ',' + lat).join(';');
+      const url = 'https://routing.openstreetmap.de/routed-' + mode + '/route/v1/driving/' +
+        coordinates + '?overview=false&steps=false&alternatives=false&generate_hints=false';
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 8500);
+      lastRouteRequest = Date.now();
+      try {
+        const response = await fetch(url, { signal: controller.signal, credentials: 'omit' });
+        if (!response.ok) throw new Error('Route query failed');
+        const result = await response.json();
+        const route = result.routes?.[0];
+        if (result.code !== 'Ok' || !Number.isFinite(route?.distance) || !Number.isFinite(route?.duration) ||
+            result.waypoints?.some(waypoint => waypoint.distance > 250)) return null;
+        routeCache.set(key, route);
+        return route;
+      } finally {
+        clearTimeout(timer);
+      }
+    });
+    routeQueue = request.catch(() => {});
+    return request;
+  }
+
+  function routeDistance(meters) {
+    if (meters < 1000) return Math.round(meters) + ' 米';
+    return (meters / 1000).toLocaleString('zh-CN', { maximumFractionDigits: 1 }) + ' 公里';
+  }
+
+  function routeTime(seconds) {
+    const minutes = Math.max(1, Math.round(seconds / 60));
+    if (minutes < 60) return minutes + ' 分钟';
+    const hours = Math.floor(minutes / 60);
+    const remaining = minutes % 60;
+    return hours + ' 小时' + (remaining ? ' ' + remaining + ' 分钟' : '');
+  }
+
+  function routePreview(place, point, isOpen) {
+    const panel = document.createElement('section');
+    panel.className = 'campus-route';
+    const title = document.createElement('strong');
+    title.textContent = place.id === campus.id ? 'BNTU 主楼 · 路线起点' : '从 BNTU 主楼出发';
+    panel.append(title);
+    if (place.id === campus.id) return panel;
+
+    const metrics = document.createElement('p');
+    metrics.className = 'route-metrics';
+    metrics.setAttribute('role', 'status');
+    const straightDistance = routeDistance(L.latLng(campusPlace.points[0].coordinates).distanceTo(point.coordinates));
+    if (point.route === false) {
+      metrics.textContent = '直线距离 ' + straightDistance + ' · 请选择具体入口再导航';
+      panel.append(metrics);
+      return panel;
+    }
+
+    const modes = document.createElement('div');
+    modes.className = 'route-modes';
+    modes.setAttribute('role', 'group');
+    modes.setAttribute('aria-label', '出行方式');
+    const links = document.createElement('div');
+    links.className = 'route-links';
+    const directions = externalLink('从 BNTU 导航 ↗', 'https://www.google.com/maps/dir/');
+    links.append(directions, externalLink('路线数据：FOSSGIS', 'https://routing.openstreetmap.de/about.html'));
+    let selected = 0;
+    for (const [mode, travel] of Object.entries(travelModes)) {
+      const choice = button(travel.label, () => selectMode(mode));
+      choice.dataset.mode = mode;
+      modes.append(choice);
+    }
+    panel.append(modes, metrics, links);
+
+    async function selectMode(mode) {
+      const requestId = ++selected;
+      const isCurrent = () => requestId === selected && panel.isConnected && isOpen();
+      for (const choice of modes.children) {
+        choice.setAttribute('aria-pressed', String(choice.dataset.mode === mode));
+      }
+      const parameters = new URLSearchParams({
+        api: '1',
+        origin: campusPlace.points[0].coordinates.join(','),
+        destination: point.coordinates.join(','),
+        travelmode: travelModes[mode].google
+      });
+      directions.href = 'https://www.google.com/maps/dir/?' + parameters;
+      metrics.textContent = '正在计算' + travelModes[mode].label + '路线…';
+      const route = await campusRoute(mode, point.coordinates, isCurrent).catch(() => null);
+      if (!isCurrent()) return;
+      metrics.textContent = route ? routeDistance(route.distance) + ' · 约 ' + routeTime(route.duration) :
+        '路线暂不可用 · 直线距离 ' + straightDistance;
+    }
+    selectMode('foot');
+    return panel;
+  }
+
+  function popupContent(place, point, marker) {
     const popup = document.createElement('div');
     popup.className = 'map-popup';
     const title = document.createElement('strong');
@@ -216,6 +325,7 @@
       text.textContent = description;
       popup.append(text);
     }
+    popup.append(routePreview(place, point, () => marker.isPopupOpen()));
     const actions = document.createElement('div');
     actions.append(button('看详情', () => openNote(place.note)), planButton(place));
     if (point.source) actions.append(externalLink('点位来源 ↗', point.source));
@@ -243,7 +353,7 @@
           popupAnchor: [0, isCampus ? -34 : -10]
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
-          .bindPopup(() => popupContent(place, point)).addTo(markers);
+          .bindPopup(() => popupContent(place, point, marker)).addTo(markers);
         points.push(marker);
       }
       markersForPlace.set(place.id, points);

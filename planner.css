@@ -124,7 +124,18 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 }
 .map-popup strong { display: block; font-size: .9rem; }
 .map-popup p { margin: 6px 0 8px; overflow-wrap: anywhere; }
-.map-popup > div { display: flex; flex-wrap: wrap; gap: 5px; }
+.map-popup > div, .route-modes, .route-links { display: flex; flex-wrap: wrap; gap: 5px; }
+.campus-route { margin-block: 9px; padding-block: 7px; border-block: 1px solid var(--rule); }
+.campus-route strong { font-size: .76rem; }
+.route-modes { margin-top: 4px; }
+.location-map .route-modes button {
+  min-height: 30px;
+  padding: 3px 9px;
+  font-size: .74rem;
+}
+.location-map .route-modes button[aria-pressed="true"] { background: var(--wash); border-color: var(--accent); }
+.map-popup .route-metrics { margin-block: 5px; font-weight: 650; }
+.route-links { font-size: .72rem; gap: 4px 9px; }
 #plan-stops { margin: 0; padding-inline-start: 2rem; }
 #plan-stops li { padding: 8px 0 9px 1px; border-bottom: 1px solid var(--rule); }
 #plan-stops li::marker { color: var(--accent); font-weight: 700; }

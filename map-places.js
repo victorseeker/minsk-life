@@ -670,6 +670,7 @@ window.minskMapPlaces = {
             27.387082
           ],
           "label": "明斯克海水库区域",
+          "route": false,
           "hint": "标记为水库参考位置，具体观景点请从当天路线选定。"
         }
       ]
