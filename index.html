@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life</title>
-<link rel="stylesheet" href="./site.css?v=13">
+<link rel="stylesheet" href="./site.css?v=14">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=12">
 <script src="./notes.js?v=18" defer></script>
@@ -33,17 +33,15 @@
     <ul id="map-legend" class="map-legend" aria-label="按地点类型筛选地图"></ul>
     <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
   </section>
-  <section class="directory" id="directory" aria-label="收藏笔记">
-    <div class="directory-controls">
-      <label class="search">
-        <span class="search-icon" aria-hidden="true"></span>
-        <span class="sr">搜索地点标题</span>
-        <input id="query" type="search" placeholder="搜索地点标题" autocomplete="off">
-      </label>
-      <div class="filters" id="filters" role="group" aria-label="按类别筛选"></div>
-    </div>
+  <section class="directory" id="directory" aria-label="地点卡片">
+    <div class="filters" id="filters" role="group" aria-label="按类别筛选卡片"></div>
     <div class="directory-tools">
       <p class="count" id="count" role="status"></p>
+      <label class="search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="sr">搜索卡片标题</span>
+        <input id="query" type="search" placeholder="搜索卡片标题" autocomplete="off">
+      </label>
     </div>
     <div class="grid" id="cards"></div>
     <p class="empty" id="empty" hidden>没有匹配结果。试试标题里的一两个字，或切回「全部」。</p>

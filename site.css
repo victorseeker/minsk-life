@@ -42,16 +42,14 @@ button { cursor: pointer; }
 }
 
 .directory { padding-block: 30px 62px; }
-.directory-controls {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(182px, 240px);
-  grid-template-areas: "filters search";
+.filters {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 20px;
+  gap: 0 19px;
   min-height: 58px;
   border-block: 1px solid var(--rule);
 }
-.filters { grid-area: filters; display: flex; flex-wrap: wrap; gap: 0 19px; }
 .filters button {
   min-height: 44px;
   border: 0;
@@ -65,15 +63,14 @@ button { cursor: pointer; }
 }
 .filters button:hover, .filters button[aria-pressed="true"] { color: var(--accent); }
 .filters button[aria-pressed="true"] { border-bottom-color: var(--accent); font-weight: 700; }
+.directory-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .search {
-  grid-area: search;
   display: flex;
   align-items: center;
-  min-height: 38px;
-  min-width: 0;
+  width: min(70%, 240px);
   gap: 12px;
-  padding-left: 17px;
-  border-left: 1px solid var(--rule);
+  padding-inline: 10px 4px;
+  border: 1px solid var(--rule);
 }
 .search-icon { width: 13px; height: 13px; flex: none; border: 1.5px solid var(--muted); border-radius: 50%; position: relative; }
 .search-icon::after { position: absolute; content: ""; width: 6px; height: 1.5px; background: var(--muted); transform: rotate(45deg); right: -5px; bottom: -3px; }
@@ -173,10 +170,8 @@ button { cursor: pointer; }
   .hero h1 { font-size: clamp(3.15rem, 14.1vw, 6.2rem); }
   .hero-image img { height: clamp(218px, 60vw, 325px); object-position: 50% 49%; }
   .directory { padding-top: 23px; }
-  .directory-controls { grid-template-columns: minmax(0, 1fr); grid-template-areas: "search" "filters"; gap: 0; }
   .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 12px; }
   .filters button { justify-self: start; }
-  .search { min-height: 47px; border-left: 0; border-bottom: 1px solid var(--rule); padding-left: 4px; }
   .search input { font-size: 1rem; }
   .count { margin-block: 13px 18px; }
 }
