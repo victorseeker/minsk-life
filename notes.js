@@ -1,5 +1,487 @@
 window.minskNotes = [
   {
+    "category": "咖啡与烘焙",
+    "title": "Zerno 咖啡（独立大道店）",
+    "summary": "逛完胜利广场，可以沿独立大道走来喝杯咖啡。",
+    "place": "просп. Независимости, 46",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-zerno.webp",
+    "activities": "适合把它当成散步中途的一站。喝奶咖可以点卡布奇诺，也可以先看吧台菜单再选。带走的话，出门沿独立大道继续走就顺路。",
+    "price": "地图菜单列卡布奇诺 6.50–7.50 BYN，杯型不同价格不同。",
+    "address": "просп. Независимости, 46，明斯克",
+    "destination": "Zerno, просп. Независимости, 46, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/zerno/1264246859/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/811-zerno-b2a5be"
+      ],
+      [
+        "该分店地址与咖啡价",
+        "https://yandex.by/maps/org/zerno/1264246859/"
+      ],
+      [
+        "封面：门店所在楼宇 · IKS · CC BY-SA 3.0 · 缩放转换",
+        "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96,_46_(03).jpg"
+      ],
+      [
+        "图片授权条款",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-zerno-gallery.webp",
+        "description": "Zerno 的临街露台",
+        "credit": "Yandex Maps 分店图集",
+        "source": "https://yandex.by/maps/org/zerno/1264246859/",
+        "license": "",
+        "licenseUrl": ""
+      }
+    ]
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Brioche Paris 法式烘焙（塔塔尔街店）",
+    "summary": "塔塔尔街上的法式烘焙店。适合坐下来吃个可颂，也可以买块面包带走。",
+    "place": "ул. Татарская, 2",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-brioche.webp",
+    "activities": "第一次去可以从经典可颂或杏仁可颂开始。想带一份分享，看看当日的法棍和面包柜。导航认准 Татарская 2，市内还有别的 Brioche 分店。",
+    "price": "品牌官网价目列经典可颂 4.50 BYN、焦糖葡式蛋挞 4.60 BYN、巧克力可颂 9.80 BYN。门店售价和供应以柜台为准。",
+    "address": "ул. Татарская, 2，明斯克",
+    "destination": "Brioche Paris, ул. Татарская, 2, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/brioche/233823810455/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/217001-brioche-e44bf2"
+      ],
+      [
+        "品牌官网与分店",
+        "https://brioche.by/"
+      ],
+      [
+        "官网烘焙价格",
+        "https://brioche.by/products/kruassan-klassicheskiy-xxxl-325g"
+      ],
+      [
+        "封面实景图来源",
+        "https://brioche.by/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Thierry 法式甜点（Green City 店）",
+    "summary": "在 Green City 逛累了，可以找块小蛋糕，或者挑几颗马卡龙带走。",
+    "place": "ул. Притыцкого, 156，Green City",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-thierry.webp",
+    "activities": "甜点柜可以从咸焦糖、开心果马卡龙挑起。想吃一整份甜点，可以看黑加仑或歌剧院蛋糕。也有三明治和咸派，下午不想吃太甜时有得选。",
+    "price": "该分店 2026 年 1 月的外卖菜单列马卡龙 4 BYN、单份小蛋糕 7 BYN。到店价格以柜台为准。",
+    "address": "ул. Притыцкого, 156，Green City，明斯克",
+    "destination": "Тьерри, Green City, ул. Притыцкого, 156, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/tyerri/19560120977/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/216413-terri-e35b5c"
+      ],
+      [
+        "该分店外卖菜单与日期",
+        "https://o-eda-dostavka.ru/goroda/minsk/rest/pekarnyakonditerskaya_qwukb/"
+      ],
+      [
+        "分店资料",
+        "https://terri-1.relax.by/"
+      ],
+      [
+        "封面实景图来源",
+        "https://yandex.by/maps/org/tyerri/19560120977/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-thierry-gallery.webp",
+        "description": "分店菜单上的杏仁可颂",
+        "credit": "该分店公开外卖菜单",
+        "source": "https://o-eda-dostavka.ru/goroda/minsk/rest/pekarnyakonditerskaya_qwukb/",
+        "license": "",
+        "licenseUrl": ""
+      }
+    ]
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Varka Coffee（斯克雷加诺夫街店）",
+    "summary": "在斯克雷加诺夫街想喝一杯纯咖啡，可以来这家点一杯滤泡。",
+    "place": "ул. Скрыганова, 16",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-varka.webp",
+    "activities": "想喝不带奶的可以点滤泡，偏爱奶咖就选卡布奇诺。公开菜单两款都列了 300 毫升和 450 毫升，买外带时可以按杯型选。",
+    "price": "该分店公开菜单列滤泡 7–8.50 BYN，卡布奇诺 8–11 BYN，按杯型计。",
+    "address": "ул. Скрыганова, 16，明斯克",
+    "destination": "Varka Coffee, ул. Скрыганова, 16, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/varka/83168319581/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/216932-varka-a33553"
+      ],
+      [
+        "该分店菜单",
+        "https://restaurantguru.ru/Varka-Coffee-Minsk-9/menu"
+      ],
+      [
+        "分店地图",
+        "https://yandex.by/maps/org/varka/83168319581/"
+      ],
+      [
+        "封面实景图来源",
+        "https://restaurantguru.com/Varka-Coffee-Minsk-9"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Kuhmistr 白俄罗斯餐厅",
+    "summary": "想坐下来吃一顿白俄罗斯菜，可以从卡尔·马克思街这家餐厅的土豆饼点起。",
+    "place": "ул. Карла Маркса, 40",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-kuhmistr.webp",
+    "activities": "菜单以白俄罗斯及立陶宛大公国地区的老菜为线索。第一次来可以点一份土豆饼，再按当天菜单加一份前菜或热菜。想试几样的话，和同行的人分着点更合适。",
+    "price": "地图人均参考 40–50 BYN。本地餐饮指南所列土豆饼 37 BYN 起，以现场菜单为准。",
+    "address": "ул. Карла Маркса, 40，明斯克",
+    "destination": "Кухмистр, ул. Карла Маркса, 40, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/kukhmistr/1295125111/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/918-kuhmistr-0abe58"
+      ],
+      [
+        "人均预算与地址",
+        "https://yandex.by/maps/org/kukhmistr/1295125111/"
+      ],
+      [
+        "本地土豆饼指南",
+        "https://yesminsk.com/draniki-minsk/"
+      ],
+      [
+        "封面实景图来源",
+        "https://yandex.by/maps/org/kukhmistr/1295125111/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Kamyanitsa 卡米亚尼察餐厅",
+    "summary": "逛完高尔基公园，可以沿五一街过来吃一顿白俄罗斯菜。",
+    "place": "ул. Первомайская, 18",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-kamyanitsa.webp",
+    "activities": "适合把晚饭留长一点。第一次来可以试试配猪油渣的土豆饼，再从热菜里选一份分着吃。周末想坐下来慢慢吃，可以提前问店家还有没有桌。",
+    "price": "地图人均参考 50–100 BYN。本地指南列店内猪油渣土豆饼约 25 BYN，现场菜单为准。",
+    "address": "ул. Первомайская, 18，明斯克",
+    "destination": "Камяніца, ул. Первомайская, 18, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/kamyan_tsa/1105966752/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/875-kamyan-ca-6fab28"
+      ],
+      [
+        "地址与人均预算",
+        "https://yandex.by/maps/org/kamyan_tsa/1105966752/"
+      ],
+      [
+        "本地土豆饼指南",
+        "https://yesminsk.com/draniki-minsk/"
+      ],
+      [
+        "封面实景图来源",
+        "https://zabava.by/rest-kamyanitsa"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-kamyanitsa-gallery.webp",
+        "description": "五一街门店招牌",
+        "credit": "Zabava 餐厅图集",
+        "source": "https://zabava.by/rest-kamyanitsa",
+        "license": "",
+        "licenseUrl": ""
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "Rakovsky Brovar 拉科夫斯基啤酒餐厅",
+    "summary": "在拉科夫斯基老街一带走累了，可以坐下喝杯店酿啤酒，配一份热菜。",
+    "place": "ул. Витебская, 10",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-brovar.webp",
+    "activities": "几个人来，可以先各点杯想尝的啤酒，再一起分土豆饼和热菜。想安排得松一点，可以把这里和附近的涅米加老街区放在同一趟逛。",
+    "price": "本地餐饮指南列土豆饼 24 BYN 起。酒水和加点菜品按店内菜单另计。",
+    "address": "ул. Витебская, 10，明斯克",
+    "destination": "Раковский Бровар, ул. Витебская, 10, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/rakovskiy_brovar/1209260725/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/1030-rakovskiy-brovar-f38ddd"
+      ],
+      [
+        "餐厅菜式与地址",
+        "https://clever.by/minsk/brovar/"
+      ],
+      [
+        "本地土豆饼指南",
+        "https://yesminsk.com/draniki-minsk/"
+      ],
+      [
+        "封面实景图来源",
+        "https://yandex.by/maps/org/rakovskiy_brovar/1209260725/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-brovar-gallery.webp",
+        "description": "维捷布斯克街 10 号的餐厅建筑",
+        "credit": "IKS",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%92%D1%96%D1%86%D0%B5%D0%B1%D1%81%D0%BA%D0%B0%D1%8F,_10.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "category": "餐饮夜生活",
+    "title": "LIDO 自选餐厅（涅米加店）",
+    "summary": "在涅米加想快速吃顿热饭，这家可以拿着托盘沿餐台挑菜。",
+    "place": "ул. Немига, 5，ТЦ «Метрополь» 2–3 层",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-lido.webp",
+    "activities": "按当天供应拼一份汤、一份热菜和配菜。想尝土豆饼，可以顺便看看餐台有没有酸奶油。餐厅在 Metropol 商场的二、三层，工作日午饭高峰想少排队可以稍微错开些。",
+    "price": "地图列人均参考 10–25 BYN，实际花费看自己拿了哪些餐点。",
+    "address": "ул. Немига, 5，ТЦ «Метрополь» 2–3 层，明斯克",
+    "destination": "Лидо, ТЦ Метрополь, ул. Немига, 5, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/lido/105125762303/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/216558-lido-5e71f3"
+      ],
+      [
+        "地图人均预算",
+        "https://yandex.by/maps/org/lido/105125762303/"
+      ],
+      [
+        "商场官网与楼层",
+        "https://metropolnemiga.by/"
+      ],
+      [
+        "封面：餐厅所在的 Metropol 商场来源",
+        "https://yandex.by/maps/org/lido/105125762303/gallery/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "购物与休闲",
+    "title": "Belkniga 中央书店",
+    "summary": "独立大道上的老书店，适合找一本把明斯克带回家的书。",
+    "place": "просп. Независимости, 19",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-belkniga.webp",
+    "activities": "可以从本地出版物开始翻，看看白俄罗斯语或俄语书的封面设计。买旅行读物作礼物时，先翻内页确认语言。就在独立大道沿街，适合和附近几站一起走。",
+    "price": "进店浏览免费。图书按标价购买，门店库存和售价以现场为准。",
+    "address": "просп. Независимости, 19，明斯克",
+    "destination": "Центральный книжный магазин Белкнига, просп. Независимости, 19, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/157/minsk/?text=%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D1%8B%D0%B9+%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+%D0%91%D0%B5%D0%BB%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%2C+%D0%BF%D1%80%D0%BE%D1%81%D0%BF.+%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C+19%2C+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/190340-belkniga-8df9a3"
+      ],
+      [
+        "独立城市指南与书店地址",
+        "https://www.inyourpocket.com/belarus/minsk/venues/central-bookshop"
+      ],
+      [
+        "封面实景图 · Hanna Zelenko · CC BY-SA 3.0 · 缩放转换",
+        "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Central_Book_Store.jpg"
+      ],
+      [
+        "图片授权条款",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "购物与休闲",
+    "title": "Stolitsa 地下购物中心",
+    "summary": "独立广场下面的地下商场，遇上雨雪可以顺路下去逛一圈。",
+    "place": "просп. Независимости, 3，独立广场地下",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-stolitsa.webp",
+    "activities": "从广场的地下入口进去，看看服饰、礼品和各层的小店。可以和独立广场、红教堂一起安排。离开时先看出口指示，选离下一站近的那座楼梯。",
+    "price": "进场免费。商品和餐饮按商户标价。",
+    "address": "просп. Независимости, 3，独立广场地下，明斯克",
+    "destination": "ТЦ Столица, просп. Независимости, 3, площадь Независимости, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/stolitsa/1206735164/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/168364-gc-stal-ca-7592e0"
+      ],
+      [
+        "购物中心入口与店铺",
+        "https://yandex.by/maps/org/stolitsa/1206735164/"
+      ],
+      [
+        "封面实景图 · Hanna Zelenko · CC BY-SA 4.0 · 缩放转换",
+        "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Trade_Center_Capital-4.jpg"
+      ],
+      [
+        "图片授权条款",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-stolitsa-gallery.webp",
+        "description": "从商场一侧看室内中庭",
+        "credit": "Hanna Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Trade_Center_Capital-1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "category": "演出博物馆",
+    "title": "Zaïr Azgur 雕塑工作室博物馆",
+    "summary": "走进雕塑家留下的工作空间，看一整间展厅的石膏头像和人物像。",
+    "place": "ул. Азгура, 8",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-azgur.webp",
+    "activities": "可以挑一两件作品多看一会，比较头像的表情、不同方向的光线和石膏表面的痕迹。想了解作品里是谁，可以出发前向馆方咨询有没有导览。",
+    "price": "旅行资料给出普通票约 6 BYN，地图也有不同报价。当前票价和导览费以馆方公布为准。",
+    "address": "ул. Азгура, 8，明斯克",
+    "destination": "Музей-мастерская З. И. Азгура, ул. Азгура, 8, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/memorialny_muzey_masterskaya_z_i_azgura/1064662334/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/154337-memaryyalny-muzey-maysternya-za-ra-azgura-3c93ed"
+      ],
+      [
+        "普通票价格参考",
+        "https://www.onetwotrip.com/ru/blog/guides/europe/chto-posmotret-v-minske-za-2-dnya-marshruty-dostoprimechatelnosti-eda/"
+      ],
+      [
+        "博物馆地图",
+        "https://yandex.by/maps/org/memorialny_muzey_masterskaya_z_i_azgura/1064662334/"
+      ],
+      [
+        "馆方网站",
+        "https://azgur.by/"
+      ],
+      [
+        "门票与导览项目",
+        "https://azgur.relax.by/pricing/"
+      ],
+      [
+        "封面实景图 · Анатолий Макаревич · CC BY-SA 3.0 · 缩放转换",
+        "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%97%D0%B0%D0%B8%D1%80%D0%B0_%D0%90%D0%B7%D0%B3%D1%83%D1%80%D0%B0_%D0%B2_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B5.jpg"
+      ],
+      [
+        "图片授权条款",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-azgur-gallery.webp",
+        "description": "雕塑工作室博物馆外观",
+        "credit": "Чаховіч Уладзіслаў",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%90%D0%B7%D0%B3%D1%83%D1%80%D0%B0._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "category": "演出博物馆",
+    "title": "白俄罗斯戏剧与音乐文化博物馆",
+    "summary": "上城音乐巷里的一座小博物馆，可以看看白俄罗斯戏剧和音乐留下的实物。",
+    "place": "Музыкальный пер., 5",
+    "tip": "",
+    "originalTitle": "",
+    "image": "./media/kramba-theatre.webp",
+    "activities": "展馆设在俗称共济会之家的老建筑里。值得看看展陈里的演出资料、舞台艺术和乐器，逛完再在音乐巷和上城散会儿步。想看哪类展品，出发前可以问当天开放的展厅。",
+    "price": "地图公开票价参考 2–5 BYN，未查到馆方近期价目表。实际票价以当天售票处为准。",
+    "address": "Музыкальный пер., 5，明斯克",
+    "destination": "Музей истории театральной и музыкальной культуры, Музыкальный пер., 5, Minsk, Belarus",
+    "yandex": "https://yandex.by/maps/org/natsionalny_istoricheskiy_muzey_respubliki_belarus_filial_muzey_istorii_teatralnoy_i_muzykalnoy_kultury/1068276214/",
+    "sources": [
+      [
+        "Kramba 地点资料",
+        "https://kramba.by/mesto/154280-dzyarzha-ny-muzey-g-story-teatralnay-muzychnay-kultury-respubl-k-belarus-734cb4"
+      ],
+      [
+        "博物馆介绍与地址",
+        "https://minsk-city.by/companies/muzej-istorii-teatra"
+      ],
+      [
+        "地图票价参考",
+        "https://yandex.by/maps/org/natsionalny_istoricheskiy_muzey_respubliki_belarus_filial_muzey_istorii_teatralnoy_i_muzykalnoy_kultury/1068276214/"
+      ],
+      [
+        "封面实景图 · Pavel Urusov from Kyiv, Ukraine · CC BY 2.0 · 缩放转换",
+        "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9C%D0%B0%D1%81%D0%BE%D0%BD%D0%B0%D1%9E.jpg"
+      ],
+      [
+        "图片授权条款",
+        "https://creativecommons.org/licenses/by/2.0"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/kramba-theatre-gallery.webp",
+        "description": "音乐巷博物馆建筑入口",
+        "credit": "Хомелка",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B3%D1%96%D1%81%D1%82%D0%BE%D1%80%D1%8B%D1%96_%D1%82%D1%8D%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D0%B9_%D1%96_%D0%BC%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D0%B0%D0%B9_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%A0%D1%8D%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D1%96_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_6.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    ]
+  },
+  {
     "category": "景点公园",
     "title": "白俄罗斯国家图书馆观景台",
     "summary": "从钻石形图书馆的屋顶往下看，能看到独立大道和东边的城区。",
