@@ -18,6 +18,34 @@ function externalLink(label, href) {
   return link;
 }
 
+function renderGallery(note) {
+  const gallery = detail.querySelector('.note-gallery');
+  const photos = note.gallery ?? [];
+  const albums = note.photoLinks ?? [];
+  gallery.hidden = photos.length === 0 && albums.length === 0;
+  gallery.querySelector('.gallery-links').replaceChildren(...albums.map(([label, url]) => externalLink(label, url)));
+  gallery.querySelector('.gallery-grid').replaceChildren(...photos.map(photo => {
+    const figure = document.createElement('figure');
+    const image = document.createElement('img');
+    image.src = photo.image;
+    image.alt = photo.description;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    const enlarge = externalLink('', photo.image);
+    enlarge.setAttribute('aria-label', '放大查看：' + photo.description);
+    enlarge.append(image);
+    const caption = document.createElement('figcaption');
+    const description = document.createElement('span');
+    description.textContent = photo.description;
+    caption.append(description, externalLink(photo.credit, photo.source));
+    if (photo.licenseUrl) {
+      caption.append(' · ', externalLink(photo.license, photo.licenseUrl));
+    }
+    figure.append(enlarge, caption);
+    return figure;
+  }));
+}
+
 function openNote(note) {
   const cover = detail.querySelector('.note-cover');
   cover.hidden = !note.image;
@@ -44,6 +72,8 @@ function openNote(note) {
     );
   }
 
+  renderGallery(note);
+
   const sources = detail.querySelector('#note-sources');
   const originals = note.originals.map((original, index) => [
     note.originals.length === 1 ? '小红书原帖' : '小红书原帖 ' + (index + 1), original
@@ -66,7 +96,12 @@ function makeCard(note) {
   card.querySelector('.summary').textContent = note.summary;
   card.querySelector('.place').textContent = note.place;
   const button = card.querySelector('.card-open');
-  button.setAttribute('aria-label', '查看详情：' + note.title);
+  const photoCount = note.gallery?.length ?? 0;
+  const photoLabel = photoCount ? (photoCount + Number(Boolean(note.image))) + ' 张照片' : '';
+  button.setAttribute('aria-label', '查看详情：' + note.title + (photoLabel ? '，' + photoLabel : ''));
+  const photoCountText = button.querySelector('.card-photo-count');
+  photoCountText.hidden = !photoLabel;
+  photoCountText.textContent = ' · ' + photoLabel;
   button.addEventListener('click', () => openNote(note));
   return card;
 }

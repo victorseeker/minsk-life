@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#edf1e8">
 <meta name="description" content="从小红书明斯克收藏专辑整理的城市生活指南。">
 <title>Minsk Life · 明斯克生活指南</title>
-<link rel="stylesheet" href="./site.css?v=4">
-<script src="./notes.js?v=8" defer></script>
-<script src="./site.js?v=4" defer></script>
+<link rel="stylesheet" href="./site.css?v=5">
+<script src="./notes.js?v=9" defer></script>
+<script src="./site.js?v=5" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -54,6 +54,11 @@
       <p id="note-address"></p>
       <div class="map-links" id="note-maps"></div>
       <p class="note-tip" id="note-tip" hidden></p>
+      <section class="note-gallery" aria-labelledby="note-gallery-title" hidden>
+        <h3 id="note-gallery-title">实景照片</h3>
+        <div class="gallery-grid"></div>
+        <div class="gallery-links"></div>
+      </section>
       <h3>参考来源</h3>
       <ul class="note-sources" id="note-sources"></ul>
     </div>
@@ -67,7 +72,7 @@
       <h3></h3>
       <p class="summary"></p>
       <p class="place"></p>
-      <button class="card-open" type="button" aria-haspopup="dialog">查看详情 <span aria-hidden="true">↗</span></button>
+      <button class="card-open" type="button" aria-haspopup="dialog">查看详情<span class="card-photo-count" hidden></span> <span aria-hidden="true">↗</span></button>
     </div>
   </article>
 </template>

@@ -30,7 +30,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/4.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/0-commons-11.webp",
+        "description": "从水边看白俄罗斯国家图书馆",
+        "credit": "摄影：MNSK Forever",
+        "source": "https://commons.wikimedia.org/wiki/File:Belorussia_103.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/0-commons-19.webp",
+        "description": "图书馆观景台的城区视野",
+        "credit": "摄影：Julian Nyča",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Nationalbibliothek_Blick_nach_Osten.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/0-commons-24.webp",
+        "description": "从图书馆观景台俯瞰明斯克",
+        "credit": "摄影：Homoatrox",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_skyline_from_National_Library_010419.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "购物与休闲",
@@ -63,7 +89,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/2.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/1-commons-9.webp",
+        "description": "科马罗夫斯基市场主入口",
+        "credit": "摄影：Herbert wie",
+        "source": "https://commons.wikimedia.org/wiki/File:Entrance_Kamaro%C5%ADski_Rynak_Market_vulica_Viery_Charu%C5%BEa_Minsk.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/1-commons-2.webp",
+        "description": "拱顶大厅内的食品摊位",
+        "credit": "摄影：Svetit",
+        "source": "https://commons.wikimedia.org/wiki/File:Kamarouka_2.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/1-commons-7.webp",
+        "description": "市场水果区",
+        "credit": "摄影：Svetit",
+        "source": "https://commons.wikimedia.org/wiki/File:Kamarouka_1.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "景点公园",
@@ -96,7 +148,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/4.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/2-commons-15.webp",
+        "description": "十月街的野牛主题墙绘",
+        "credit": "摄影：Vitaly Zdanevich",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk-ulica-oktabrskaya--bizon.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "image": "./media/gallery/2-commons-33.webp",
+        "description": "沿街红砖厂房",
+        "credit": "摄影：Homoatrox",
+        "source": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_street_(Minsk,_Belarus)_%E2%80%94_%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_(%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C)_%E2%80%94_%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_(%D0%9C%D0%B8%D0%BD%D1%81%D0%BA,_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C)_-_p11.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/2-commons-23.webp",
+        "description": "十月街 16 号的砖墙和窗户",
+        "credit": "摄影：Eugene Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-October_Street_16-3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "演出博物馆",
@@ -129,7 +207,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/3.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/3-commons-4.webp",
+        "description": "国家美术馆的广场与入口立柱",
+        "credit": "摄影：Чаховіч Уладзіслаў",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%8B%D1%81%D1%82%D0%B0%D1%9E%D0%BA%D0%B0_%D0%94%D0%B0%D0%BB%D1%96_%D1%9E_%D0%9D%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC_%D0%BC%D1%83%D0%B7%D0%B5%D1%96_(01).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/3-commons-6.webp",
+        "description": "老馆外立面的雕塑",
+        "credit": "摄影：Rakoon",
+        "source": "https://commons.wikimedia.org/wiki/File:4472_Building_of_the_National_Arts_Museum_of_Belarus.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "image": "./media/gallery/3-commons-8.webp",
+        "description": "美术馆建筑的玻璃连廊",
+        "credit": "摄影：Andrey Filippov 安德烈",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk,_Belarus_(41038412730).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    ]
   },
   {
     "category": "明斯克周边",
@@ -162,7 +266,33 @@ window.minskNotes = [
         "https://creativecommons.org/publicdomain/zero/1.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/4-commons-16.webp",
+        "description": "杜杜特基的木结构风车",
+        "credit": "摄影：Globustut",
+        "source": "https://commons.wikimedia.org/wiki/File:003_191_%D0%94%D1%83%D0%B4%D1%83%D1%82%D0%BA%D0%B8,_08-05-2004.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "image": "./media/gallery/4-commons-29.webp",
+        "description": "雪地里远望风车和作坊",
+        "credit": "摄影：Globustut",
+        "source": "https://commons.wikimedia.org/wiki/File:041-256_%D0%94%D1%83%D0%B4%D1%83%D1%82%D0%BA%D0%B8,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_23_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F_2005.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "image": "./media/gallery/4-commons-23.webp",
+        "description": "露天博物馆的旧式机械陈列",
+        "credit": "摄影：Globustut",
+        "source": "https://commons.wikimedia.org/wiki/File:003_198_%D0%94%D1%83%D0%B4%D1%83%D1%82%D0%BA%D0%B8,_08-05-2004.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ]
   },
   {
     "category": "景点公园",
@@ -195,7 +325,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/3.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/5-commons-5.webp",
+        "description": "温室内的植物展区",
+        "credit": "摄影：Хомелка",
+        "source": "https://commons.wikimedia.org/wiki/File:Botanical_garden,_Minsk_200.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/5-commons-17.webp",
+        "description": "植物园湖边和睡莲",
+        "credit": "摄影：Tess Mattew",
+        "source": "https://commons.wikimedia.org/wiki/File:2026.06.26_Nymphaea_in_the_Lake_in_Botanical_Garden_Minsk_Belarus_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/5-commons-14.webp",
+        "description": "温室中的附生植物",
+        "credit": "摄影：Ledus Kaste",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%91%D0%A1._%D0%A3_%D0%B0%D1%80%D0%B0%D0%BD%D0%B6%D0%B0%D1%80%D1%8D%D1%96_5.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    ]
   },
   {
     "category": "景点公园",
@@ -228,7 +384,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/4.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/6-commons-18.webp",
+        "description": "洛希察庄园的主楼",
+        "credit": "摄影：Eugene Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Loshytsa-Manor_of_Luba%C5%84ski_family-Manor_house-South-Eastern_side-6.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/6-commons-23.webp",
+        "description": "庄园公园的旧门柱",
+        "credit": "摄影：Eugene Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Loshytsa-Manor_of_Luba%C5%84ski_family-Northern_gate-4.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/6-commons-26.webp",
+        "description": "洛希察公园里的老树",
+        "credit": "摄影：Hanna Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Loshytsa-Park-1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "景点公园",
@@ -253,7 +435,33 @@ window.minskNotes = [
         "https://www.pexels.com/photo/gates-of-minsk-in-belarus-20047176/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/7-commons-11.webp",
+        "description": "站前广场正对的明斯克之门双塔",
+        "credit": "摄影：Dina Panayotis",
+        "source": "https://commons.wikimedia.org/wiki/File:2026.03.22_Minsk_Gate_Towers,_Belarus.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/7-commons-6.webp",
+        "description": "节庆灯光下的双塔和圣诞树",
+        "credit": "摄影：Tess Mattew",
+        "source": "https://commons.wikimedia.org/wiki/File:2024.12.16_Christmas_Tree_Railway_Station_Gate_of_Minsk_Belarus_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/7-commons-12.webp",
+        "description": "明斯克之门的单座塔楼近景",
+        "credit": "摄影：Dina Panayotis",
+        "source": "https://commons.wikimedia.org/wiki/File:2026.03.22_Tower_of_Minsk_Gate_Belarus.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "购物与休闲",
@@ -286,7 +494,33 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/3.0/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/gallery/8-commons-5.webp",
+        "description": "从独立大道对面看 GUM 百货",
+        "credit": "摄影：Чаховіч Уладзіслаў",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96-%D0%9B%D0%B5%D0%BD%D1%96%D0%BD%D0%B0.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/8-commons-2.webp",
+        "description": "百货临街橱窗",
+        "credit": "摄影：Svetlov Artem",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk,_Belarus_-_panoramio_(503).jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      {
+        "image": "./media/gallery/8-commons-8.webp",
+        "description": "百货立面的装饰细节",
+        "credit": "摄影：Чаховіч Уладзіслаў",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%9C%D0%B0%D0%BB%D0%B0%D0%B4%D0%B7%D1%91%D0%B6%D0%BD%D0%B0%D0%B9_%D0%B4%D0%B0_%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0._23.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
   },
   {
     "category": "景点公园",
@@ -309,6 +543,32 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/tsentralnyi_dytiachyi_park_imeni_horkoho/210583171094/",
     "originals": [
       "https://www.xiaohongshu.com/explore/6813a5ea000000000901581d"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/9-commons-5.webp",
+        "description": "从公园树梢上方看摩天轮",
+        "credit": "摄影：Natalia Semenova",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B2_%D0%9F%D0%B0%D1%80%D0%BA%D0%B5_%D0%B8%D0%BC.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE._-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      {
+        "image": "./media/gallery/9-commons-3.webp",
+        "description": "绿树后的高尔基公园摩天轮",
+        "credit": "摄影：texx1978",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      {
+        "image": "./media/gallery/9-commons-4.webp",
+        "description": "摩天轮正面的车厢与轮架",
+        "credit": "摄影：botfor",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     ]
   },
   {
@@ -336,6 +596,32 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/muzey_kota/1034023234/",
     "originals": [
       "https://www.xiaohongshu.com/explore/6b0c05fc000000002b01b704"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/10-note-32-5.webp",
+        "description": "猫咪博物馆的临窗休息区",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6b0c05fc000000002b01b704"
+      },
+      {
+        "image": "./media/gallery/10-note-32-6.webp",
+        "description": "展馆内的白猫",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6b0c05fc000000002b01b704"
+      },
+      {
+        "image": "./media/gallery/10-note-32-9.webp",
+        "description": "展馆里休息的猫咪",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6b0c05fc000000002b01b704"
+      }
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · 猫咪博物馆相册",
+        "https://yandex.by/maps/org/muzey_kota/1034023234/gallery/"
+      ]
     ]
   },
   {
@@ -363,6 +649,32 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/muzey_istorii_velikoy_otechestvennoy_voyny/1082640705/",
     "originals": [
       "https://www.xiaohongshu.com/explore/698d87fe000000000903aa35"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/11-commons-3.webp",
+        "description": "卫国战争国家博物馆外立面",
+        "credit": "摄影：Julian Nyča",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Kriegsmuseum_2.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/11-commons-0.webp",
+        "description": "博物馆胜利大厅的玻璃穹顶",
+        "credit": "摄影：Julian Nyča",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Kriegsmuseum_Siegeshalle.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/11-commons-4.webp",
+        "description": "博物馆前的纪念广场",
+        "credit": "摄影：Julian Nyča",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Kriegsmuseum.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     ]
   },
   {
@@ -390,6 +702,32 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a1b1ce0000000003700e11f"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/12-note-alt19-2.webp",
+        "description": "Bardot XXI 室内座位和灯具",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a1b1ce0000000003700e11f"
+      },
+      {
+        "image": "./media/gallery/12-note-alt19-3.webp",
+        "description": "Bardot XXI 吧台",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a1b1ce0000000003700e11f"
+      },
+      {
+        "image": "./media/gallery/12-note-alt19-5.webp",
+        "description": "河景窗边的鸡尾酒",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a1b1ce0000000003700e11f"
+      }
+    ],
+    "photoLinks": [
+      [
+        "Bardot XXI 官方相册",
+        "https://bardot.by/"
+      ]
     ]
   },
   {
@@ -413,6 +751,26 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/698f8b5c000000000e00e1ef"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/13-note-26-3.webp",
+        "description": "Outleto 折扣店里的服装",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/698f8b5c000000000e00e1ef"
+      },
+      {
+        "image": "./media/gallery/13-note-26-5.webp",
+        "description": "商场超市里的果蔬货架",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/698f8b5c000000000e00e1ef"
+      }
+    ],
+    "photoLinks": [
+      [
+        "Outleto 商场实景与店铺照片",
+        "https://bestbelarus.by/what-to-buy/all/torgovyy-tsentr-outleto-autleto-/"
+      ]
     ]
   },
   {
@@ -441,6 +799,26 @@ window.minskNotes = [
     "originals": [
       "https://www.xiaohongshu.com/explore/699f1d4f000000002603030f",
       "https://www.xiaohongshu.com/explore/68ebb83000000000040078db"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/14-note-alt8-5.webp",
+        "description": "阳光谷雪道和练习区域",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/699f1d4f000000002603030f"
+      },
+      {
+        "image": "./media/gallery/14-note-alt8-6.webp",
+        "description": "阳光谷的开阔雪地",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/699f1d4f000000002603030f"
+      }
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · 阳光谷相册",
+        "https://yandex.by/maps/org/solnechnaya_dolina/71750075687/gallery/"
+      ]
     ]
   },
   {
@@ -464,6 +842,24 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a1807d800000000060375c3"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/15-commons-10.webp",
+        "description": "明斯克中央火车站候车大厅",
+        "credit": "摄影：Hanna Zelenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-New_Railway_Station-Inside-3.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/15-commons-0.webp",
+        "description": "明斯克中央火车站外观",
+        "credit": "摄影：d.Traktorov",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA,_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     ]
   },
   {
@@ -487,6 +883,20 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/katay_by/1334127637/",
     "originals": [
       "https://www.xiaohongshu.com/explore/65477fed0000000004039746"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/16-note-alt4-3.webp",
+        "description": "越野路线旁的树林",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/65477fed0000000004039746"
+      },
+      {
+        "image": "./media/gallery/16-note-alt4-6.webp",
+        "description": "林地路线旁停放的 ATV",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/65477fed0000000004039746"
+      }
     ]
   },
   {
@@ -514,6 +924,32 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/67a5ef400000000018013b99"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/17-commons-14.webp",
+        "description": "明斯克动物园的户外参观区",
+        "credit": "摄影：Александр Сигачёв",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "image": "./media/gallery/17-commons-15.webp",
+        "description": "动物园的奥里诺科主题展馆",
+        "credit": "摄影：SStraySpirit, Сергейчук М.С.",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%BC%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D1%84%D0%B0%D1%83%D0%BD%D1%8B_%D0%AE%D0%B6%D0%BD%D0%BE%D0%B9_%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B8_%22%D0%9E%D1%80%D0%B8%D0%BD%D0%BE%D0%BA%D0%BE%22.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/17-commons-2.webp",
+        "description": "明斯克动物园里的孔雀",
+        "credit": "摄影：SStraySpirit",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA_-_%D0%BF%D0%B0%D0%B2%D0%BB%D0%B8%D0%BD.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     ]
   },
   {
@@ -537,6 +973,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a91210b0000000026036a21"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/18-note-alt6-1.webp",
+        "description": "Misuli 的室内按摩房",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a91210b0000000026036a21"
+      },
+      {
+        "image": "./media/gallery/18-note-alt6-0.webp",
+        "description": "Misuli 所在楼的沿街入口",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a91210b0000000026036a21"
+      }
     ]
   },
   {
@@ -560,6 +1010,24 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/velykyi_teatr_bilorusi/1090167548/",
     "originals": [
       "https://www.xiaohongshu.com/explore/692e67a4000000001e0333c2"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/19-commons-0.webp",
+        "description": "白俄罗斯大剧院与门前喷泉",
+        "credit": "摄影：Антон Алегавіч Макоўскі",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B_%D0%B0%D0%BA%D0%B0%D0%B4%D1%8D%D0%BC%D1%96%D1%87%D0%BD%D1%8B_%D0%92%D1%8F%D0%BB%D1%96%D0%BA%D1%96_%D1%82%D1%8D%D0%B0%D1%82%D0%B0%D1%80_%D0%BE%D0%BF%D1%8D%D1%80%D1%8B_%D1%96_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D0%B3._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_2.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/19-commons-13.webp",
+        "description": "雪天的大剧院侧面",
+        "credit": "摄影：Thomas Vogt from Paderborn, Deutschland",
+        "source": "https://commons.wikimedia.org/wiki/File:Opernhaus_Minsk_(52758286535).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     ]
   },
   {
@@ -583,6 +1051,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/20-note-10-0.webp",
+        "description": "林间骑行的雪地路段",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
+      },
+      {
+        "image": "./media/gallery/20-note-10-3.webp",
+        "description": "马场的马匹与围栏",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
+      }
     ]
   },
   {
@@ -606,6 +1088,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/21-note-11-0.webp",
+        "description": "原帖出发时的机场场景",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
+      },
+      {
+        "image": "./media/gallery/21-note-11-10.webp",
+        "description": "从地面看打开的降落伞",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
+      }
     ]
   },
   {
@@ -629,6 +1125,24 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/67bcb956000000001203e4c7"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/22-commons-1.webp",
+        "description": "斯大林防线历史博物馆的室外遗址陈列",
+        "credit": "摄影：Anastasiya Lvova",
+        "source": "https://commons.wikimedia.org/wiki/File:Stalin_line_-_BRO_observation_post.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/22-commons-5.webp",
+        "description": "历史博物馆的雪地露天展区",
+        "credit": "摄影：Anastasiya Lvova",
+        "source": "https://commons.wikimedia.org/wiki/File:Stalin_line_-_anti-tank_panzer_nest.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     ]
   },
   {
@@ -656,6 +1170,22 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6939c9f6000000001e01000c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/23-commons-0.webp",
+        "description": "Nemiga 体育宫和前方广场",
+        "credit": "摄影：No machine-readable author provided. Mikkalai assumed (based on copyright claims).",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_palace_of_sports_02.jpg",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      {
+        "image": "./media/gallery/23-note-alt13-2.webp",
+        "description": "Nemiga 冰场内的冰面与灯光",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6939c9f6000000001e01000c"
+      }
     ]
   },
   {
@@ -679,6 +1209,26 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/681d24500000000021007af4"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/24-note-alt14-2.webp",
+        "description": "Falcon Club 的临街外立面",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/681d24500000000021007af4"
+      },
+      {
+        "image": "./media/gallery/24-note-alt14-6.webp",
+        "description": "俱乐部里的室内球场",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/681d24500000000021007af4"
+      }
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · Falcon Club 相册",
+        "https://yandex.by/maps/org/falcon_club_tennis_squash_academy/228076433296/gallery/"
+      ]
     ]
   },
   {
@@ -706,6 +1256,32 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/696a89ca000000001a02ed2b"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/25-commons-1.webp",
+        "description": "西里奇雪场的坡道与缆车线路",
+        "credit": "摄影：Redline",
+        "source": "https://commons.wikimedia.org/wiki/File:Silichy-02.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "image": "./media/gallery/25-commons-2.webp",
+        "description": "西里奇雪场的服务建筑与雪地",
+        "credit": "摄影：Redline",
+        "source": "https://commons.wikimedia.org/wiki/File:Silichy-03.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "image": "./media/gallery/25-commons-3.webp",
+        "description": "冬季的西里奇滑雪中心",
+        "credit": "摄影：Redline",
+        "source": "https://commons.wikimedia.org/wiki/File:Silichy-04.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     ]
   },
   {
@@ -741,6 +1317,24 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6af12185000000003302a107"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/26-commons-2.webp",
+        "description": "明斯克上城 Zybitskaya 街的露台",
+        "credit": "摄影：Homoatrox",
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p04.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/26-commons-4.webp",
+        "description": "从高处看上城酒吧街",
+        "credit": "摄影：Homoatrox",
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     ]
   },
   {
@@ -768,6 +1362,12 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/693d3517000000001e002b47"
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · SKYKART 赛道相册",
+        "https://yandex.by/maps/org/skykart/9371083330/gallery/"
+      ]
     ]
   },
   {
@@ -791,6 +1391,14 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/28-note-18-3.webp",
+        "description": "原帖收录的一处夜间娱乐场所内景",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
+      }
     ]
   },
   {
@@ -814,6 +1422,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/686efd550000000012020498"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/29-note-alt20-4.webp",
+        "description": "皮划艇路线旁的芦苇岸",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/686efd550000000012020498"
+      },
+      {
+        "image": "./media/gallery/29-note-alt20-6.webp",
+        "description": "傍晚水上路线经过的河湾",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/686efd550000000012020498"
+      }
     ]
   },
   {
@@ -842,6 +1464,32 @@ window.minskNotes = [
     "originals": [
       "https://www.xiaohongshu.com/explore/6aaf5d69000000002802d71a",
       "https://www.xiaohongshu.com/explore/6a91f56d0000000026037369"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/30-commons-13.webp",
+        "description": "白俄罗斯国家马戏团的柱廊正面",
+        "credit": "摄影：Natalia Semenova",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      {
+        "image": "./media/gallery/30-commons-3.webp",
+        "description": "马戏团入口一侧的雕塑",
+        "credit": "摄影：Дмитрий Ванькевич",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "image": "./media/gallery/30-commons-15.webp",
+        "description": "从广场一侧看马戏团圆顶",
+        "credit": "摄影：Herbert wie",
+        "source": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     ]
   },
   {
@@ -865,6 +1513,12 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/69089af60000000007039279"
+    ],
+    "photoLinks": [
+      [
+        "Relax.by · 博物馆照片",
+        "https://histmuseum.relax.by/"
+      ]
     ]
   },
   {
@@ -888,6 +1542,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a2aec480000000035024b02"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/32-note-25-0.webp",
+        "description": "迪纳摩攀岩馆的岩壁",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a2aec480000000035024b02"
+      },
+      {
+        "image": "./media/gallery/32-note-25-2.webp",
+        "description": "从下方看室内攀岩墙",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/6a2aec480000000035024b02"
+      }
     ]
   },
   {
@@ -915,6 +1583,12 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/bowling_haus/1060010597/",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a64ba2f000000000f017fac"
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · Bowling Haus 场馆相册",
+        "https://yandex.by/maps/org/bowling_haus/1060010597/gallery/"
+      ]
     ]
   },
   {
@@ -942,6 +1616,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/68eb980d00000000070337d2"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/34-note-31-3.webp",
+        "description": "航空技术博物馆内的航空展品",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/68eb980d00000000070337d2"
+      },
+      {
+        "image": "./media/gallery/34-note-31-5.webp",
+        "description": "场馆里的飞机与展示空间",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/68eb980d00000000070337d2"
+      }
     ]
   },
   {
@@ -969,6 +1657,32 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/69713838000000002202d8d5"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/35-commons-4.webp",
+        "description": "明斯克海的开阔水面",
+        "credit": "摄影：Владислав",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/35-commons-2.webp",
+        "description": "冬季结冰的水库岸边",
+        "credit": "摄影：antaNT64",
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_sea_has_been_frosted.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "image": "./media/gallery/35-commons-7.webp",
+        "description": "夕阳下的明斯克海与林带",
+        "credit": "摄影：Владислав Алексеевец",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5_%D0%B4%D0%BD%D1%8F.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     ]
   },
   {
@@ -996,6 +1710,26 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/695ee1a5000000001a02dc78"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/36-note-35-3.webp",
+        "description": "体育中心前的广场与入口",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/695ee1a5000000001a02dc78"
+      },
+      {
+        "image": "./media/gallery/36-note-35-4.webp",
+        "description": "从另一侧看体育中心外墙",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/695ee1a5000000001a02dc78"
+      }
+    ],
+    "photoLinks": [
+      [
+        "场馆官网 · 泳池照片",
+        "https://olimpiysky.by/bassejnyi.html"
+      ]
     ]
   },
   {
@@ -1023,6 +1757,20 @@ window.minskNotes = [
     "yandex": "",
     "originals": [
       "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
+    ],
+    "gallery": [
+      {
+        "image": "./media/gallery/37-note-38-2.webp",
+        "description": "冬季营地的木屋和雪景",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
+      },
+      {
+        "image": "./media/gallery/37-note-38-0.webp",
+        "description": "狗拉雪橇行程里的户外休息设施",
+        "credit": "小红书原帖照片",
+        "source": "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
+      }
     ]
   },
   {
@@ -1050,6 +1798,12 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/lebyazhiy/1237100308/",
     "originals": [
       "https://www.xiaohongshu.com/explore/685d808f0000000012015a9b"
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · Lebyazhiy 水上乐园相册",
+        "https://yandex.by/maps/org/lebyazhiy/1237100308/gallery/"
+      ]
     ]
   },
   {
@@ -1081,6 +1835,12 @@ window.minskNotes = [
     "yandex": "https://yandex.by/maps/org/legendariy/233736451260/",
     "originals": [
       "https://www.xiaohongshu.com/explore/6a8b2dfa0000000017000194"
+    ],
+    "photoLinks": [
+      [
+        "Yandex Maps · Legendarium 展馆相册",
+        "https://yandex.by/maps/org/legendariy/233736451260/gallery/"
+      ]
     ]
   }
 ];
