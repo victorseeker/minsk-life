@@ -32,12 +32,14 @@
   const markerTypes = {
     restaurant: { label: '餐厅', path: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>' },
     coffee: { label: '咖啡与烘焙', path: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>' },
-    amusement: { label: '游乐场馆', path: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>' },
+    amusement: { label: '游乐体验', path: '<circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10m0-10L7 15m5-5 5 11H7l5-11"/>' },
     stage: { label: '演出场馆', path: '<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/>' },
     museum: { label: '博物馆', path: '<path d="m3 9 9-5 9 5H3Zm1 11h16M6 18v-6m6 6v-6m6 6v-6"/>' },
     bar: { label: '酒吧与夜店', path: '<path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8m1-15 2-3"/>' },
-    outdoors: { label: '景点与公园', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
+    landmark: { label: '城市景点', path: '<path d="M3 8h4l2-3h6l2 3h4v12H3V8Z"/><circle cx="12" cy="13.5" r="3"/>' },
+    outdoors: { label: '公园与自然', path: '<path d="m12 3 4 5h-2l4 5h-3l4 5H5l4-5H6l4-5H8l4-5Zm0 15v3"/>' },
     activity: { label: '运动体验', path: '<circle cx="15.5" cy="4.5" r="1.8"/><path d="m3 12 4-3 4.5-.5 3 3.3 4-.7M11.5 8.5 8 14l4.7 2.8 1.5 4.2M8 14l-2.6 4.2L2 19"/>' },
+    wellness: { label: '按摩与放松', path: '<path d="M12 20c-4 0-8-3-8-8 4 0 7 2 8 6 1-4 4-6 8-6 0 5-4 8-8 8Zm0-2c-3-3-3-7 0-11 3 4 3 8 0 11Z"/>' },
     shopping: { label: '购物与休闲', path: '<path d="M5 8h14l1 12H4L5 8Zm4 2V7a3 3 0 0 1 6 0v3"/>' },
     transport: { label: '交通', path: '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14m-7-8v8M8 18l-2 3m10-3 2 3m-9-6h.01m6 0h.01"/>' }
   };
@@ -45,6 +47,7 @@
     '咖啡与烘焙': 'coffee',
     '餐饮夜生活': 'restaurant',
     '景点公园': 'outdoors',
+    '游乐体验': 'amusement',
     '演出博物馆': 'museum',
     '运动体验': 'activity',
     '购物与休闲': 'shopping',
@@ -52,11 +55,10 @@
   };
   const venueTypes = {
     bardot: 'bar',
-    dudutki: 'museum',
-    silichy: 'activity',
-    'ferris-wheel': 'amusement',
-    aquapark: 'amusement',
-    zoo: 'amusement',
+    gates: 'landmark',
+    'national-library': 'landmark',
+    'october-street': 'landmark',
+    misuli: 'wellness',
     bolshoi: 'stage',
     circus: 'stage'
   };

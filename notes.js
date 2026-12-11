@@ -718,7 +718,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "明斯克周边",
+    "category": "演出博物馆",
     "title": "杜杜特基露天手工艺博物馆",
     "summary": "适合半天到一天的郊游，可以逛老式风车、手工艺作坊和乡村院落。",
     "place": "普霍维奇区，新波尔耶乡 1А",
@@ -1005,7 +1005,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "景点公园",
+    "category": "游乐体验",
     "title": "高尔基公园摩天轮",
     "summary": "从园内售票亭买项目票，再按入口类型排队。原帖以摩天轮为例，附有售票亭和指示牌照片。",
     "place": "高尔基公园",
@@ -1054,7 +1054,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "演出博物馆",
+    "category": "游乐体验",
     "title": "The Cat Museum 猫咪博物馆",
     "summary": "在粉色建筑三层，原帖介绍与猫互动和画画的空间，也提醒尊重猫咪的距离感。",
     "place": "Internatsionalnaya 街 23 号",
@@ -1677,7 +1677,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "明斯克周边",
+    "category": "运动体验",
     "title": "西里奇雪场半日游",
     "summary": "作者从明斯克包车去 Silichi，记录了雪具租赁、缆车和雪场日落。",
     "place": "Силичи · 洛戈伊斯克附近",
@@ -2429,7 +2429,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "景点公园",
+    "category": "游乐体验",
     "title": "Lebyazhiy 水上乐园",
     "summary": "原帖图解入口、手环和寄存柜，介绍室内与室外滑道，并建议为游玩留出半天。",
     "place": "Lebyazhiy Aquapark",
@@ -2462,7 +2462,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "演出博物馆",
+    "category": "游乐体验",
     "title": "Legendarium 奇幻互动博物馆",
     "summary": "原帖篇幅很短，提到二楼的魔法主题角色互动和场馆装修，附了参观照片。",
     "place": "Легендарий · 国际街 3 号",

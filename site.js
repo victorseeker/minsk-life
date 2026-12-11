@@ -1,4 +1,4 @@
-const order = ['景点公园','购物与休闲','咖啡与烘焙','餐饮夜生活','运动体验','演出博物馆','交通与生活','明斯克周边'];
+const order = ['景点公园','游乐体验','购物与休闲','咖啡与烘焙','餐饮夜生活','运动体验','演出博物馆','交通与生活'];
 const notes = window.minskNotes;
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');

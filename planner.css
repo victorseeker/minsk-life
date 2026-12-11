@@ -125,8 +125,10 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 .map-type-stage { --marker-color: #98473a; }
 .map-type-museum { --marker-color: #2e5a9c; }
 .map-type-bar { --marker-color: #78418b; }
+.map-type-landmark { --marker-color: #526085; }
 .map-type-outdoors { --marker-color: #3a7148; }
 .map-type-activity { --marker-color: #925016; }
+.map-type-wellness { --marker-color: #63537d; }
 .map-type-shopping { --marker-color: #9b3a61; }
 .map-type-transport { --marker-color: #475b70; }
 .map-pin {
