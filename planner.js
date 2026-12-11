@@ -8,7 +8,7 @@
   const storageKey = 'minsk-life-day-plan-v1';
   const dialog = document.querySelector('#guide-dialog');
   const mapPanel = document.querySelector('#map-panel');
-  const planPanel = document.querySelector('#plan-panel');
+  const mapElement = document.querySelector('#places-map');
   const mapSearch = document.querySelector('#map-search');
   const mapList = document.querySelector('#map-list');
   const planList = document.querySelector('#plan-stops');
@@ -77,8 +77,8 @@
   function updatePlan() {
     save();
     updateCount();
-    if (!planPanel.hidden) renderPlan();
-    if (!mapPanel.hidden && usePlan) renderMap();
+    if (dialog.open) renderPlan();
+    if (usePlan) renderMap();
   }
 
   function togglePlace(place) {
@@ -102,17 +102,11 @@
     return add;
   }
 
-  function showPanel(panel) {
-    mapPanel.hidden = panel !== 'map';
-    planPanel.hidden = panel !== 'plan';
-    document.querySelector('#guide-title').textContent = panel === 'map' ? '地点地图' : '一日计划';
+  function showPlan() {
+    dateInput.value = plan.date;
+    renderPlan();
     if (!dialog.open) dialog.showModal();
-    else document.querySelector('#guide-title').focus();
     dialog.scrollTop = 0;
-    if (panel === 'plan') {
-      dateInput.value = plan.date;
-      renderPlan();
-    }
   }
 
   function itineraryMap() {
@@ -183,7 +177,7 @@
 
   function initMap() {
     if (map || !window.L) return;
-    map = L.map('places-map', { scrollWheelZoom: false });
+    map = L.map(mapElement, { scrollWheelZoom: false });
     const zoom = map.zoomControl;
     zoom.getContainer().querySelector('.leaflet-control-zoom-in').setAttribute('aria-label', '放大');
     zoom.getContainer().querySelector('.leaflet-control-zoom-out').setAttribute('aria-label', '缩小');
@@ -265,13 +259,24 @@
     mapList.replaceChildren(...matching.map(place => {
       const li = document.createElement('li');
       if (place.id === campus.id) li.className = 'map-campus-row';
-      const points = markersForPlace.get(place.id) ?? [];
       const name = button(place.title, () => {
+        if (!map && window.L && place.points.length) {
+          initMap();
+          renderMap();
+          showCampus();
+        }
+        const points = markersForPlace.get(place.id) ?? [];
         if (!points.length) openNote(place.note);
-        else if (points.length === 1) {
-          map.setView(points[0].getLatLng(), 16);
-          points[0].openPopup();
-        } else map.fitBounds(points.map(marker => marker.getLatLng()), { padding: [30, 30], maxZoom: 16 });
+        else {
+          const bounds = mapElement.getBoundingClientRect();
+          if (bounds.top < 0 || bounds.bottom > window.innerHeight) {
+            mapElement.scrollIntoView({ block: 'nearest' });
+          }
+          if (points.length === 1) {
+            map.setView(points[0].getLatLng(), 16);
+            points[0].openPopup();
+          } else map.fitBounds(points.map(marker => marker.getLatLng()), { padding: [30, 30], maxZoom: 16 });
+        }
       }, 'map-list-name');
       li.append(name, planButton(place));
       if (!place.points.length) {
@@ -282,31 +287,48 @@
       return li;
     }));
     const locatable = matching.filter(place => place.points.length).length;
-    document.querySelector('#map-summary').textContent = map ?
+    document.querySelector('#map-summary').textContent = window.L ?
       `${matching.length} 条 · ${locatable} 条有地图点位` : '底图暂时无法加载，仍可从列表查看地点。';
   }
 
-  function openMap(onlyPlan) {
+  function showMap(onlyPlan) {
     usePlan = onlyPlan;
     mapSearch.value = '';
-    showPanel('map');
     initMap();
-    map?.invalidateSize({ pan: false });
     renderMap();
     if (onlyPlan) fitPlaces();
     else showCampus();
     document.querySelector('#map-all').textContent = onlyPlan ? '切回全部点位' : '查看全部点位';
   }
 
-  document.querySelector('#open-plan').addEventListener('click', () => showPanel('plan'));
-  document.querySelector('#map-to-plan').addEventListener('click', () => showPanel('plan'));
-  document.querySelector('#open-map').addEventListener('click', () => openMap(false));
-  document.querySelector('#plan-map').addEventListener('click', () => openMap(true));
-  document.querySelector('#map-campus').addEventListener('click', showCampus);
+  function showItineraryMap() {
+    dialog.close();
+    showMap(true);
+    const title = mapPanel.querySelector('h2');
+    title.focus({ preventScroll: true });
+    mapPanel.scrollIntoView({ block: 'start' });
+  }
+
+  document.querySelector('#open-plan').addEventListener('click', showPlan);
+  document.querySelector('#map-to-plan').addEventListener('click', showPlan);
+  document.querySelector('#plan-map').addEventListener('click', showItineraryMap);
+  document.querySelector('#map-campus').addEventListener('click', () => {
+    if (!map) showMap(usePlan);
+    showCampus();
+  });
   document.querySelector('#map-all').addEventListener('click', () => {
-    if (usePlan) openMap(false);
+    if (usePlan || !map) showMap(false);
     fitPlaces();
   });
   mapSearch.addEventListener('input', renderMapList);
+  renderMapList();
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      if (!map) showMap(usePlan);
+    });
+    observer.observe(mapElement);
+  } else showMap(false);
   updateCount();
 })();

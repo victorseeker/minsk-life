@@ -8,12 +8,12 @@
 <title>Minsk Life · 明斯克生活指南</title>
 <link rel="stylesheet" href="./site.css?v=10">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=2">
+<link rel="stylesheet" href="./planner.css?v=3">
 <script src="./notes.js?v=10" defer></script>
 <script src="./site.js?v=8" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./map-places.js?v=1" defer></script>
-<script src="./planner.js?v=1" defer></script>
+<script src="./planner.js?v=2" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -24,6 +24,22 @@
     <figure class="hero-image">
       <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
+  </section>
+  <section class="location-map" id="map-panel" aria-labelledby="map-title">
+    <h2 id="map-title" tabindex="-1">地点地图</h2>
+    <div class="map-toolbar">
+      <button type="button" id="map-campus">以 BNTU 为中心</button>
+      <button type="button" id="map-all">查看全部点位</button>
+      <button type="button" id="map-to-plan">我的一日计划</button>
+    </div>
+    <div class="map-layout">
+      <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
+      <div class="map-directory">
+        <label class="map-search">查找地图地点 <input type="search" id="map-search" autocomplete="off"></label>
+        <p class="map-summary" id="map-summary" role="status"></p>
+        <ul id="map-list"></ul>
+      </div>
+    </div>
   </section>
   <section class="directory" id="directory" aria-label="收藏笔记">
     <div class="directory-controls">
@@ -37,7 +53,6 @@
     <div class="directory-tools">
       <p class="count" id="count" role="status"></p>
       <div class="guide-actions">
-        <button type="button" id="open-map" aria-haspopup="dialog">地点地图 <span aria-hidden="true">↗</span></button>
         <button type="button" id="open-plan" aria-haspopup="dialog">一日计划 <span id="plan-count" hidden></span></button>
       </div>
     </div>
@@ -81,25 +96,10 @@
 </dialog>
 <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
   <header class="guide-header">
-    <h2 id="guide-title" tabindex="-1"></h2>
-    <form method="dialog"><button class="guide-close" aria-label="关闭地图或计划" autofocus>×</button></form>
+    <h2 id="guide-title">一日计划</h2>
+    <form method="dialog"><button class="guide-close" aria-label="关闭一日计划" autofocus>×</button></form>
   </header>
-  <section id="map-panel" hidden>
-    <div class="map-toolbar">
-      <button type="button" id="map-campus">以 BNTU 为中心</button>
-      <button type="button" id="map-all">查看全部点位</button>
-      <button type="button" id="map-to-plan">我的一日计划</button>
-    </div>
-    <div class="map-layout">
-      <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
-      <div class="map-directory">
-        <label class="map-search">查找地图地点 <input type="search" id="map-search" autocomplete="off"></label>
-        <p class="map-summary" id="map-summary" role="status"></p>
-        <ul id="map-list"></ul>
-      </div>
-    </div>
-  </section>
-  <section id="plan-panel" hidden>
+  <section id="plan-panel">
     <div class="plan-toolbar">
       <label for="plan-date">出发日期 <input type="date" id="plan-date"></label>
       <button type="button" id="plan-map">在地图查看计划</button>
