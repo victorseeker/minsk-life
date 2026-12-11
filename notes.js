@@ -1,5 +1,429 @@
 window.minskNotes = [
   {
+    "category": "餐厅",
+    "title": "BNTU 二号食堂",
+    "summary": "雅库布·科拉斯街上的学生食堂，适合课间吃一顿热饭。",
+    "place": "ул. Якуба Коласа, 18, 2 этаж",
+    "tip": "食堂在二楼。午间容易排队，课间时间紧可以避开正午。",
+    "originalTitle": "",
+    "image": "./media/bntu-canteen.webp",
+    "activities": "在取餐台按份选菜。赶时间可以搭一份汤、肉饼和土豆泥，也可以加沙拉和果汁饮品。",
+    "price": "《Зеркало》2025 年 9 月记录的一份午餐为 7.56 BYN。菜品按份计费，当天价格看柜台。",
+    "address": "ул. Якуба Коласа, 18, 2 этаж，明斯克",
+    "destination": "Столовая № 2 БНТУ, ул. Якуба Коласа, 18, 2 этаж, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/",
+    "sources": [
+      [
+        "午餐实测与价格",
+        "https://news.zerkalo.io/cellar/109448.html"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/"
+      ],
+      [
+        "封面 · 二楼用餐大厅",
+        "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-canteen-detail-1.webp",
+        "description": "食堂餐盘",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "餐厅",
+    "title": "Еш&Пі 自选食堂",
+    "summary": "普拉托诺夫街办公楼旁的自选食堂，适合想在工作日快点吃完午饭的时候。",
+    "place": "ул. Платонова, 49",
+    "tip": "店在半地下层，认准楼外通往下层的入口。",
+    "originalTitle": "",
+    "image": "./media/bntu-esh-pi.webp",
+    "activities": "拿托盘选汤、主菜和配菜。有些热菜可以问能否只买半份，再多搭一道配菜。",
+    "price": "Yandex Maps 标注人均 7–10 BYN。点多份热菜时，结账金额会随配菜和份量变化。",
+    "address": "ул. Платонова, 49，明斯克",
+    "destination": "Еш&Пі, ул. Платонова, 49, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/yesh_p_/147002131906/",
+    "sources": [
+      [
+        "菜式与营业资料",
+        "https://esh-pej.relax.by/"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/yesh_p_/147002131906/"
+      ],
+      [
+        "封面 · 半地下层入口",
+        "https://yandex.by/maps/org/yesh_p_/147002131906/gallery/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "餐厅",
+    "title": "Васількі 白俄罗斯餐厅（独立大道 89 号）",
+    "summary": "靠近切柳斯金采夫公园地铁站的白俄罗斯菜馆，逛完植物园或公园可以过来坐下吃饭。",
+    "place": "просп. Независимости, 89",
+    "tip": "同品牌在明斯克有多家分店，导航时确认门牌是独立大道 89 号。",
+    "originalTitle": "",
+    "image": "./media/bntu-vasilki.webp",
+    "activities": "第一次来可以试白俄罗斯土豆饼。两三个人同行，可以再点一份汤和一道热菜分着吃。",
+    "price": "Yandex Maps 标注的参考客单约 10 BYN。正餐点几道菜时，以店内菜单和结账金额为准。",
+    "address": "просп. Независимости, 89，明斯克",
+    "destination": "Васильки, просп. Независимости, 89, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/vasilki/1190776897/",
+    "sources": [
+      [
+        "分店地址与营业资料",
+        "https://minsk-city.by/companies/vasilki-na-nezavisimosti-d440f291-5db8-48be-8781-f65c96c739b9"
+      ],
+      [
+        "品牌和招牌菜",
+        "https://hellominsk.by/food/vasilki"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/vasilki/1190776897/"
+      ],
+      [
+        "封面 · 白俄罗斯菜品",
+        "https://yandex.by/maps/org/vasilki/1190776897/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-vasilki-detail-1.webp",
+        "description": "餐厅热菜实拍",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/vasilki/1190776897/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "餐厅",
+    "title": "Версаль 家常午餐馆",
+    "summary": "苏尔加诺夫街上的家常餐厅，有单列的午餐菜单。",
+    "place": "ул. Сурганова, 6",
+    "tip": "工作日中午可以先问有没有当日午餐，再决定点几样。",
+    "originalTitle": "",
+    "image": "./media/bntu-versailles.webp",
+    "activities": "午餐菜单有甜菜汤、肉丸汤、荞麦和热菜。想试本地口味，可以问当天有没有肉汁配薄饼（мачанка с блинами）。",
+    "price": "公开午餐菜单列出了菜品，价格需向店家询问。",
+    "address": "ул. Сурганова, 6，明斯克",
+    "destination": "Кафе Версаль, ул. Сурганова, 6, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/?text=%D0%9A%D0%B0%D1%84%D0%B5+%D0%92%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%2C+%D1%83%D0%BB.+%D0%A1%D1%83%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%2C+6%2C+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C+%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C",
+    "sources": [
+      [
+        "午餐菜单",
+        "https://versaillescafe.relax.by/pricing/"
+      ],
+      [
+        "位置与营业资料",
+        "https://versaillescafe.relax.by/"
+      ],
+      [
+        "封面 · 餐厅用餐区",
+        "https://weekend.by/minsk/kafe-i-restorany/kafe-versal"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-versailles-detail-1.webp",
+        "description": "餐厅摆台与菜品实拍",
+        "credit": "Weekend.by 场地照片",
+        "source": "https://weekend.by/minsk/kafe-i-restorany/kafe-versal"
+      }
+    ]
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Кофейник 咖啡馆",
+    "summary": "独立大道 58А 的小咖啡馆。从 BNTU 往雅库布·科拉斯广场走，路上可以停一下。",
+    "place": "просп. Независимости, 58А",
+    "tip": "临街容易找到门面，约同学碰面时可直接发门牌 58А。",
+    "originalTitle": "",
+    "image": "./media/bntu-kofeynik.webp",
+    "activities": "有咖啡、茶和甜咸点心。课间可以带杯咖啡走，有空也能在店里坐一会儿。",
+    "price": "暂未找到这家分店的公开饮品价目，以店内菜单为准。",
+    "address": "просп. Независимости, 58А，明斯克",
+    "destination": "Кофейник, просп. Независимости, 58А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kofeynik/223389188334/",
+    "sources": [
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/kofeynik/223389188334/"
+      ],
+      [
+        "封面 · 吧台和店内座位",
+        "https://yandex.by/maps/org/kofeynik/223389188334/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-kofeynik-detail-1.webp",
+        "description": "咖啡馆临街入口",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/kofeynik/223389188334/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Кофеёк 咖啡与点心",
+    "summary": "苏尔加诺夫街上的小咖啡馆，有烘焙点心和 Wi‑Fi。",
+    "place": "ул. Сурганова, 36",
+    "tip": "外带和堂食都可以。座位情况以现场为准。",
+    "originalTitle": "",
+    "image": "./media/bntu-kofeyok.webp",
+    "activities": "可以买咖啡配一份甜点，也适合和同学碰面、短时间看看资料。想带电脑坐久一点，可以到店先看座位。",
+    "price": "Yandex Maps 列出的卡布奇诺参考价为 4.50–5.50 BYN。",
+    "address": "ул. Сурганова, 36，明斯克",
+    "destination": "Кофеёк, ул. Сурганова, 36, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kofeyok/167038615871/",
+    "sources": [
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/kofeyok/167038615871/"
+      ],
+      [
+        "封面 · 咖啡馆门面",
+        "https://yandex.by/maps/org/kofeyok/167038615871/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-kofeyok-detail-1.webp",
+        "description": "咖啡馆内景",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/kofeyok/167038615871/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "咖啡与烘焙",
+    "title": "Stolle 俄式馅饼铺（独立大道 53 号）",
+    "summary": "雅库布·科拉斯广场附近的馅饼铺，适合买点咸口或甜口烘焙带走。",
+    "place": "просп. Независимости, 53",
+    "tip": "公开菜单有列出迷你款，实际口味看当天柜台。",
+    "originalTitle": "",
+    "image": "./media/bntu-stolle.webp",
+    "activities": "想吃咸口可以问肉馅或卷心菜馅，想吃甜口可以看樱桃和沙棘。买整只之前先问能否买单块或迷你份。",
+    "price": "Yandex Maps 标注参考客单 12–18 BYN。整只馅饼按口味和份量询价。",
+    "address": "просп. Независимости, 53，明斯克",
+    "destination": "Штолле, просп. Независимости, 53, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/shtolle/1032930668/",
+    "sources": [
+      [
+        "馅饼菜单",
+        "https://stolle-dostavka.relax.by/pricing/"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/shtolle/1032930668/"
+      ],
+      [
+        "封面 · 门店饮品实拍",
+        "https://yandex.by/maps/org/shtolle/1032930668/gallery/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "景点公园",
+    "title": "切柳斯金采夫公园",
+    "summary": "独立大道旁的一座林木公园，适合在植物园一带散步，也能顺路带小朋友玩。",
+    "place": "просп. Независимости, 84",
+    "tip": "公园和中央植物园相邻，去这座公园可从同名地铁站出来。",
+    "originalTitle": "",
+    "image": "./media/bntu-chelyuskintsev.webp",
+    "activities": "沿林间步道走一圈，想玩游乐设施再去游乐区。冬天来可以只走主路，早点出发更容易赶上天亮。",
+    "price": "进公园散步免费。游乐设施另外售票，是否开放看天气和运营安排。",
+    "address": "просп. Независимости, 84，明斯克",
+    "destination": "Парк Челюскинцев, просп. Независимости, 84, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/",
+    "sources": [
+      [
+        "公园与交通介绍",
+        "https://hellominsk.by/attraction/chelyuskintsev-park"
+      ],
+      [
+        "公园地图",
+        "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/"
+      ],
+      [
+        "封面 · 公园林荫步道",
+        "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-chelyuskintsev-detail-1.webp",
+        "description": "园内游乐区",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "景点公园",
+    "title": "人民友谊公园",
+    "summary": "适合慢走的社区公园。从 BNTU 往西北方向，多留一点时间往返。",
+    "place": "парк Дружбы Народов, Советский район",
+    "tip": "地图按钮指向公园内部，导航可以根据出发位置改选更顺路的入口。",
+    "originalTitle": "",
+    "image": "./media/bntu-friendship.webp",
+    "activities": "沿步道散步或慢跑，想带小朋友也可以停在游乐区。秋天适合看树叶，走多远可以按时间决定。",
+    "price": "公园步道免费开放。",
+    "address": "парк Дружбы Народов, Советский район，明斯克",
+    "destination": "Парк Дружбы народов, парк Дружбы Народов, Советский район, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/",
+    "sources": [
+      [
+        "区政府公园资料",
+        "https://minsk-sovetskij.rajon.by/spravka/parki-mesta-aktivnogo-otdyha/"
+      ],
+      [
+        "公园地图",
+        "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/"
+      ],
+      [
+        "封面 · 公园秋景",
+        "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-friendship-detail-1.webp",
+        "description": "公园里的儿童游乐区",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "演出博物馆",
+    "title": "十月电影院（Октябрь）",
+    "summary": "科学院地铁站附近的大银幕影院，离 BNTU 主楼不远。",
+    "place": "просп. Независимости, 73",
+    "tip": "影院只有一个大影厅，出发前先核对当天的排片。",
+    "originalTitle": "",
+    "image": "./media/bntu-october.webp",
+    "activities": "适合下课后约同学看一场电影。选票时看一下影片语言和字幕，想舒服些可以比较中间与后排的座位。",
+    "price": "2026 年 12 月公开排片有 12 BYN 的场次，具体随影片和场次变化。",
+    "address": "просп. Независимости, 73，明斯克",
+    "destination": "Кинотеатр Октябрь, просп. Независимости, 73, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/zhovten/1049731182/",
+    "sources": [
+      [
+        "排片与票价",
+        "https://kino-best.by/minsk/cinemas/oktyabr"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/zhovten/1049731182/"
+      ],
+      [
+        "封面 · 电影院正门",
+        "https://yandex.by/maps/org/zhovten/1049731182/gallery/"
+      ]
+    ],
+    "originals": []
+  },
+  {
+    "category": "购物与休闲",
+    "title": "学术书店（Академическая книга）",
+    "summary": "独立大道上的书店，适合在科学院地铁站附近逛一逛，顺手找俄语读物。",
+    "place": "просп. Независимости, 72",
+    "tip": "书店在独立大道 72 号，去之前可以在地图上查当天时间。",
+    "originalTitle": "",
+    "image": "./media/bntu-academic-book.webp",
+    "activities": "可以翻翻白俄罗斯本地出版物和俄语书。找教材或特定书名时，带上作者、书名或 ISBN 问店员。",
+    "price": "进店免费。书价因版本而异，以书上标价或店内报价为准。",
+    "address": "просп. Независимости, 72，明斯克",
+    "destination": "Академическая книга, просп. Независимости, 72, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/",
+    "sources": [
+      [
+        "书店信息",
+        "https://akademkniga.relax.by/"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/"
+      ],
+      [
+        "封面 · 书店门面",
+        "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-academic-book-detail-1.webp",
+        "description": "店内书架",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/gallery/"
+      }
+    ]
+  },
+  {
+    "category": "游乐体验",
+    "title": "Freestyle 室内水上乐园",
+    "summary": "科学院一带的室内水上乐园，冷天也能玩水滑梯。",
+    "place": "ул. Сурганова, 4А",
+    "tip": "工作日和周末的营业时段可能不同。出发前看官网，记得带泳衣和拖鞋。",
+    "originalTitle": "",
+    "image": "./media/bntu-freestyle.webp",
+    "activities": "可以玩水滑梯，在水区活动，也能按票种使用桑拿区。几个人一起去的话，先选好时长和票种。",
+    "price": "2026 年公开攻略中，成人水区 3 小时为 60 BYN；含桑拿票种有 3 小时 70 BYN 的参考。购票以官网当天价格为准。",
+    "address": "ул. Сурганова, 4А，明斯克",
+    "destination": "Аквапарк Фристайл, ул. Сурганова, 4А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/",
+    "sources": [
+      [
+        "官网营业时间与购票",
+        "https://www.free-style.by/waterpark_ru/"
+      ],
+      [
+        "单独水区参考票价",
+        "https://www.tourister.ru/world/europe/belarus/city/minsk/parks_ent/28846"
+      ],
+      [
+        "水区含桑拿参考票价",
+        "https://persik.by/lifestyle/akvaparki-belarusi-2026-gajd-ceny-otzyvy/"
+      ],
+      [
+        "位置与营业资料",
+        "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/"
+      ],
+      [
+        "封面 · 水上乐园外观",
+        "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/bntu-freestyle-detail-1.webp",
+        "description": "室内滑梯设施",
+        "credit": "Yandex Maps 场地照片",
+        "source": "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/gallery/"
+      }
+    ]
+  },
+  {
     "category": "中餐厅",
     "title": "唐家小院（Домик Тан）",
     "summary": "卡利宁街上的家常中餐馆，离切柳斯金采夫公园地铁站不远，适合几个人一起分菜。",
@@ -400,7 +824,7 @@ window.minskNotes = [
     "originals": []
   },
   {
-    "category": "餐饮夜生活",
+    "category": "餐厅",
     "title": "Kuhmistr 白俄罗斯餐厅",
     "summary": "想坐下来吃一顿白俄罗斯菜，可以从卡尔·马克思街这家餐厅的土豆饼点起。",
     "place": "ул. Карла Маркса, 40",
@@ -433,7 +857,7 @@ window.minskNotes = [
     "originals": []
   },
   {
-    "category": "餐饮夜生活",
+    "category": "餐厅",
     "title": "Kamyanitsa 卡米亚尼察餐厅",
     "summary": "逛完高尔基公园，可以沿五一街过来吃一顿白俄罗斯菜。",
     "place": "ул. Первомайская, 18",
@@ -476,7 +900,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "餐厅",
     "title": "Rakovsky Brovar 拉科夫斯基啤酒餐厅",
     "summary": "在拉科夫斯基老街一带走累了，可以坐下喝杯店酿啤酒，配一份热菜。",
     "place": "ул. Витебская, 10",
@@ -519,7 +943,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "餐厅",
     "title": "LIDO 自选餐厅（涅米加店）",
     "summary": "在涅米加想快速吃顿热饭，这家可以拿着托盘沿餐台挑菜。",
     "place": "ул. Немига, 5，ТЦ «Метрополь» 2–3 层",
@@ -1408,7 +1832,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Bardot XXI 高空酒吧",
     "summary": "在明斯克希尔顿酒店 21 层，主打落地窗视野和鸡尾酒。作者建议想坐窗边先预约。",
     "place": "Bardot XXI · DoubleTree by Hilton",
@@ -1937,7 +2361,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Madmen 夜店",
     "summary": "上城国际街的一家酒吧夜店。想找 DJ、舞池和酒吧，可以先看周末安排。",
     "place": "ул. Интернациональная, 25А",
@@ -1976,7 +2400,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Re:Public 音乐俱乐部",
     "summary": "明斯克西边的演出和舞池场地，靠近 Кунцевщина 地铁站，常有复古迪斯科。",
     "place": "ул. Притыцкого, 62М",
@@ -2048,7 +2472,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Pin-Code 成人演出俱乐部（18+）",
     "summary": "胜利者大街 49 号的夜间演出场地，内设舞台、酒吧和座位区。",
     "place": "просп. Победителей, 49",
@@ -2087,7 +2511,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Laguna 成人演出俱乐部（18+）",
     "summary": "普希金大街上的成人夜间演出场地，靠近 Пушкинская 地铁站。",
     "place": "просп. Пушкина, 39，3 层",
@@ -2126,7 +2550,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Hot Coffee House 成人演出俱乐部（18+）",
     "summary": "在 Planeta 酒店三层的酒吧与夜间演出场地。",
     "place": "просп. Победителей, 31，Planeta 酒店 3 层",
@@ -2165,7 +2589,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Gentlemen’s House 成人演出俱乐部（18+）",
     "summary": "在上城 Zybitskaya 街 9 号，设有酒吧、舞台和座位区。",
     "place": "ул. Зыбицкая, 9",
@@ -2204,7 +2628,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Lollipop 成人演出俱乐部（18+）",
     "summary": "米亚斯尼科瓦街 25 号五层的夜间演出场地。",
     "place": "ул. Мясникова, 25，5 层",
@@ -2235,7 +2659,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Zodiac Bar 星座酒吧",
     "summary": "Zybitskaya 街 6 号的鸡尾酒吧，有吧台、舞池和 DJ 活动。",
     "place": "ул. Зыбицкая, 6，1 层 21 号",
@@ -2274,7 +2698,7 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "餐饮夜生活",
+    "category": "酒吧与夜店",
     "title": "Bla Bla Bar 酒吧",
     "summary": "Zybitskaya 街 2 号的酒吧，有鸡尾酒、餐点和夜间节目。",
     "place": "ул. Зыбицкая, 2，1 层",

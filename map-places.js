@@ -40,6 +40,162 @@ window.minskMapPlaces = {
       ]
     },
     {
+      "id": "bntu-canteen",
+      "title": "BNTU 二号食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.92288,
+            27.591174
+          ],
+          "source": "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-esh-pi",
+      "title": "Еш&Пі 自选食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.914558,
+            27.602726
+          ],
+          "source": "https://yandex.by/maps/org/yesh_p_/147002131906/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-vasilki",
+      "title": "Васількі 白俄罗斯餐厅（独立大道 89 号）",
+      "points": [
+        {
+          "coordinates": [
+            53.923132,
+            27.606504
+          ],
+          "source": "https://yandex.by/maps/org/vasilki/1190776897/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-versailles",
+      "title": "Версаль 家常午餐馆",
+      "points": [
+        {
+          "coordinates": [
+            53.9201,
+            27.6035
+          ],
+          "source": "https://maps.google.com/maps/?daddr=53.9201%2C27.6035"
+        }
+      ]
+    },
+    {
+      "id": "bntu-kofeynik",
+      "title": "Кофейник 咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.91825,
+            27.590251
+          ],
+          "source": "https://yandex.by/maps/org/kofeynik/223389188334/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-kofeyok",
+      "title": "Кофеёк 咖啡与点心",
+      "points": [
+        {
+          "coordinates": [
+            53.926612,
+            27.59321
+          ],
+          "source": "https://yandex.by/maps/org/kofeyok/167038615871/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-stolle",
+      "title": "Stolle 俄式馅饼铺（独立大道 53 号）",
+      "points": [
+        {
+          "coordinates": [
+            53.917606,
+            27.586667
+          ],
+          "source": "https://yandex.by/maps/org/shtolle/1032930668/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-chelyuskintsev",
+      "title": "切柳斯金采夫公园",
+      "points": [
+        {
+          "coordinates": [
+            53.921146,
+            27.617635
+          ],
+          "source": "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-friendship",
+      "title": "人民友谊公园",
+      "points": [
+        {
+          "coordinates": [
+            53.93311,
+            27.570056
+          ],
+          "source": "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-october",
+      "title": "十月电影院（Октябрь）",
+      "points": [
+        {
+          "coordinates": [
+            53.922004,
+            27.596944
+          ],
+          "source": "https://yandex.by/maps/org/zhovten/1049731182/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-academic-book",
+      "title": "学术书店（Академическая книга）",
+      "points": [
+        {
+          "coordinates": [
+            53.921962,
+            27.601482
+          ],
+          "source": "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/"
+        }
+      ]
+    },
+    {
+      "id": "bntu-freestyle",
+      "title": "Freestyle 室内水上乐园",
+      "points": [
+        {
+          "coordinates": [
+            53.918765,
+            27.605474
+          ],
+          "source": "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/"
+        }
+      ]
+    },
+    {
       "id": "chinese-tang-house",
       "title": "唐家小院（Домик Тан）",
       "points": [

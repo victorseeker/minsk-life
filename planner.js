@@ -31,7 +31,8 @@
   };
   const categoryTypes = {
     '咖啡与烘焙': 'coffee',
-    '餐饮夜生活': 'restaurant',
+    '餐厅': 'restaurant',
+    '酒吧与夜店': 'bar',
     '中餐厅': 'chinese',
     '景点公园': 'outdoors',
     '游乐体验': 'amusement',
@@ -40,17 +41,16 @@
     '购物与休闲': 'shopping'
   };
   const venueTypes = {
-    bardot: 'bar',
     gates: 'landmark',
     'national-library': 'landmark',
     'october-street': 'landmark',
     misuli: 'wellness',
     bolshoi: 'stage',
-    circus: 'stage'
+    circus: 'stage',
+    'bntu-october': 'stage'
   };
 
   function markerType(place) {
-    if (place.id.startsWith('nightclub-') || place.id.startsWith('nightlife-')) return 'bar';
     return venueTypes[place.id] ?? categoryTypes[place.note.category] ?? 'outdoors';
   }
 
