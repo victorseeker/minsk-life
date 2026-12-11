@@ -8,7 +8,7 @@
 <title>Minsk Life</title>
 <link rel="stylesheet" href="./site.css?v=15">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=13">
+<link rel="stylesheet" href="./planner.css?v=14">
 <script src="./notes.js?v=18" defer></script>
 <script src="./site.js?v=13" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
@@ -26,11 +26,11 @@
     </figure>
   </section>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
+    <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
     <div class="map-toolbar">
       <button type="button" id="map-campus">以 BNTU 为中心</button>
       <button type="button" id="map-all">查看全部点位</button>
     </div>
-    <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
     <ul id="map-legend" class="map-legend" aria-labelledby="map-filter-label"></ul>
     <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
   </section>
