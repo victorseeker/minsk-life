@@ -1550,43 +1550,6 @@ window.minskNotes = [
     ]
   },
   {
-    "category": "明斯克周边",
-    "title": "莫吉廖夫跳伞体验",
-    "summary": "作者从明斯克坐火车前往莫吉廖夫，分享了周末往返和跳伞体验。",
-    "place": "莫吉廖夫",
-    "tip": "项目受天气影响，资格与装备要求以运营方为准。",
-    "originalTitle": "在白俄罗斯花660卢布我见到了上帝！",
-    "image": "./media/place-11.webp",
-    "activities": "原帖是一趟从明斯克出发的莫吉廖夫周末体验。当地 DOSAAF 确有发布跳伞信息，行程应等运营方确认日期、集合机场和资格后再订。",
-    "price": "原帖的历史套餐是 660 BYN。未查到运营方可核对的当期报价。",
-    "address": "莫吉廖夫地区。预约后请以俱乐部发的集合机场为准。",
-    "destination": "",
-    "sources": [
-      [
-        "莫吉廖夫 DOSAAF 活动信息",
-        "https://www.dosaafmogilev.by/87-vidio/123-pryzhki-s-parashyutom-v-mogiljove"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
-    ],
-    "gallery": [
-      {
-        "image": "./media/gallery/21-note-11-0.webp",
-        "description": "原帖出发时的机场场景",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
-      },
-      {
-        "image": "./media/gallery/21-note-11-10.webp",
-        "description": "从地面看打开的降落伞",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/6834f865000000000303b7ac"
-      }
-    ]
-  },
-  {
     "category": "演出博物馆",
     "title": "斯大林防线历史博物馆",
     "summary": "原帖探访明斯克附近的历史展区，介绍旧址、露天陈列和历史纪念活动。",
@@ -2463,47 +2426,6 @@ window.minskNotes = [
         "场馆官网 · 泳池照片",
         "https://olimpiysky.by/bassejnyi.html"
       ]
-    ]
-  },
-  {
-    "category": "明斯克周边",
-    "title": "白俄罗斯阿拉斯加狗拉雪橇",
-    "summary": "一次从明斯克出发的冬日自驾记录，包含狗拉雪橇、小木屋和泡汤体验。",
-    "place": "白俄罗斯西北部 · 靠近拉脱维亚",
-    "tip": "雪况、车程和活动安排建议出发前确认。",
-    "originalTitle": "狗拉雪橇🐕‍🦺🛷涨到75卢啦",
-    "image": "./media/place-38.webp",
-    "activities": "这篇笔记记录了冬季狗拉雪橇和周边木屋体验。雪况、是否开放短途体验、集合地点和住宿需分开确认。",
-    "price": "原帖标题记录当时报价 75 BYN。未确认目前票价。",
-    "address": "原帖照片可辨识场地为 «Белорусская Аляска»。请按场地当期公布的集合点前往。",
-    "destination": "Белорусская Аляска хаски Беларусь",
-    "sources": [
-      [
-        "电视节目实地探访",
-        "https://www.youtube.com/watch?v=ErPUyQiawkE"
-      ],
-      [
-        "场地在 Yandex Maps 的检索入口",
-        "https://yandex.com/maps/?text=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%90%D0%BB%D1%8F%D1%81%D0%BA%D0%B0"
-      ]
-    ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
-    ],
-    "gallery": [
-      {
-        "image": "./media/gallery/37-note-38-2.webp",
-        "description": "冬季营地的木屋和雪景",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
-      },
-      {
-        "image": "./media/gallery/37-note-38-0.webp",
-        "description": "狗拉雪橇行程里的户外休息设施",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/69689d99000000001a02ee1c"
-      }
     ]
   },
   {

@@ -465,21 +465,6 @@ window.minskMapPlaces = {
       "points": []
     },
     {
-      "id": "mogilev-skydive",
-      "title": "莫吉廖夫跳伞体验",
-      "points": [
-        {
-          "coordinates": [
-            53.945738,
-            30.238253
-          ],
-          "label": "莫吉廖夫 DOSAAF 航空俱乐部",
-          "hint": "活动地点参考；请按预约通知确认当天集合点。",
-          "source": "https://yandex.com/maps/org/152626954046/"
-        }
-      ]
-    },
-    {
       "id": "stalin-line",
       "title": "斯大林防线历史博物馆",
       "points": [
@@ -768,22 +753,6 @@ window.minskMapPlaces = {
             27.606735
           ],
           "source": "https://yandex.com/maps/org/1112910658/"
-        }
-      ]
-    },
-    {
-      "id": "husky",
-      "title": "白俄罗斯阿拉斯加狗拉雪橇",
-      "points": [
-        {
-          "coordinates": [
-            55.156,
-            28.0586
-          ],
-          "label": "白俄罗斯阿拉斯加 · Utrina 庄园",
-          "hint": "维捷布斯克州莫尔吉村，ул. Подлесная, 7。体验集合时间请向庄园确认。",
-          "destination": "Утрина, деревня Морги, ул. Подлесная, 7, Беларусь",
-          "source": "https://bestbelarus.by/services/all/turisticheskiy-kompleks-utrina/"
         }
       ]
     },
