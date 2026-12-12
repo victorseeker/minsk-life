@@ -4,7 +4,7 @@ const $=selector=>document.querySelector(selector);
 const form=$('form'), login=$('#login'), admin=$('#admin'), notice=$('#status');
 const chat=$('#messages'), list=chat||$('#reports'), endpoint=chat?'/messages':'/reports';
 const names=new Map();
-let token=sessionStorage.getItem('mlAdmin')||'', cursor=0, revision=0;
+let token=sessionStorage.getItem('mlAdmin')||'', cursor=0, revision=0, lastChat='';
 function setAdmin(value){
  token=value;
  if(token) sessionStorage.setItem('mlAdmin',token);
@@ -70,6 +70,11 @@ async function load(more=false){
   const data=await request(endpoint+(more?'?before='+cursor:''));
   if(seq!==revision)return;
   const items=chat?data:data.items;
+  if(chat){
+   const signature=JSON.stringify([Boolean(token),items.map(item=>item.id)]);
+   if(signature===lastChat && !notice.dataset.offline)return;
+   lastChat=signature;
+  }
   const scroll=list.scrollHeight-list.scrollTop-list.clientHeight<60;
   if(!more)list.replaceChildren();
   list.append(...items.map(render));
