@@ -98,6 +98,11 @@ async function readBoard(append=false){
    add(row,'h3',item.title);
    add(row,'small',item.nickname+' · '+new Date(item.created).toLocaleDateString('zh-CN'));
    add(row,'div',item.details);
+   if(item.photo){
+    const link=add(row,'a','');
+    link.href=ML.api+'/listing-photo?id='+item.id;link.target='_blank';link.rel='noopener';
+    const img=add(link,'img','');img.alt=item.title+'配图';img.src=link.href;img.loading='lazy';
+   }
    add(row,'p','联系 · '+item.contact);
    if(ML.admin||item.nickname===ML.name){
     add(row,'button',ML.admin?'删除':'撤下').onclick=async()=>{
@@ -116,6 +121,44 @@ async function readBoard(append=false){
 }
 if($('#listings')){
  const buttons=all('#sections button'), f=$('#listing-form');
+ let photo='';
+ const notice=$('#board-status'),send=f.querySelector('button[type=submit]');
+ const picker=$('#picture');
+ let seq=0;
+ picker.onchange=async()=>{
+  const n=++seq;
+  const file=picker.files[0];
+  photo='';
+
+  const info=$('#filename');
+  info.replaceChildren();notice.textContent='';
+  if(!file){send.disabled=false;return}
+  send.disabled=true;
+  try{
+   if(!/^image\/(jpeg|png|webp)$/.test(file.type)||file.size>15*1024*1024)throw Error('请选择 15 MB 以内的 JPG、PNG 或 WebP 图片');
+   const bitmap=await createImageBitmap(file);
+   if(n!==seq){bitmap.close();return}
+   const canvas=document.createElement('canvas');
+   let scale=Math.min(1,1280/Math.max(bitmap.width,bitmap.height));
+   for(let step=0;step<6;step++){
+    canvas.width=Math.max(1,Math.round(bitmap.width*scale));
+    canvas.height=Math.max(1,Math.round(bitmap.height*scale));
+    const ctx=canvas.getContext('2d');
+    ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);
+    photo=canvas.toDataURL('image/jpeg',.80).split(',')[1];
+    if(photo.length<330000)break;
+    scale*=.72;
+   }
+   bitmap.close();
+   if(!photo||photo.length>330000)throw Error('请换一张小一点的图片');
+   add(info,'img','').src='data:image/jpeg;base64,'+photo;
+   const cancel=add(info,'button','移除');cancel.type='button';
+   cancel.onclick=()=>{picker.value='';photo='';info.replaceChildren()};
+  }catch(e){if(n===seq){photo='';picker.value='';notice.textContent=explain(e)}}
+  finally{if(n===seq)send.disabled=false}
+ };
+ f.onreset=()=>{seq++;photo='';$('#filename').replaceChildren();send.disabled=false};
  function change(index){
   section=buttons[index].textContent;
   buttons.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
@@ -125,17 +168,19 @@ if($('#listings')){
   $('#listings').replaceChildren();
   readBoard();
  }
- buttons.forEach((el,i)=>el.onclick=()=>{if(!f.elements.title.value||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
+ buttons.forEach((el,i)=>el.onclick=()=>{if(![f.elements.title,f.elements.details,f.elements.contact,picker].some(el=>el.value)||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
  change(Math.max(0,['#market','#rent','#rides'].indexOf(location.hash)));
  $('#board-more').onclick=()=>readBoard(true);
  f.onsubmit=async e=>{
   e.preventDefault();
-  const button=f.querySelector('button');button.disabled=true;
+  if(send.disabled)return;
+  send.disabled=picker.disabled=true;
+  buttons.forEach(b=>b.disabled=true);
   try{
-   await request('/listings',{section,...Object.fromEntries(new FormData(f))});
+   await request('/listings',{section,picture:photo,...Object.fromEntries(new FormData(f))});
    f.reset();$('#publish').open=false;readBoard();
   }catch(err){$('#board-status').textContent=explain(err)}
-  finally{button.disabled=false}
+  finally{send.disabled=picker.disabled=false;buttons.forEach(b=>b.disabled=false)}
  };
 }
 let publicSeq=0;

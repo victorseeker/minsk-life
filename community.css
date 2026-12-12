@@ -34,3 +34,12 @@ details {margin-top:20px}
 #reports b {background:#f2dcc3;color:#873823;border-radius:5px;padding:4px 9px;white-space:nowrap}
 #reports b.done {background:#dce8db;color:#246145}
 #reports article p {margin-top:10px}
+#messages article{padding:12px 0 4px}
+.message-actions{display:flex;align-items:center;justify-content:space-between;margin-top:2px}
+.message-actions button{display:inline-flex;align-items:center;gap:5px;min-height:40px;margin:0;padding:6px 4px;text-decoration:none;color:var(--muted);font-size:13px}
+.message-actions .message-reply{margin-left:auto;color:var(--accent);font-weight:600}
+.message-reply::before{content:"";width:16px;height:16px;background:currentColor;clip-path:polygon(0 40%,46% 0,46% 26%,65% 31%,80% 41%,92% 57%,98% 77%,100% 96%,88% 78%,74% 66%,62% 61%,46% 58%,46% 83%)}
+.message-actions button:hover,.message-actions button:active{background:var(--wash)}
+#older{display:block;width:100%;background:transparent;color:var(--accent);padding:10px;font-size:14px}
+#listings img{display:block;max-width:100%;max-height:360px;object-fit:contain;border-radius:8px;margin:10px 0}
+#listing-form .file-row{margin:0}
