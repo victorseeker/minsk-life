@@ -5,23 +5,47 @@ const $=selector=>document.querySelector(selector);
 const form=$('.community > form, .community details form'), admin=$('#admin'), notice=$('#status');
 const chat=$('#messages'), list=chat||$('#reports'), endpoint=chat?'/messages':'/reports';
 const names=new Map();
+document.addEventListener('approved',event=>{
+ if(!$('#reports'))return;
+ const id='rec-'+event.detail.id;
+ if(names.has(id))return;
+ names.set(id,event.detail.title);
+ form.elements.place.add(new Option(event.detail.title,id));
+ if(new URLSearchParams(location.search).get('place')===id){form.elements.place.value=id;$('#new').open=true}
+});
+let memberName='';
+function setUser(key,name){
+ memberName=name;
+ if(key)localStorage.setItem('mlUser',key);else localStorage.removeItem('mlUser');
+ document.dispatchEvent(new Event('identity'));
+}
 let token=sessionStorage.getItem('mlAdmin')||'', cursor=0, revision=0, lastChat='';
 function setAdmin(value){
  token=value;
  if(token) sessionStorage.setItem('mlAdmin',token);
  else sessionStorage.removeItem('mlAdmin');
  admin.hidden=!token;
+ if($('#dashboard')){$('#dashboard').hidden=!token;$('#login').hidden=!!token}
+ if(!token&&window.ML)document.dispatchEvent(new Event('identity'));
  document.dispatchEvent(new Event('ml-session'));
 }
 async function request(path,body){
  const headers={};
  if(path==='/admin') headers.Authorization='Bearer '+token;
+ else if(body&&path!=='/login'&&path!=='/signin'&&path!=='/register'){
+  const key=token||localStorage.getItem('mlUser');
+  if(key)headers['X-Member']=key;
+ }
  if(body) headers['Content-Type']='application/json';
  const response=await fetch(api+path,{headers,method:body?'POST':'GET',body:JSON.stringify(body),signal:AbortSignal.timeout(12000)});
  if(response.status===401){
-  setAdmin('');
-  throw Error(path==='/login'?'账号或密码不正确':'登录已过期，请重新登录');
+  if(['/signin','/login'].includes(path))throw Error('账号或密码不正确');
+  if(path==='/admin'||token)setAdmin('');else setUser('','');
+  throw Error('登录已失效，请重新登录');
  }
+ if(response.status===403)throw Error('账号已停用或没有操作权限');
+ if(response.status===409)throw Error(path==='/register'?'用户名已被使用':path==='/messages'?'原消息已移除，请取消回复':'已有同名地点或记录已更新，请刷新');
+ if(response.status===400)throw Error('请检查填写的信息，用户名不能使用保留名称');
  if(response.status===429) throw Error('操作太频繁，请稍后再试');
  if(!response.ok) throw Error('操作失败，请刷新后重试');
  return response.json();
@@ -47,14 +71,77 @@ function action(row,id,label,type){
   }catch(e){notice.textContent=explain(e);button.disabled=false;alert(explain(e))}
  };
 }
+let reply=null, photo='';
+function clearReply(){
+ reply=null;
+ $('#reply').hidden=true;
+}
+function attachReply(item){
+ if(!window.ML.name){document.querySelector('.auth-gate').click();return}
+ reply=item.id;
+ const bar=$('#reply');
+ bar.hidden=false;
+ bar.textContent='回复 '+item.nickname+' · '+(item.message||'[图片]').slice(0,60);
+ const cancel=add(bar,'button','取消');
+ cancel.type='button';cancel.onclick=clearReply;
+ form.elements.message.focus();
+}
+if(chat){
+ const picker=$('#picture');
+ let seq=0;
+ picker.onchange=async()=>{
+  const n=++seq;
+  const file=picker.files[0];
+  photo='';
+  const send=form.querySelector('.compose button');
+  const info=$('#filename');
+  info.replaceChildren();notice.textContent='';
+  if(!file){send.disabled=false;return}
+  send.disabled=true;
+  try{
+   if(!/^image\/(jpeg|png|webp)$/.test(file.type)||file.size>15*1024*1024)throw Error('请选择 15 MB 以内的 JPG、PNG 或 WebP 图片');
+   const bitmap=await createImageBitmap(file);
+   if(n!==seq){bitmap.close();return}
+   const canvas=document.createElement('canvas');
+   let scale=Math.min(1,1280/Math.max(bitmap.width,bitmap.height));
+   for(let step=0;step<6;step++){
+    canvas.width=Math.max(1,Math.round(bitmap.width*scale));
+    canvas.height=Math.max(1,Math.round(bitmap.height*scale));
+    const ctx=canvas.getContext('2d');
+    ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);
+    photo=canvas.toDataURL('image/jpeg',.80).split(',')[1];
+    if(photo.length<330000)break;
+    scale*=.72;
+   }
+   bitmap.close();
+   if(!photo||photo.length>330000)throw Error('请换一张小一点的图片');
+   add(info,'img','').src='data:image/jpeg;base64,'+photo;
+   const cancel=add(info,'button','移除');cancel.type='button';
+   cancel.onclick=()=>{picker.value='';photo='';info.replaceChildren()};
+  }catch(e){if(n===seq){photo='';picker.value='';notice.textContent=explain(e)}}
+  finally{if(n===seq)send.disabled=false}
+ };
+}
 function render(item){
  const row=document.createElement('article');
  row.entry=item;
  const head=add(row,'header','');
- if(chat) add(head,'strong',item.nickname);
+ if(chat) add(head,'strong',item.nickname+(item.registered?'':' · 游客'));
  else add(head,'b',item.resolved?'已处理':'待处理').className=item.resolved?'done':'';
  add(head,'time',new Date(item.created).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}));
- if(!chat) add(row,'a',names.get(item.place)||item.place).href='./?place='+encodeURIComponent(item.place);
+ if(!chat){
+  if(item.place==='general')add(row,'strong','网站建议');
+  else add(row,'a',names.get(item.place)||'地点反馈').href='./?place='+encodeURIComponent(item.place);
+  if(item.author)add(row,'small',item.author);
+ }
+ if(chat&&item.reply)add(row,'blockquote',item.parentName?item.parentName+' · '+(item.parentText||'[图片]'):'原消息已移除');
+ if(chat&&item.photo){
+  const link=add(row,'a','');
+  link.href=api+'/photo?id='+item.id;link.target='_blank';link.rel='noopener';
+  const img=add(link,'img','');img.src=link.href;img.alt='聊天图片';img.loading='lazy';
+ }
+ if(chat)add(row,'button','回复').onclick=()=>attachReply(item);
  add(row,'div',chat?item.message:item.description);
  if(!chat)add(row,'p',item.category);
  if(token){
@@ -81,7 +168,7 @@ async function load(more=false){
   const scroll=list.scrollHeight-list.scrollTop-list.clientHeight<60;
   if(!more)list.replaceChildren();
   list.append(...items.map(render));
-  if(!list.childElementCount)list.textContent=chat?'还没有消息，来打个招呼吧。':'还没有纠错记录。';
+  if(!list.childElementCount)list.textContent=chat?'还没有消息，来打个招呼吧。':'还没有反馈记录。';
   if(chat){
    if(scroll)list.scrollTop=list.scrollHeight;
   }else{
@@ -96,7 +183,7 @@ async function load(more=false){
 }
 if(list){
  if(chat){
-  form.elements.nickname.value=localStorage.getItem('mlNickname')||'';
+
   setInterval(()=>{if(!document.hidden)load()},8000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
  }else{
@@ -111,16 +198,17 @@ if(list){
  form.onsubmit=async event=>{
   event.preventDefault();
   const data=Object.fromEntries(new FormData(form));
-  if(Object.values(data).some(value=>!value.trim())){notice.textContent='请填写完整内容';return}
-  const submit=form.querySelector('button');
+  if(chat){data.reply=reply;data.picture=photo}
+  if(chat?(!data.message.trim()&&!photo):Object.values(data).some(value=>!value.trim())){notice.textContent='请填写完整内容';return}
+  const submit=form.querySelector(chat?'.compose button':'button');
   submit.disabled=true;
   try{
    await request(endpoint,data);
    if(chat){
-    form.elements.message.value='';localStorage.setItem('mlNickname',data.nickname);
+    form.elements.message.value='';clearReply();photo='';$('#picture').value='';$('#filename').replaceChildren();
     notice.textContent='';list.scrollTop=list.scrollHeight;
    }else{
-    form.reset();$('#new').open=false;notice.textContent='已公开提交，感谢纠错！';
+    form.reset();$('#new').open=false;notice.textContent='已公开提交，感谢反馈！';
    }
    await load();
   }catch(e){notice.textContent=explain(e)}
@@ -209,7 +297,8 @@ if(commentForm){
  function commentRow(item){
   const row=document.createElement('article');
   const header=add(row,'header','');
-  add(header,'strong',item.nickname);
+  add(header,'strong',item.nickname+(item.registered?'':' · 游客'));
+  if(item.stars)add(header,'b','★'.repeat(item.stars));
   add(header,'time',new Date(item.created).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',dateStyle:'short',timeStyle:'short'})+' · 明斯克');
   add(row,'p',item.message);
   if(token){
@@ -220,7 +309,7 @@ if(commentForm){
     const version=generation;
     try{
      await request('/admin',{action:'removeComment',id:item.id});
-     if(version===generation){row.remove();msg.textContent='评论已删除'}
+     if(version===generation){row.remove();msg.textContent='评论已删除';document.dispatchEvent(new Event('refresh-public'))}
     }catch(e){if(version===generation)msg.textContent=explain(e)}
    };
   }
@@ -254,7 +343,7 @@ if(commentForm){
   more.hidden=true;
   before=0;
   commentForm.reset();
-  commentForm.elements.nickname.value=localStorage.getItem('mlNickname')||'';
+
   submit.disabled=false;
   if(place){
    msg.textContent='正在读取评论…';
@@ -265,7 +354,8 @@ if(commentForm){
   event.preventDefault();
   if(submit.disabled||!place)return;
   const body=Object.fromEntries(new FormData(commentForm));
-  if(!body.nickname.trim()||!body.message.trim()){msg.textContent='请填写昵称和评论';return}
+  body.stars=Number(body.stars)||null;
+  if(!body.message.trim()){msg.textContent='请填写评论';return}
   const version=++generation;
   submit.disabled=true;
   more.disabled=true;
@@ -273,7 +363,7 @@ if(commentForm){
   try{
    await request(url(),body);
    if(version!==generation)return;
-   localStorage.setItem('mlNickname',body.nickname);
+   commentForm.reset();document.dispatchEvent(new Event('refresh-public'));
    commentForm.elements.message.value='';
    before=0;
    submit.disabled=false;
@@ -284,77 +374,51 @@ if(commentForm){
   }
  };
  document.addEventListener('place-open',openComments);
+ document.addEventListener('ml-session',()=>{if(note.open&&place)readComments()});
  note.addEventListener('close',()=>{generation++;place=''});
  if(note.open)openComments();
 }
 
-const signature=$('#signature');
-const status=$('#admin-status');
-const dialog=document.createElement('dialog');
-dialog.id='admin-dialog';
-dialog.setAttribute('aria-labelledby','login-heading');
-dialog.innerHTML=`
- <button type="button" aria-label="关闭登录" class="dismiss-login">×</button>
- <h2 id="login-heading">管理员登录</h2>
- <form id="login" method="post">
-  <input name="username" placeholder="管理员账号" aria-label="管理员账号" autocomplete="username" required autofocus>
-  <input name="password" type="password" placeholder="密码" aria-label="密码" autocomplete="current-password" required>
-  <button type="submit">登录</button>
-  <p role="alert"></p>
- </form>`;
-document.body.append(dialog);
 const login=$('#login');
-const error=login.querySelector('p');
-const submit=login.querySelector('button');
-let clicks=0, lastTap=0;
-signature.onclick=()=>{
- const now=performance.now();
- clicks=now-lastTap<1200?clicks+1:1;
- lastTap=now;
- if(clicks<5)return;
- clicks=0;
- if(token){admin.focus();return}
- status.textContent='';
- dialog.showModal();
-};
-dialog.querySelector('.dismiss-login').onclick=()=>dialog.close();
-dialog.onclose=()=>{login.reset();error.textContent=''};
+const status=$('#admin-status');
+const dashboard=$('#dashboard');
 admin.onclick=async()=>{
  admin.disabled=true;
- try{
-  await request('/admin',{action:'logout'});
-  setAdmin('');
-  status.textContent='已退出登录';
- }catch(e){status.textContent=explain(e)}
- finally{admin.disabled=false}
- await load();
+ try{await request('/admin',{action:'logout'})}catch{}
+ setAdmin('');
+ location.reload();
 };
-login.onsubmit=async event=>{
+if(login)login.onsubmit=async event=>{
  event.preventDefault();
- if(submit.disabled)return;
- error.textContent='';
+ const submit=login.querySelector('button'),error=login.querySelector('p');
  submit.disabled=true;
  try{
   const data=await request('/login',Object.fromEntries(new FormData(login)));
-  if(!dialog.open)return;
-  setAdmin(data.token);
-  dialog.close();
-  status.textContent='已登录';
-  if(list){await load();window.scrollTo(0,0)}
- }catch(e){if(dialog.open)error.textContent=explain(e)}
+  setAdmin(data.token);login.reset();await showAdmin();
+ }catch(e){error.textContent=explain(e)}
  finally{submit.disabled=false}
 };
+async function showAdmin(){
+ if(login){
+  login.hidden=Boolean(token);
+  dashboard.hidden=!token;
+ }
+ document.dispatchEvent(new Event('identity'));
+ await load();
+}
+window.ML={request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
 async function start(){
- const saved=sessionStorage.getItem('mlAdmin')||'';
- token=saved;
- if(saved){
+ token=sessionStorage.getItem('mlAdmin')||'';
+ if(token){
   try{await request('/admin',{action:'check'})}catch{setAdmin('')}
  }
  setAdmin(token);
- await load();
+ if(!token&&localStorage.getItem('mlUser')){
+  try{memberName=(await request('/me',{})).name}catch{memberName=''}
+ }
+ await showAdmin();
 }
-window.addEventListener('pageshow',event=>{
- if(event.persisted){status.textContent='';start()}
-});
-start();
+window.addEventListener('pageshow',event=>{if(event.persisted)start()});
+window.addEventListener('storage',e=>{if(e.key==='mlUser')location.reload()});
+window.addEventListener('DOMContentLoaded',start,{once:true});
 })();

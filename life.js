@@ -1,0 +1,255 @@
+(() => {
+'use strict';
+const $=s=>document.querySelector(s);
+const all=s=>[...document.querySelectorAll(s)];
+const {add,request,explain}=window.ML;
+const categories=['景点公园','游乐体验','购物','亚洲食品','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','聚会娱乐','理发','生活服务'];
+function options(select){
+ for(const cat of categories)select.add(new Option(cat,cat));
+}
+all('.categories').forEach(options);
+function identity(){
+ const name=ML.name;
+ for(const el of all('.account-btn'))el.textContent=name||'登录 / 注册';
+ for(const el of all('[data-gated]'))el.hidden=!name;
+ for(const el of all('.auth-gate'))el.hidden=!!name;
+ if($('#dashboard')&&ML.admin)dashboard();
+ if($('#listings'))readBoard();
+}
+function account(){
+ if(ML.admin){location.href='./admin/';return}
+ const d=document.createElement('dialog');
+ d.className='account-box';
+ d.setAttribute('aria-label','账号');
+ d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2>
+ <form method="post"><input aria-label="用户名" name="name" autocomplete="username" placeholder="用户名" required minlength="2" maxlength="16" autofocus>
+ <input aria-label="密码" name="password" autocomplete="current-password" type="password" placeholder="密码" required minlength="8" maxlength="128">
+ <p class="help">用户名可用中英文、数字、下划线和短横线，2–16 个字符。用户名不区分大小写，不能包含 admin 或管理员。密码至少 8 位，请妥善保存。</p>
+ <button type="submit">登录</button></form><button class="swap"></button><p role="alert"></p>`;
+ document.body.append(d);
+ const form=d.querySelector('form'), title=d.querySelector('h2'), swap=d.querySelector('.swap'), error=d.querySelector('[role=alert]');
+ d.querySelector('.close-auth').onclick=()=>d.close();
+ d.onclose=()=>d.remove();
+ let register=false;
+ const refresh=()=>{
+  error.textContent='';
+  title.textContent=ML.name|| (register?'注册账号':'登录 Minsk Life');
+  form.hidden=!!ML.name;
+  form.querySelector('.help').hidden=!register;
+  form.elements.password.autocomplete=register?'new-password':'current-password';
+  form.querySelector('button').textContent=register?'注册并登录':'登录';
+  swap.textContent=ML.name?'退出登录':register?'已有账号，去登录':'没有账号？注册';
+ };
+ swap.onclick=async()=>{
+  if(ML.name){
+   try{await request('/signout',{})}catch{}
+   ML.setUser('','');d.close();location.reload();return;
+  }
+  register=!register;refresh();
+ };
+ form.onsubmit=async e=>{
+  e.preventDefault();
+  const name=form.elements.name.value.trim().normalize('NFKC');
+  if(register&&/admin|管理[员員]/iu.test(name.replace(/[-_]/g,''))){error.textContent='用户名不能包含 admin 或管理员';return}
+  const password=form.elements.password.value;
+  if(!/^[\p{L}\p{N}_-]{2,16}$/u.test(name)){error.textContent='请使用 2–16 位中英文、数字、下划线或短横线';return}
+  form.querySelector('button').disabled=swap.disabled=true;
+  error.textContent='正在验证…';
+  try{
+   const enc=new TextEncoder();
+   const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
+   const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('minsk-life-v1/'+name.toLowerCase()),iterations:600000},key,256);
+   const proof=Array.from(new Uint8Array(bits),n=>n.toString(16).padStart(2,'0')).join('');
+   const result=await request(register?'/register':'/signin',{name,proof});
+   ML.setUser(result.token,result.name); d.close();
+  }catch(err){error.textContent=explain(err)}
+  finally{form.querySelector('button').disabled=swap.disabled=false}
+ };
+ refresh();d.showModal();
+}
+all('.account-btn,.auth-gate').forEach(el=>el.onclick=account);
+document.addEventListener('identity',identity);
+const sig=$('#suggest-form');
+if(sig)sig.onsubmit=async e=>{
+ e.preventDefault();
+ sig.querySelector('button').disabled=true;
+ try{
+  await request('/suggest',Object.fromEntries(new FormData(sig)));
+  sig.reset();$('#suggest').open=false;$('#status').textContent='推荐已提交，审核通过后会出现在地点目录和地图。';
+ }catch(err){$('#status').textContent=explain(err)}
+ finally{sig.querySelector('button').disabled=false}
+};
+let section='',last=0,boardSeq=0;
+async function readBoard(append=false){
+ const seq=++boardSeq,feed=$('#listings'),status=$('#board-status');
+ try{
+  const result=await request('/listings?section='+encodeURIComponent(section)+(append?'&before='+last:''));
+  if(seq!==boardSeq)return;
+  if(!append)feed.replaceChildren();
+  for(const item of result.items){
+   const row=add(feed,'article','');
+   add(row,'h3',item.title);
+   add(row,'small',item.nickname+' · '+new Date(item.created).toLocaleDateString('zh-CN'));
+   add(row,'div',item.details);
+   add(row,'p','联系 · '+item.contact);
+   if(ML.admin||item.nickname===ML.name){
+    add(row,'button',ML.admin?'删除':'撤下').onclick=async()=>{
+     if(!confirm('确认移除此条信息？'))return;
+     try{
+      await request(ML.admin?'/admin':'/listings',ML.admin?{action:'removeListing',id:item.id}:{remove:item.id});
+      readBoard();
+     }catch(err){status.textContent=explain(err)}
+    };
+   }
+  }
+  last=result.items.at(-1)?.id||0;
+  $('#board-more').hidden=!result.more;
+  status.textContent=feed.childElementCount?'':'暂无'+section+'信息。';
+ }catch(err){status.textContent=explain(err)}
+}
+if($('#listings')){
+ const buttons=all('#sections button'), f=$('#listing-form');
+ function change(index){
+  section=buttons[index].textContent;
+  buttons.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
+  $('#publish summary').textContent='＋ 发布'+section;
+  f.elements.details.placeholder=['物品状况、价格和取货区域','区域、租金、起租时间和租期','日期、出发地、目的地和人数'][index];
+  history.replaceState(null,'','#'+['market','rent','rides'][index]);
+  $('#listings').replaceChildren();
+  readBoard();
+ }
+ buttons.forEach((el,i)=>el.onclick=()=>{if(!f.elements.title.value||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
+ change(Math.max(0,['#market','#rent','#rides'].indexOf(location.hash)));
+ $('#board-more').onclick=()=>readBoard(true);
+ f.onsubmit=async e=>{
+  e.preventDefault();
+  const button=f.querySelector('button');button.disabled=true;
+  try{
+   await request('/listings',{section,...Object.fromEntries(new FormData(f))});
+   f.reset();$('#publish').open=false;readBoard();
+  }catch(err){$('#board-status').textContent=explain(err)}
+  finally{button.disabled=false}
+ };
+}
+let publicSeq=0;
+async function updates(){
+ const seq=++publicSeq;
+ try{
+  const data=await request('/updates');
+  if(seq!==publicSeq)return;
+  for(const pin of all('.pin')){
+   pin.hidden=!data.pin;
+   pin.textContent=data.pin?'公告 · '+data.pin:'';
+  }
+  if($('#pin-form')&&!$('#pin-form').dataset.dirty)$('#pin-form').elements.body.value=data.pin;
+  for(const rec of data.recs)document.dispatchEvent(new CustomEvent('approved',{detail:rec}));
+  if($('#cards'))applyCommunity(data);
+  if($('#reports')&&data.recs.length)ML.load();
+ }catch(err){if($('#dashboard')&&ML.admin)$('#admin-status').textContent=explain(err)}
+}
+document.addEventListener('refresh-public',updates);
+updates();
+setInterval(()=>{if(!document.hidden)updates()},90000);
+let userBefore=0,usersSeq=0;
+async function members(append=false){
+ const seq=++usersSeq,msg=$('#admin-status');
+ try{
+  const {items,more}=await request('/admin',{action:'users',search:$('#user-search').elements.search.value,before:append?userBefore:0});
+  if(seq!==usersSeq||!ML.admin)return;
+  const feed=$('#users');
+  if(!append)feed.replaceChildren();
+  if(!items.length&&!append)add(feed,'p','没有匹配的注册用户。');
+  for(const user of items){
+   const row=add(feed,'article','');
+   add(row,'strong',user.name+(user.banned?' · 已封号':''));
+   const counts='聊天 '+user.messages+' · 评论 '+user.comments+' · 信息 '+user.listings+' · 反馈 '+user.reports+' · 推荐 '+user.suggestions;
+   add(row,'p',counts);
+   const toggle=add(row,'button',user.banned?'解封':'封号并清除内容');
+   toggle.onclick=async()=>{
+    if(!confirm(user.banned?'解封 '+user.name+'？此前删除的内容不会恢复。':'确认封禁 '+user.name+' 并强制所有设备退出？\n'+counts+'\n包括聊天图片、评分及已发布的推荐地点，永久清除，无法恢复。'))return;
+    toggle.disabled=true;
+    try{
+     await request('/admin',{action:user.banned?'unban':'ban',id:user.id,confirmName:user.name});
+     msg.textContent=user.name+(user.banned?' 已解封':' 已封禁，发布内容已清除');
+     await members();queue();
+    }catch(err){toggle.disabled=false;alert(explain(err))}
+   };
+  }
+  userBefore=items.at(-1)?.id;
+  $('#user-more').hidden=!more;
+ }catch(err){msg.textContent=explain(err)}
+}
+async function queue(){
+ const feed=$('#queue');
+ try{
+  const items=await request('/admin',{action:'queue'});
+  if(!ML.admin)return;
+  feed.replaceChildren();
+  if(!items.length)add(feed,'p','暂时没有推荐地点。');
+  for(const rec of items){
+   const row=add(feed,'article','');
+   const live=rec.state==='live';
+   add(row,'strong',(live?'已发布 · ':'待审核 · ')+rec.title);
+   if(live)add(row,'a',' 查看地点').href='./?place=rec-'+rec.id;
+   else{
+    const f=add(row,'form','');
+    f.method='post';
+    for(const [name,text] of Object.entries({title:'名称',category:'分类',address:'地址',description:'推荐理由',lat:'纬度，例如 53.92',lng:'经度，例如 27.59'})){
+     const el=add(add(f,'label',text),name==='category'?'select':name==='description'?'textarea':'input','');
+     el.name=name;el.required=true;
+     if(name==='category')options(el);
+     if(name==='lat'||name==='lng'){el.type='number';el.step='any'}
+     el.value=rec[name]??'';
+    }
+    const link=add(f,'a','在地图核对位置');
+    link.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(rec.address+', Минск');link.target='_blank';link.rel='noopener';
+    add(f,'button','审核通过并发布');
+    f.onsubmit=async e=>{
+     e.preventDefault();
+     const data=Object.fromEntries(new FormData(f));
+     try{await request('/admin',{action:'approve',id:rec.id,...data,lat:Number(data.lat),lng:Number(data.lng)});queue()}
+     catch(err){alert(explain(err))}
+    };
+   }
+   add(row,'button',live?'撤下推荐':'拒绝推荐').onclick=async()=>{
+    if(!confirm('确定移除这条推荐？'))return;
+    try{await request('/admin',{action:'reject',id:rec.id});queue()}catch(err){alert(explain(err))}
+   };
+  }
+ }catch(err){feed.textContent=explain(err)}
+}
+async function dashboard(){
+ const f=$('#pin-form');
+ f.oninput=()=>f.dataset.dirty='1';
+ f.onsubmit=async e=>{
+  e.preventDefault();
+  try{await request('/admin',{action:'pin',body:f.elements.body.value});f.querySelector('p').textContent='公告已保存';delete f.dataset.dirty;updates()}
+  catch(err){f.querySelector('p').textContent=explain(err)}
+ };
+ $('#user-search').onsubmit=e=>{e.preventDefault();members()};
+ $('#user-more').onclick=()=>members(true);
+ members();queue();
+}
+})();
+
+if(!document.querySelector('#dashboard')){
+ const dock=document.createElement('div');
+ dock.setAttribute('role','navigation');
+ dock.setAttribute('aria-label','主导航');
+ dock.className='dock';
+ for(const [label,url,path] of [
+ ['首页','./','M3 11 12 3l9 8v10h-7v-7h-4v7H3Z'],
+ ['地图','./#map-panel','M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 1 0-6 0'],
+ ['聊天室','./chat.html','M21 11a9 8 0 0 1-12 7.6L3 21l1.4-5.6A9 8 0 1 1 21 11Z'],
+ ['信息板','./board.html','M3 4h18v16H3ZM7 9h10M7 14h6'],
+ ['反馈','./feedback.html','M12 4H4v16h16v-8M10 11l9-9 3 3-9 9-4 1Z']]){
+  const a=document.createElement('a');a.href=url;
+  a.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="'+path+'"/></svg>'+label;
+  dock.append(a);
+ }
+ document.body.append(dock);
+ function track(){
+  for(const a of dock.children)a.classList.toggle('active',a.pathname===location.pathname&&a.hash===(location.hash==='#map-panel'?location.hash:''));
+ }
+ track();window.addEventListener('hashchange',track);
+}

@@ -1861,6 +1861,263 @@ window.minskMapPlaces = {
       ],
       "walkFromCampus": 862,
       "taxiFromCampus": 323
+    },
+    {
+      "id": "more-rest117",
+      "title": "117 中餐馆",
+      "points": [
+        {
+          "coordinates": [
+            53.910123,
+            27.573574
+          ],
+          "source": "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/"
+        }
+      ],
+      "walkFromCampus": 1577,
+      "taxiFromCampus": 284
+    },
+    {
+      "id": "more-fulong",
+      "title": "Фулонг 中式快餐",
+      "points": [
+        {
+          "coordinates": [
+            53.928555,
+            27.583529
+          ],
+          "source": "https://yandex.by/maps/org/fulong/8833526626/"
+        }
+      ],
+      "walkFromCampus": 1193,
+      "taxiFromCampus": 371
+    },
+    {
+      "id": "more-tea",
+      "title": "Tea & Milk 珍珠奶茶",
+      "points": [
+        {
+          "coordinates": [
+            53.889681,
+            27.546779
+          ],
+          "source": "https://yandex.by/maps/org/tea_milk/89894029670/"
+        }
+      ],
+      "walkFromCampus": 4267,
+      "taxiFromCampus": 614
+    },
+    {
+      "id": "more-ptea",
+      "title": "PandaTea 熊猫奶茶",
+      "points": [
+        {
+          "coordinates": [
+            53.907854,
+            27.547108
+          ],
+          "source": "https://yandex.by/maps/org/pandatea/218921493405/"
+        }
+      ],
+      "walkFromCampus": 3258,
+      "taxiFromCampus": 519
+    },
+    {
+      "id": "more-korona",
+      "title": "Корона 大型超市（独立大道店）",
+      "points": [
+        {
+          "coordinates": [
+            53.9364,
+            27.673013
+          ],
+          "source": "https://yandex.by/maps/org/korona/204330460449/"
+        }
+      ],
+      "walkFromCampus": 4968,
+      "taxiFromCampus": 708,
+      "taxiNearby": true
+    },
+    {
+      "id": "more-gippo",
+      "title": "Гиппо 24 小时大卖场",
+      "points": [
+        {
+          "coordinates": [
+            53.840386,
+            27.572533
+          ],
+          "source": "https://yandex.by/maps/org/gippo/1257326448/"
+        }
+      ],
+      "walkFromCampus": 8754,
+      "taxiFromCampus": 960
+    },
+    {
+      "id": "more-mega",
+      "title": "Mega Fitness 健身房",
+      "points": [
+        {
+          "coordinates": [
+            53.939665,
+            27.598074
+          ],
+          "source": "https://yandex.by/maps/org/mega_fitness/1054724607/"
+        }
+      ],
+      "walkFromCampus": 2325,
+      "taxiFromCampus": 334
+    },
+    {
+      "id": "more-fifty",
+      "title": "Fifty Hall 健身工作室",
+      "points": [
+        {
+          "coordinates": [
+            53.917355,
+            27.58596
+          ],
+          "source": "https://yandex.by/maps/org/fifty_hall/109227399599/"
+        }
+      ],
+      "walkFromCampus": 535,
+      "taxiFromCampus": 188
+    },
+    {
+      "id": "more-planetspa",
+      "title": "Planeta SPA 桑拿与按摩",
+      "points": [
+        {
+          "coordinates": [
+            53.877602,
+            27.535742
+          ],
+          "source": "https://yandex.by/maps/org/planeta_spa/1744503073/"
+        }
+      ],
+      "walkFromCampus": 5258,
+      "taxiFromCampus": 831
+    },
+    {
+      "id": "more-ban",
+      "title": "明斯克第 7 号公共浴场",
+      "points": [
+        {
+          "coordinates": [
+            53.889025,
+            27.540383
+          ],
+          "source": "https://yandex.by/maps/org/banya_7/1385175793/"
+        }
+      ],
+      "walkFromCampus": 4227,
+      "taxiFromCampus": 647
+    },
+    {
+      "id": "more-quest",
+      "title": "Квеструм 密室逃脱",
+      "points": [
+        {
+          "coordinates": [
+            53.927306,
+            27.491417
+          ],
+          "source": "https://yandex.by/maps/org/kvestrum/1300891645/"
+        }
+      ],
+      "walkFromCampus": 6342,
+      "taxiFromCampus": 765
+    },
+    {
+      "id": "more-hero",
+      "title": "Hero Park 室内蹦床公园",
+      "points": [
+        {
+          "coordinates": [
+            53.859392,
+            27.481881
+          ],
+          "source": "https://yandex.by/maps/org/khiro_park/185589810641/"
+        }
+      ],
+      "walkFromCampus": 8449,
+      "taxiFromCampus": 966
+    },
+    {
+      "id": "more-victory",
+      "title": "胜利广场纪念碑",
+      "points": [
+        {
+          "coordinates": [
+            53.908676,
+            27.575086
+          ],
+          "source": "https://yandex.by/maps/org/monument_peremohy/83840273520/"
+        }
+      ],
+      "walkFromCampus": 1558,
+      "taxiFromCampus": 264
+    },
+    {
+      "id": "more-island",
+      "title": "眼泪岛与步行桥",
+      "points": [
+        {
+          "coordinates": [
+            53.909724,
+            27.555415
+          ],
+          "source": "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/"
+        }
+      ],
+      "walkFromCampus": 2575,
+      "taxiFromCampus": 379,
+      "taxiNearby": true
+    },
+    {
+      "id": "more-letbe",
+      "title": "Let IT Be 宠物友好咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.890202,
+            27.575255
+          ],
+          "source": "https://yandex.by/maps/org/let_it_be/2222584419/"
+        }
+      ],
+      "walkFromCampus": 3784,
+      "taxiFromCampus": 573
+    },
+    {
+      "id": "more-tang",
+      "title": "Тангулу 中式茶饮",
+      "points": [
+        {
+          "coordinates": [
+            53.898171,
+            27.558248
+          ],
+          "source": "https://yandex.by/maps/org/tangulu/151792642841/"
+        }
+      ],
+      "walkFromCampus": 2893,
+      "taxiFromCampus": 482
+    },
+    {
+      "id": "more-arch",
+      "title": "ЛукОстрелье 室内射箭体验",
+      "points": [
+        {
+          "coordinates": [
+            53.84096,
+            27.579172
+          ],
+          "source": "https://yandex.by/maps/org/tir_lukostrelye/236835680020/"
+        }
+      ],
+      "walkFromCampus": 9074,
+      "taxiFromCampus": 1010
     }
   ],
   "archived": [

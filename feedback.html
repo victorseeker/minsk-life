@@ -5,25 +5,36 @@
 <link rel="icon" href="./favicon.ico">
 <link rel="stylesheet" href="./site.css?v=19">
 <link rel="stylesheet" href="./community.css?v=3">
-<script defer src="./map-places.js?v=17"></script>
-<script defer src="./community.js?v=4"></script>
-<link rel="stylesheet" href="./signature.css">
+<script defer src="./map-places.js?v=18"></script>
+<script defer src="./community.js?v=5"></script>
+<link rel="stylesheet" href="./signature.css?v=2">
+<link rel="stylesheet" href="./life.css?v=1">
+<script defer src="./life.js?v=1"></script>
 </head><body><main class="community">
-<nav><a href="./">Minsk <i>Life</i></a></nav>
-<div class="page-title"><h1>地点纠错</h1><a class="home-link" href="./"><span aria-hidden="true">←</span> 返回首页</a></div>
+<nav><a href="./">Minsk <i>Life</i></a><button class="account-btn">登录 / 注册</button></nav><aside class="pin" hidden></aside>
+<div class="page-title"><h1>反馈</h1><a class="home-link" href="./"><span aria-hidden="true">←</span> 返回首页</a></div>
 <p>所有人都能看到反馈与处理状态，请勿填写个人信息。</p>
-<details id="new"><summary>＋ 提交地点纠错</summary>
-<form method="post">
-<label>地点<select name="place" required><option value="">选择地点</option></select></label>
-<label>哪里有误？<select name="category"><option>地址或定位</option><option>营业时间</option><option>价格</option><option>已停业</option><option>其他</option></select></label>
-<label>更正说明<textarea name="description" rows="5" maxlength="1200" required placeholder="例如，周日改为下午两点开门。也可以附上参考链接。"></textarea></label>
+<details id="new"><summary>＋ 提交反馈</summary>
+<button class="auth-gate" type="button">请登录后发布</button><form data-gated hidden method="post">
+<label>地点<select name="place" required><option value="">选择地点</option><option value="general">网站整体建议</option></select></label>
+<label>反馈类型<select name="category"><option>地址或定位</option><option>营业时间</option><option>价格</option><option>已停业</option><option>其他</option></select></label>
+<label>反馈说明<textarea name="description" rows="5" maxlength="1200" required placeholder="例如，周日改为下午两点开门。也可以附上参考链接。"></textarea></label>
 <button>公开提交</button>
+</form></details>
+<details id="suggest"><summary>推荐新地点</summary>
+<button class="auth-gate" type="button">请登录后推荐</button>
+<form id="suggest-form" data-gated hidden method="post">
+<label>地点名称<input name="title" required maxlength="70"></label>
+<label>分类<select name="category" class="categories"></select></label>
+<label>详细地址<input name="address" required maxlength="150"></label>
+<label>推荐理由<textarea name="description" rows="3" maxlength="600" required></textarea></label>
+<button>提交管理员审核</button>
 </form></details>
 <p id="status" role="status"></p>
 <section id="reports" aria-label="公开反馈">正在加载…</section>
 <button id="more" hidden>查看更多</button>
 <footer class="footer">
-  <p>Made with love by <button type="button" id="signature">Victor</button></p>
+  <p>Made with love by Victor</p>
   <button type="button" id="admin" hidden>退出登录</button>
   <span id="admin-status" role="status"></span>
 </footer>

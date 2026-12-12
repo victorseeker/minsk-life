@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minsk Life · Community</title>
+<link rel="icon" href="./favicon.ico">
+<link rel="stylesheet" href="./site.css?v=19">
+<link rel="stylesheet" href="./community.css?v=3">
+
+<script defer src="./community.js?v=5"></script>
+<link rel="stylesheet" href="./signature.css?v=2">
+<link rel="stylesheet" href="./life.css?v=1">
+<script defer src="./life.js?v=1"></script>
+</head><body><main class="community">
+<nav><a href="./">Minsk <i>Life</i></a><button class="account-btn">登录 / 注册</button></nav><aside class="pin" hidden></aside>
+<div class="page-title"><h1>信息板</h1><a class="home-link" href="./">← 返回首页</a></div>
+<div class="tabs" id="sections"><button>二手交易</button><button>租房</button><button>拼车</button></div>
+<p>公开信息，请自行核实。请勿公开证件、家庭门牌或银行资料。</p>
+<details id="publish"><summary>＋ 发布信息</summary>
+<button class="auth-gate" type="button">请登录后发布</button>
+<form id="listing-form" method="post" data-gated hidden>
+<label>标题<input name="title" required maxlength="70"></label>
+<label>详情<textarea name="details" rows="4" required maxlength="800"></textarea></label>
+<label>公开联系方式<input name="contact" placeholder="例如 Telegram 用户名" required maxlength="120"></label>
+<button>发布</button></form></details>
+<p id="board-status" role="status"></p><section id="listings"></section><button id="board-more" hidden>查看更多</button>
+<footer class="footer">
+  <p>Made with love by Victor</p>
+  <button type="button" id="admin" hidden>退出登录</button>
+  <span id="admin-status" role="status"></span>
+</footer>
+</main></body></html>

@@ -1,0 +1,63 @@
+.dock,#nearby:empty{display:none}
+.account-btn,.auth-gate,#sections button,.account-box button,#nearby button{width:auto;background:none;color:var(--accent);font:600 14px/1.5 system-ui;border:1px solid var(--rule);padding:9px 13px;border-radius:8px;overflow-wrap:anywhere}
+.account-btn{max-width:45%;font-size:14px}
+.auth-gate{display:block;margin:14px auto;width:100%;padding:14px}
+.pin,#reply,blockquote{white-space:pre-line;overflow-wrap:anywhere;border-left:3px solid var(--accent);background:var(--wash);padding:10px 14px;margin:14px 0;font-size:14px}
+.account-box{width:min(400px,92vw);padding:28px;border-radius:14px;border:none;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+.account-box::backdrop{background:#15110fc2}
+.account-box h2{padding-right:26px;font:600 24px var(--serif)}
+.account-box form,.file-row,.tabs,.admin-links{display:flex;gap:12px;align-items:center;margin:16px 0}
+.account-box form{flex-direction:column;align-items:stretch}
+.account-box input{padding:12px;background:transparent;color:inherit;border:1px solid var(--rule);border-radius:6px;font-size:16px}
+.account-box .close-auth{position:absolute;right:8px;top:6px;font-size:24px;border:none}
+.account-box .swap{padding:8px 0;border:none}
+.account-box [role=alert],.help{font-size:14px;color:var(--accent)}
+.account-box button[type=submit],#sections button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:transparent}
+.tabs button{flex:1}
+.file-row label{cursor:pointer;display:inline;color:var(--accent)}
+#picture,.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.file-row label:focus-within,.stars label:focus-within{outline:2px solid var(--accent)}
+#filename,#reply{display:flex;align-items:center;gap:10px}
+#filename img{height:52px;max-width:100px;object-fit:contain}
+#filename button,#reply button{width:auto;margin-left:auto;padding:6px}
+#messages img{display:block;max-width:min(100%,300px);max-height:230px;border-radius:7px;margin:8px 0}
+#dashboard h2{margin:32px 0 10px;font:600 22px var(--serif)}
+.admin-links{flex-wrap:wrap;justify-content:space-between}
+#users article,#queue article,#listings article{padding:18px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+#listings article div{white-space:pre-line;margin:12px 0}
+#users strong,#queue strong{font-size:18px}
+#queue form{margin-bottom:16px}
+#users button{font-weight:bold}
+.stars{border:0;margin:0;padding:0;display:flex;align-items:center;gap:6px}
+.stars label{font-size:26px;color:var(--rule);cursor:pointer;display:block}
+.stars label:has(:checked),.stars label:has(~label:not(.clear-star) :checked){color:#be7a12}
+.stars .clear-star{font-size:14px;color:var(--muted);margin-left:8px}
+.metrics{color:var(--accent);font-size:14px;font-weight:600;margin-top:7px}
+.open-switch{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer;min-height:40px}
+#only-open{width:17px;height:17px;accent-color:var(--accent)}
+.directory-tools{flex-wrap:wrap}
+.directory-tools .count{margin-right:auto}
+.category-amount{font:500 .8em system-ui;opacity:.85;margin-left:4px}
+.place-cluster{border:2px solid white;background:#86402e;color:white;border-radius:50%;box-shadow:0 1px 6px #23170966;text-align:center;font:bold 14px/32px system-ui}
+#nearby{max-height:150px;overflow:auto;margin:8px 0}
+#nearby button{margin:3px;font-size:13px}
+.map-toolbar{flex-wrap:wrap}
+@media(max-width:760px){
+ body:has(.dock){padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+ .dock{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:1100;border-top:1px solid var(--rule);background:var(--paper);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+ .dock a{flex:1;display:grid;justify-items:center;align-content:center;text-decoration:none;font-size:12px;gap:3px;color:var(--muted);min-height:48px}
+ .dock .active{color:var(--accent);font-weight:bold}
+ body #return-top{bottom:calc(74px + env(safe-area-inset-bottom))}
+ .community-links{justify-content:space-between;gap:6px;padding:8px 0}
+ .community-links a{display:none}
+ .community-links .account-btn{margin-left:auto;max-width:100%}
+ .directory-tools .search{width:100%;flex-basis:100%}
+ .directory-tools .count{margin-left:auto;margin-right:0}
+ .map-legend button{gap:3px;font-size:12px}
+ .map-legend .category-amount{margin-left:0}
+}
+@media(max-width:392px){.map-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#comment-form .stars input{width:1px;height:1px;padding:0}
+@media(max-width:760px){
+ .community-links:before{content:"Minsk Life";font:italic 21px Georgia}
+}

@@ -5075,5 +5075,671 @@ window.minskNotes = [
     "russianAddress": "ул. Кульман, 5, Минск",
     "destination": "Чайка, ул. Кульман, 5, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/org/chayka/1241179436/"
+  },
+  {
+    "title": "117 中餐馆",
+    "category": "中餐厅",
+    "place": "ул. Киселёва, 4",
+    "summary": "胜利广场附近的中餐小馆，适合几个人拼菜。",
+    "activities": "想配米饭可以从孜然羊肉、豆腐和凉拌黄瓜里挑两三样。口味不一样，先把辣度问清楚，再决定点几份主食。",
+    "price": "人均参考 20–50 BYN。",
+    "tip": "周一通常休息，认准 4 号的红色门头。",
+    "image": "./media/more-rest117-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-rest117-6.webp",
+        "description": "门面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/gallery/"
+      },
+      {
+        "image": "./media/more-rest117-7.webp",
+        "description": "用餐区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Киселёва, 4，明斯克",
+    "russianAddress": "ул. Киселёва, 4, Минск",
+    "destination": "Китайский ресторанчик 117, ул. Киселёва, 4, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kitayskiy_restoranchik_117/158660283643/"
+  },
+  {
+    "title": "Фулонг 中式快餐",
+    "category": "中餐厅",
+    "place": "ул. Сурганова, 57Б",
+    "summary": "苏尔加诺夫街的中餐档口，想吃热饭又不想等一桌菜时可以来。",
+    "activities": "到柜台对着餐牌选主食和配菜。怕一次点多可以先看出餐的碗有多大，再决定要不要加小菜。",
+    "price": "人均参考 20–40 BYN。",
+    "tip": "同一门牌也有台球厅，约朋友时说清餐饮区。",
+    "image": "./media/more-fulong-6.webp",
+    "gallery": [
+      {
+        "image": "./media/more-fulong-4.webp",
+        "description": "点餐区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/fulong/8833526626/gallery/"
+      },
+      {
+        "image": "./media/more-fulong-5.webp",
+        "description": "柜台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/fulong/8833526626/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/fulong/8833526626/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/fulong/8833526626/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Сурганова, 57Б，明斯克",
+    "russianAddress": "ул. Сурганова, 57Б, Минск",
+    "destination": "Фулонг, ул. Сурганова, 57Б, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/fulong/8833526626/"
+  },
+  {
+    "title": "Tea & Milk 珍珠奶茶",
+    "category": "咖啡与烘焙",
+    "place": "ул. Льва Толстого, 1",
+    "summary": "火车站附近的奶茶停靠点，适合候车前顺路外带。",
+    "activities": "先选奶茶或果茶，再确认配料是否已包含。珍珠叫 тапиока，少冰可以说 «Меньше льда»。",
+    "price": "按杯型和加料计费，未核实当前单杯价格。",
+    "tip": "和 Pad Thai 在同一门牌，留好走回站台的时间。",
+    "image": "./media/more-tea-7.webp",
+    "gallery": [
+      {
+        "image": "./media/more-tea-5.webp",
+        "description": "商场外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tea_milk/89894029670/gallery/"
+      },
+      {
+        "image": "./media/more-tea-6.webp",
+        "description": "入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tea_milk/89894029670/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/tea_milk/89894029670/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tea_milk/89894029670/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Льва Толстого, 1，明斯克",
+    "russianAddress": "ул. Льва Толстого, 1, Минск",
+    "destination": "Tea&Milk, ул. Льва Толстого, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tea_milk/89894029670/"
+  },
+  {
+    "title": "PandaTea 熊猫奶茶",
+    "category": "咖啡与烘焙",
+    "place": "ул. Димитрова, 5",
+    "summary": "涅米加一带有座位的奶茶店，逛完老街可以坐一会儿。",
+    "activities": "第一次来可以从奶茶系列选，点单时问能否少糖。临窗有小桌，适合两个人坐着聊天。",
+    "price": "菜单列出的 Боо Боо 奶茶 11 BYN，人均参考 9–16 BYN。",
+    "tip": "菜单上的 добавки 是额外配料。",
+    "image": "./media/more-ptea-5.webp",
+    "gallery": [
+      {
+        "image": "./media/more-ptea-6.webp",
+        "description": "临窗座位",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pandatea/218921493405/gallery/"
+      },
+      {
+        "image": "./media/more-ptea-4.webp",
+        "description": "门头",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pandatea/218921493405/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/pandatea/218921493405/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/pandatea/218921493405/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Димитрова, 5，明斯克",
+    "russianAddress": "ул. Димитрова, 5, Минск",
+    "destination": "PandaTea, ул. Димитрова, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/pandatea/218921493405/"
+  },
+  {
+    "title": "Корона 大型超市（独立大道店）",
+    "category": "购物",
+    "place": "просп. Независимости, 154",
+    "summary": "独立大道东段的大卖场，适合一次采购一周的食材。",
+    "activities": "先逛常温食品、清洁用品，最后拿冷藏和冷冻品。比较酸奶、奶酪和肉类时看净含量，别把每公斤标价当成整包价格。",
+    "price": "免费入场，商品按货架和称重价格结算。",
+    "tip": "大件采购记得带购物袋。",
+    "image": "./media/more-korona-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-korona-5.webp",
+        "description": "超市内景",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/korona/204330460449/gallery/"
+      },
+      {
+        "image": "./media/more-korona-6.webp",
+        "description": "停车场一侧",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/korona/204330460449/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://korona.by/hypermarkets/shops/gipermarket-korona-nezavisimosti-154"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/korona/204330460449/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/korona/204330460449/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 154，明斯克",
+    "russianAddress": "просп. Независимости, 154, Минск",
+    "destination": "Корона, просп. Независимости, 154, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/korona/204330460449/"
+  },
+  {
+    "title": "Гиппо 24 小时大卖场",
+    "category": "购物",
+    "place": "Игуменский тракт, 30",
+    "summary": "伊古缅公路上的大型超市，住在城南的同学可以夜间补货。",
+    "activities": "适合一次买齐面包、乳制品、蔬果和日用品。若只缺几样小东西，先看看从住处过去是否顺路。",
+    "price": "免费入场，按件或称重结算。",
+    "tip": "24 小时指超市主体，楼内其他柜台可能提前关门。",
+    "image": "./media/more-gippo-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-gippo-6.webp",
+        "description": "入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/gippo/1257326448/gallery/"
+      },
+      {
+        "image": "./media/more-gippo-7.webp",
+        "description": "果蔬区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/gippo/1257326448/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://gippo.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/gippo/1257326448/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/gippo/1257326448/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Игуменский тракт, 30，明斯克",
+    "russianAddress": "Игуменский тракт, 30, Минск",
+    "destination": "Гиппо, Игуменский тракт, 30, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/gippo/1257326448/"
+  },
+  {
+    "title": "Mega Fitness 健身房",
+    "category": "运动体验",
+    "place": "ул. Мележа, 5, корп. 2",
+    "summary": "工作日清晨就能进场，适合想把运动排在第一节课之前的人。",
+    "activities": "先买一次体验，看看你常去的时段有多挤，再比较次卡和月卡。报团课前问清场地、课程时间和是否另付费。",
+    "price": "地图资料列单次约 20 BYN。",
+    "tip": "周末比平日早关门，带好室内运动鞋。",
+    "image": "./media/more-mega-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-mega-5.webp",
+        "description": "训练区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mega_fitness/1054724607/gallery/"
+      },
+      {
+        "image": "./media/more-mega-6.webp",
+        "description": "器械与镜墙",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mega_fitness/1054724607/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/mega_fitness/1054724607/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/mega_fitness/1054724607/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Мележа, 5, корп. 2，明斯克",
+    "russianAddress": "ул. Мележа, 5, корп. 2, Минск",
+    "destination": "Mega Fitness, ул. Мележа, 5, корп. 2, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mega_fitness/1054724607/"
+  },
+  {
+    "title": "Fifty Hall 健身工作室",
+    "category": "运动体验",
+    "place": "просп. Независимости, 51",
+    "summary": "科拉斯广场附近的健身工作室，适合课后顺路去。",
+    "activities": "先把自己想去的日期和时间发给前台，问当天的团课和新手体验。咨询时说 «Пробное занятие» 就是体验课。",
+    "price": "按课程或课包收费，具体价格见工作室当期报价。",
+    "tip": "营业时间不代表每个时段都有课。",
+    "image": "./media/more-fifty-4.webp",
+    "gallery": [],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://fiftyhall.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/fifty_hall/109227399599/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/fifty_hall/109227399599/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 51，明斯克",
+    "russianAddress": "просп. Независимости, 51, Минск",
+    "destination": "Fifty hall, просп. Независимости, 51, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/fifty_hall/109227399599/"
+  },
+  {
+    "title": "Planeta SPA 桑拿与按摩",
+    "category": "按摩与放松",
+    "place": "ул. Чкалова, 9, корп. 2",
+    "summary": "想在明斯克市内约桑拿、背部按摩，可以先看这家。",
+    "activities": "先确认要单独预约按摩还是和朋友包时段。问清毛巾、拖鞋和淋浴是否包含，免得现场另买。",
+    "price": "背部按摩约 80 BYN，全身按摩约 120 BYN。桑拿另计。",
+    "tip": "地址有栋号，查导航时选第 2 栋。",
+    "image": "./media/more-planetspa-7.webp",
+    "gallery": [
+      {
+        "image": "./media/more-planetspa-6.webp",
+        "description": "沿街入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/planeta_spa/1744503073/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/planeta_spa/1744503073/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/planeta_spa/1744503073/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Чкалова, 9, корп. 2，明斯克",
+    "russianAddress": "ул. Чкалова, 9, корп. 2, Минск",
+    "destination": "Planeta SPA, ул. Чкалова, 9, корп. 2, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/planeta_spa/1744503073/"
+  },
+  {
+    "title": "明斯克第 7 号公共浴场",
+    "category": "按摩与放松",
+    "place": "Московская ул., 7А",
+    "summary": "想体验当地公共浴场，可以从莫斯科街的这家开始。",
+    "activities": "到前台先确认开放的浴区、场次和时长。公共浴区、单独房间与按摩项目分别询价，带好拖鞋和毛巾。",
+    "price": "基础入场票价未核实，按所选浴区和场次收费。",
+    "tip": "每天有清场时段，周一和周二通常休息。",
+    "image": "./media/more-ban-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-ban-7.webp",
+        "description": "桑拿房",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/banya_7/1385175793/gallery/"
+      },
+      {
+        "image": "./media/more-ban-6.webp",
+        "description": "建筑外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/banya_7/1385175793/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "http://gbm.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/banya_7/1385175793/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/banya_7/1385175793/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Московская ул., 7А，明斯克",
+    "russianAddress": "Московская ул., 7А, Минск",
+    "destination": "Баня № 7, Московская ул., 7А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/banya_7/1385175793/"
+  },
+  {
+    "title": "Квеструм 密室逃脱",
+    "category": "聚会娱乐",
+    "place": "ул. Михася Лынькова, 17",
+    "summary": "几个人想找室内活动，可以一起挑战主题密室。",
+    "activities": "选场次时一起看题材、人数和语言要求。俄语还不熟的队伍先问线索是否需要大量阅读，以及能否用英语讲解。",
+    "price": "地图列出的部分主题报价为 90 BYN，预订前确认包含人数和周末加价。",
+    "tip": "同一品牌的不同主题可能不在同一场地，按预约地址出发。",
+    "image": "./media/more-quest-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-quest-5.webp",
+        "description": "门店外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kvestrum/1300891645/gallery/"
+      },
+      {
+        "image": "./media/more-quest-6.webp",
+        "description": "主题布景",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kvestrum/1300891645/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://questroom.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/kvestrum/1300891645/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/kvestrum/1300891645/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Михася Лынькова, 17，明斯克",
+    "russianAddress": "ул. Михася Лынькова, 17, Минск",
+    "destination": "Квеструм, ул. Михася Лынькова, 17, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kvestrum/1300891645/"
+  },
+  {
+    "title": "Hero Park 室内蹦床公园",
+    "category": "游乐体验",
+    "place": "просп. Дзержинского, 91",
+    "summary": "下雪天想在室内活动一下，可以约朋友来蹦床馆。",
+    "activities": "先看成人开放时段和自由体验名额，第一次去可选择短场。到前台问清防滑袜和储物柜是否另收费。",
+    "price": "地图列有 109 和 209 BYN 两种八次卡，适用项目不同，单次价格请先问场馆。",
+    "tip": "营业时间不等于所有区域都能自由入场。",
+    "image": "./media/more-hero-6.webp",
+    "gallery": [
+      {
+        "image": "./media/more-hero-4.webp",
+        "description": "室内项目",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/khiro_park/185589810641/gallery/"
+      },
+      {
+        "image": "./media/more-hero-5.webp",
+        "description": "场馆外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/khiro_park/185589810641/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "http://heropark.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/khiro_park/185589810641/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/khiro_park/185589810641/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Дзержинского, 91，明斯克",
+    "russianAddress": "просп. Дзержинского, 91, Минск",
+    "destination": "Хиро парк, просп. Дзержинского, 91, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/khiro_park/185589810641/"
+  },
+  {
+    "title": "胜利广场纪念碑",
+    "category": "景点公园",
+    "place": "площадь Победы",
+    "summary": "适合傍晚拍城市轴线，亮灯后广场两侧的建筑很有层次。",
+    "activities": "从 Площадь Победы 地铁站出发，沿人行通道到广场。先拍纪念碑和两侧弧形建筑，再步行到河边看晚霞。",
+    "price": "室外公共区域免费。",
+    "tip": "纪念区域请保持安静，在人行区域拍摄。",
+    "image": "./media/more-victory-5.webp",
+    "gallery": [
+      {
+        "image": "./media/more-victory-4.webp",
+        "description": "纪念碑",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/monument_peremohy/83840273520/gallery/"
+      },
+      {
+        "image": "./media/more-victory-6.webp",
+        "description": "浮雕",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/monument_peremohy/83840273520/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/monument_peremohy/83840273520/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/monument_peremohy/83840273520/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "площадь Победы，明斯克",
+    "russianAddress": "площадь Победы, Минск",
+    "destination": "Монумент Победы, площадь Победы, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/monument_peremohy/83840273520/"
+  },
+  {
+    "title": "眼泪岛与步行桥",
+    "category": "景点公园",
+    "place": "Мост на Остров слёз, Троицкое предместье",
+    "summary": "从三一郊区沿河走到小桥，回头能看到老城的河岸线。",
+    "activities": "在桥头先看水面和教堂的倒影，再慢慢走入纪念区。这里是纪念在阿富汗战争中牺牲的白俄罗斯人的地方。",
+    "price": "室外参观免费。",
+    "tip": "定位设在步行桥附近，打车到岸边后步行进入。",
+    "image": "./media/more-island-5.webp",
+    "gallery": [
+      {
+        "image": "./media/more-island-4.webp",
+        "description": "河岸角度",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/gallery/"
+      },
+      {
+        "image": "./media/more-island-6.webp",
+        "description": "岛上纪念建筑",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Мост на Остров слёз, Троицкое предместье，明斯克",
+    "russianAddress": "Мост на Остров слёз, Троицкое предместье, Минск",
+    "destination": "Мост на Остров слёз, Мост на Остров слёз, Троицкое предместье, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/most_na_ostrov_slyoz/219517800225/"
+  },
+  {
+    "title": "Let IT Be 宠物友好咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "Октябрьская ул., 23А",
+    "summary": "十月街的宠物友好咖啡馆，适合带狗散步之后歇脚。",
+    "activities": "这里允许客人带狗，店里不保证有常驻动物。沿街看完壁画后，可以点一份松饼配咖啡，坐在红砖建筑旁休息。",
+    "price": "地图参考人均 20–30 BYN，鸡蛋培根松饼约 26 BYN。",
+    "tip": "携宠出发前建议确认当天入座要求。",
+    "image": "./media/more-letbe-4.webp",
+    "gallery": [
+      {
+        "image": "./media/more-letbe-5.webp",
+        "description": "咖啡厅内景",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/let_it_be/2222584419/gallery/"
+      },
+      {
+        "image": "./media/more-letbe-6.webp",
+        "description": "餐点",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/let_it_be/2222584419/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://let-it-be.by/"
+      ],
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/let_it_be/2222584419/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/let_it_be/2222584419/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Октябрьская ул., 23А，明斯克",
+    "russianAddress": "Октябрьская ул., 23А, Минск",
+    "destination": "Let IT be, Октябрьская ул., 23А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/let_it_be/2222584419/"
+  },
+  {
+    "title": "Тангулу 中式茶饮",
+    "category": "咖啡与烘焙",
+    "place": "ул. Карла Маркса, 20",
+    "summary": "在卡尔·马克思街逛街时，可以停下来试一杯中式茶饮。",
+    "activities": "先看柜台当天供应的茶底和水果，再选冷热。想喝无糖可以说 «Без сахара»，同时问清配料自身是否带糖。",
+    "price": "按杯型和配料计价，未核实最新单价。",
+    "tip": "入口在街边下沉处，注意门口台阶。",
+    "image": "./media/more-tang-5.webp",
+    "gallery": [
+      {
+        "image": "./media/more-tang-4.webp",
+        "description": "点餐区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tangulu/151792642841/gallery/"
+      },
+      {
+        "image": "./media/more-tang-7.webp",
+        "description": "店内陈设",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tangulu/151792642841/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/tangulu/151792642841/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tangulu/151792642841/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Карла Маркса, 20，明斯克",
+    "russianAddress": "ул. Карла Маркса, 20, Минск",
+    "destination": "Тангулу, ул. Карла Маркса, 20, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tangulu/151792642841/"
+  },
+  {
+    "title": "ЛукОстрелье 室内射箭体验",
+    "category": "运动体验",
+    "place": "ул. Алеся Дудара, 3",
+    "summary": "明斯克南部的室内活动场地，适合小组预约。",
+    "activities": "提前和场地确认到店体验时段、人数上限、年龄要求以及讲解语言。多人同行时问清是否需要分组轮流参加。",
+    "price": "公开的外出活动报价与到店价不同，到店价格需要单独确认。",
+    "tip": "先确认门店接待预约，再按地址出发。",
+    "image": "./media/more-arch-7.webp",
+    "gallery": [
+      {
+        "image": "./media/more-arch-4.webp",
+        "description": "场馆内景",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tir_lukostrelye/236835680020/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "地点资料",
+        "https://yandex.by/maps/org/tir_lukostrelye/236835680020/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tir_lukostrelye/236835680020/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Алеся Дудара, 3，明斯克",
+    "russianAddress": "ул. Алеся Дудара, 3, Минск",
+    "destination": "ЛукОстрелье, ул. Алеся Дудара, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tir_lukostrelye/236835680020/"
   }
 ];

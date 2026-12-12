@@ -4,7 +4,7 @@
   const campusPlace = places.find(place => place.id === campus.id);
   const mapElement = document.querySelector('#places-map');
   let map;
-  let markers;
+  let markers, campusMarker;
   const firstMarkerByPlaceId = new Map();
   let routeQueue = Promise.resolve();
   let lastRouteRequest = 0;
@@ -56,6 +56,7 @@
     '生活服务': 'services'
   };
   const venueTypes = {
+    'more-victory':'landmark','more-island':'landmark',
     gates: 'landmark',
     'student-pyramid':'billiards','student-center':'billiards','student-europa':'billiards',
     'student-tabu':'stage','student-robo':'printer','student-format':'printer','city-printshop':'printer',
@@ -121,7 +122,10 @@
       maxZoom: 19,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://www.openstreetmap.org/fixthemap">纠正地图</a>'
     }).addTo(map);
-    markers = L.layerGroup().addTo(map);
+    markers = L.markerClusterGroup({
+      maxClusterRadius:42,disableClusteringAtZoom:17,showCoverageOnHover:false,animate:false,
+      iconCreateFunction:group=>L.divIcon({className:'place-cluster',html:String(group.getChildCount()),iconSize:[36,36]})
+    }).addTo(map);
     const panel = document.createElement('dialog');
     panel.id = 'full-map';
     panel.setAttribute('aria-label','全屏地图');
@@ -158,8 +162,8 @@
   }
 
   function visiblePlaces() {
-    return selectedCategory === '全部' ? places :
-      places.filter(place => place === campusPlace || place.note.category === selectedCategory);
+    const now=localMinutes(new Date());
+    return places.filter(place=>place===campusPlace||((selectedCategory==='全部'||place.note.category===selectedCategory)&&matchesOpen(place.id,now)));
   }
 
   document.addEventListener('minsk-category-change', () => {
@@ -293,7 +297,9 @@
   }
 
   function renderMap() {
+    campusMarker?.remove();
     markers.clearLayers();
+    nearbyResults();
     firstMarkerByPlaceId.clear();
     for (const place of visiblePlaces()) {
       for (const point of place.points) {
@@ -308,7 +314,8 @@
           popupAnchor: [0, isCampus ? -34 : -13]
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
-          .bindPopup(() => popupContent(place, point, marker)).addTo(markers);
+          .bindPopup(() => popupContent(place, point, marker)).addTo(isCampus?map:markers);
+        if(isCampus)campusMarker=marker;
         if (!firstMarkerByPlaceId.has(place.id)) firstMarkerByPlaceId.set(place.id, marker);
       }
     }
@@ -317,12 +324,13 @@
   document.addEventListener('minsk-show-map-place', event => {
     const place = places.find(entry => entry.id === event.detail);
     if (!place?.points.length) return;
+    if(onlyOpen.checked&&!matchesOpen(place.id,localMinutes(new Date()))){onlyOpen.checked=false;onlyOpen.onchange()}
     if (place !== campusPlace && selectedCategory !== '全部') selectCategory(place.note.category);
     showMap();
     if(!mapElement.closest('dialog')) document.querySelector('#map-panel').scrollIntoView({ block: 'start' });
     const marker = firstMarkerByPlaceId.get(place.id);
     if (!marker) return;
-    map.setView(marker.getLatLng(), 16, { animate: false });
+    map.setView(marker.getLatLng(), 17, { animate: false });
     marker.openPopup();
     mapElement.focus({ preventScroll: true });
   });
@@ -351,6 +359,51 @@
       fitPlaces();
     }
   });
+  const locate=document.querySelector('#locate'), nearby=document.querySelector('#nearby');
+  let myPosition=null, myMarker=null, requestNo=0;
+  function nearbyResults(){
+    if(!myPosition)return;
+    const spots=[];
+    for(const place of visiblePlaces()){
+      if(place===campusPlace||!place.points.length)continue;
+      const meters=Math.min(...place.points.map(pt=>myPosition.distanceTo(pt.coordinates)));
+      if(meters<=3000)spots.push([place,meters]);
+    }
+    nearby.textContent='3 公里内 · '+spots.length+' 个地点（直线距离）';
+    for(const [place,meters] of spots){
+      nearby.append(button(place.title+' · '+routeDistance(meters),()=>openNote(place.note)));
+    }
+  }
+  locate.onclick=()=>{
+    showMap();
+    if(!map)return;
+    const seq=++requestNo;
+    if(myMarker||locate.getAttribute('aria-pressed')==='true'){
+      myMarker?.remove();myPosition=myMarker=null;nearby.replaceChildren();
+      locate.textContent='◎ 我的位置';locate.setAttribute('aria-pressed','false');return;
+    }
+    if(!navigator.geolocation){nearby.textContent='浏览器不支持定位';return}
+    locate.textContent='取消定位';locate.setAttribute('aria-pressed','true');
+    nearby.textContent='正在获取位置，仅用于本页显示。';
+    navigator.geolocation.getCurrentPosition(pos=>{
+      if(seq!==requestNo)return;
+      myPosition=L.latLng(pos.coords.latitude,pos.coords.longitude);
+      myMarker=L.circleMarker(myPosition,{radius:9,color:'#fff',weight:3,fillColor:'#1675df',fillOpacity:1}).addTo(map).bindTooltip('你的位置',{permanent:true,direction:'top'});
+      map.setView(myPosition,15);
+      locate.textContent='隐藏定位';nearbyResults();
+      mapElement.scrollIntoView({block:'center'});
+    },err=>{
+      if(seq!==requestNo)return;
+      locate.textContent='◎ 我的位置';locate.setAttribute('aria-pressed','false');
+      nearby.textContent=err.code===1?'定位未获授权，可在浏览器网站设置中允许。':'无法获取位置，请稍后再试。';
+    },{timeout:12000,maximumAge:60000});
+  };
+  document.addEventListener('catalog-change',()=>{
+    places.splice(1,places.length-1,...mapData.entries.filter(e=>e.id!==campus.id).map(e=>({...e,note:notesByTitle.get(e.title)})));
+    if(map)renderMap();
+  });
+  updateCounts();
+
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       if (!entries.some(entry => entry.isIntersecting)) return;

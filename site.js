@@ -243,6 +243,7 @@ function openNote(note) {
     history.pushState({ minskNote: place.id }, '', url);
   }
   detail.dataset.placeId = place?.id ?? '';
+  metrics(detail.querySelector('.metrics'),note,detail.dataset.placeId);
   copyButton.hidden = !place;
   feedbackLink.hidden = !place;
   if (place) setFeedbackLink(place.id);
@@ -270,7 +271,7 @@ function openNote(note) {
   detail.querySelector('#note-address').textContent = note.address;
   drawStatus(detail.querySelector('.business'),place?.id||'',localMinutes(new Date()));
   showSchedule(place?.id,note);
-  detail.querySelector('#note-activities-title').textContent =
+  detail.querySelector('#note-activities-title').textContent = place?.id.startsWith('rec-')?'推荐理由':
     ({'理发':'预约建议','亚洲食品':'逛店建议','餐厅':'点单建议','咖啡与烘焙':'到店建议'})[note.category] || (isService?'服务':'怎么玩');
   const entrance = detail.querySelector('#note-entrance');
   entrance.textContent = note.entrance ?? '';
@@ -322,6 +323,84 @@ function openNote(note) {
   document.dispatchEvent(new CustomEvent('place-open',{detail:place?.id}));
 }
 
+const onlyOpen=document.querySelector('#only-open');
+const scores=new Map();
+const curatorCount=notes.length;
+const budgets={
+ 'bntu-canteen':'午餐实测 7.56','bntu-esh-pi':'人均 7–10','bntu-vasilki':'人均约 10',
+ 'chinese-tang-house':'人均 30–60','chinese-nihao':'自助参考 30','chinese-kungfu':'每位约 29 以内',
+ 'chinese-yangtze':'人均 40–55','chinese-malatang':'每 100 克 6','kuhmistr':'人均 40–50','kamyanitsa':'人均 50–100',
+ 'brovar':'土豆饼 24 起','lido':'人均 10–25','student-tempo':'人均 12–18','student-padthai':'乌冬 14',
+ 'student-mirage':'人均 10–25','student-mama':'薄饼 12.80','student-doner':'肉卷 10.50','student-mak':'汉堡 4.20',
+ 'student-dodo':'人均约 17','student-burger':'小皇堡 6.90','more-rest117':'人均 20–50','more-fulong':'人均 20–40',
+ 'more-letbe':'人均 20–30','more-ptea':'人均 9–16','more-planetspa':'背部按摩 80','more-mega':'单次 20',
+ 'student-happy':'人均 6–22','student-red':'人均 10–15','student-coffeem':'人均 20 起'
+};
+function matchesOpen(id,now){
+ return !onlyOpen.checked||['soon','open'].includes(businessState(window.minskHours[id],now)[0]);
+}
+function updateCounts(){
+ const counts=new Map(),now=localMinutes(new Date());
+ for(const note of notes){
+  if(!matchesOpen(placesByTitle.get(note.title)?.id,now))continue;
+  for(const key of [note.category,'全部'])counts.set(key,(counts.get(key)||0)+1);
+ }
+ for(const btn of document.querySelectorAll('button[data-category]')){
+  let amount=btn.querySelector('.category-amount');
+  if(!amount){amount=document.createElement('small');amount.className='category-amount';amount.setAttribute('aria-hidden','true');btn.append(amount)}
+  amount.textContent=counts.get(btn.dataset.category)||0;
+ }
+}
+function metrics(el,note,id){
+ const score=scores.get(id);
+ const budget=budgets[id];
+ const text=[];
+ if(score)text.push('★ '+Number(score.avg).toFixed(1)+' · '+score.n+' 人次');
+ if(budget)text.push(budget+' BYN');
+ else if(['中餐厅','餐厅'].includes(note.category))text.push('人均待核实');
+ el.textContent=text.join('　');
+ el.hidden=!text.length;
+}
+let previousRecs='';
+function applyCommunity(data){
+ scores.clear();
+ for(const row of data.scores)scores.set(row.place,row);
+ const sig=JSON.stringify(data.recs);
+ if(sig!==previousRecs){
+  const hadRecs=notes.length>curatorCount;
+  previousRecs=sig;
+  for(const note of notes.splice(curatorCount)){
+   const id=placesByTitle.get(note.title)?.id;
+   notesByPlaceId.delete(id);placesByTitle.delete(note.title);notesByTitle.delete(note.title);
+  }
+  mapData.entries=mapData.entries.filter(e=>!e.id.startsWith('rec-'));
+  for(const r of data.recs){
+   if(notesByTitle.has(r.title))continue;
+   const id='rec-'+r.id;
+   const note={title:r.title,category:r.category,summary:r.description.slice(0,85),activities:r.description,price:'价格待核实',tip:'社区推荐 · 管理员审核发布',place:r.address,address:r.address,destination:r.lat+','+r.lng,yandex:'https://yandex.com/maps/?pt='+r.lng+','+r.lat+'&z=17',sources:[['查看推荐位置','https://www.google.com/maps/search/?api=1&query='+r.lat+','+r.lng]],originals:[]};
+   const entry={id,title:r.title,points:[{coordinates:[r.lat,r.lng]}]};
+   notes.push(note);mapData.entries.push(entry);notesByTitle.set(r.title,note);notesByPlaceId.set(id,note);placesByTitle.set(r.title,entry);
+  }
+  if(detail.open&&detail.dataset.placeId.startsWith('rec-')&&!notesByPlaceId.has(detail.dataset.placeId))detail.close();
+  if(data.recs.length||hadRecs){
+   render();
+   document.dispatchEvent(new Event('catalog-change'));
+  }
+  const requested=new URLSearchParams(location.search).get('place');
+  if(requested?.startsWith('rec-')&&!detail.open)openNoteFromUrl();
+ }
+ for(const row of cards.children)metrics(row.querySelector('.metrics'),notesByPlaceId.get(row.dataset.id),row.dataset.id);
+ if(detail.open)metrics(detail.querySelector('.metrics'),notesByPlaceId.get(detail.dataset.placeId),detail.dataset.placeId);
+}
+onlyOpen.onchange=()=>{render();document.dispatchEvent(new Event('minsk-category-change'))};
+let prevOpen='';
+document.addEventListener('clock-refresh',()=>{
+ if(!onlyOpen.checked)return;
+ const time=localMinutes(new Date());
+ const sig=mapData.entries.filter(p=>matchesOpen(p.id,time)).map(p=>p.id).join();
+ if(sig!==prevOpen){prevOpen=sig;render();document.dispatchEvent(new Event('catalog-change'))}
+});
+
 function makeCard(note) {
   const card = template.content.cloneNode(true);
   card.querySelector('.card-image').hidden = !note.image;
@@ -337,6 +416,8 @@ function makeCard(note) {
   card.querySelector('.place').textContent = note.place;
   const place = placesByTitle.get(note.title);
   drawStatus(card.querySelector('.business'),place?.id||'',localMinutes(new Date()));
+  card.querySelector('.card').dataset.id=place.id;
+  metrics(card.querySelector('.metrics'),note,place.id);
   const { walkFromCampus, taxiFromCampus, taxiNearby } = place ?? {};
   const travel = card.querySelector('.card-travel');
   const walk = travel.querySelector('.card-walk');
@@ -365,7 +446,9 @@ function makeCard(note) {
 
 function render() {
   const term = query.value.trim().toLocaleLowerCase();
-  const results = notes.filter(note => (selectedCategory === '全部' || note.category === selectedCategory) &&
+  updateCounts();
+  const localTime=localMinutes(new Date());
+  const results = notes.filter(note => matchesOpen(placesByTitle.get(note.title)?.id,localTime) && (selectedCategory === '全部' || note.category === selectedCategory) &&
     note.title.toLocaleLowerCase().includes(term));
   const onHome = selectedCategory === '全部' && !term;
   let shown = results;
@@ -382,6 +465,7 @@ function render() {
   cards.replaceChildren(...shown.map(makeCard));
   count.textContent = results.length + ' 条笔记';
   empty.hidden = results.length !== 0;
+  empty.textContent=onlyOpen.checked?'暂无符合条件的营业中地点，可关闭筛选查看时间待核实的地点。':'没有匹配结果，试试标题里的关键词。';
 }
 
 function selectCategory(category) {

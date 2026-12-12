@@ -25,16 +25,20 @@
 <link rel="image_src" href="https://victorr.cv/media/minsk-share-square.jpg">
 <link rel="stylesheet" href="./site.css?v=22">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=17">
-<script src="./notes.js?v=25" defer></script>
-<script src="./map-places.js?v=17" defer></script>
-<script defer src="./hours.js"></script>
-<script defer src="./visit.js"></script>
-<script src="./site.js?v=23" defer></script>
+<link rel="stylesheet" href="./planner.css?v=18">
+<script src="./notes.js?v=26" defer></script>
+<script src="./map-places.js?v=18" defer></script>
+<script defer src="./hours.js?v=2"></script>
+<script defer src="./visit.js?v=2"></script>
+<script src="./site.js?v=24" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=22" defer></script>
-<script defer src="./community.js?v=4"></script>
-<link rel="stylesheet" href="./signature.css">
+<link rel="stylesheet" href="./vendor/cluster/MarkerCluster.css">
+<script defer src="./vendor/cluster/leaflet.markercluster.js"></script>
+<script src="./planner.js?v=23" defer></script>
+<script defer src="./community.js?v=5"></script>
+<link rel="stylesheet" href="./signature.css?v=2">
+<link rel="stylesheet" href="./life.css?v=1">
+<script defer src="./life.js?v=1"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
@@ -56,19 +60,23 @@
       <img src="./media/minsk-gates.webp" srcset="./media/preview/minsk-gates.webp 850w, ./media/minsk-gates.webp 1800w" sizes="(max-width: 720px) 94vw, (max-width: 1320px) 92vw, 1220px" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
-  <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>地点纠错</a></nav>
+  <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>反馈</a><a href="./board.html">信息板</a><button class="account-btn">登录 / 注册</button></nav>
+  <aside class="pin" hidden></aside>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
     <div class="map-toolbar">
       <button type="button" id="map-campus">以 BNTU 为中心</button>
       <button type="button" id="map-all">查看全部点位</button>
+      <button id="locate" type="button" aria-pressed="false">◎ 我的位置</button>
     </div>
+    <p id="nearby" role="status"></p>
     <ul id="map-legend" class="map-legend" aria-labelledby="map-filter-label"></ul>
     <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
   </section>
   <section class="directory" id="directory" aria-label="地点卡片">
     <div class="filters" id="filters" role="group" aria-label="按类别筛选卡片"></div>
     <div class="directory-tools">
+      <label class="open-switch"><input type="checkbox" id="only-open">仅营业中</label>
       <p class="count" id="count" role="status"></p>
       <label class="search">
         <span class="search-icon" aria-hidden="true"></span>
@@ -83,7 +91,7 @@
 </main>
 <button id="return-top" hidden type="button" aria-label="返回顶部" title="返回顶部">↑</button>
 <footer class="shell footer">
-  <p>Made with love by <button type="button" id="signature">Victor</button></p>
+  <p>Made with love by Victor</p>
   <button type="button" id="admin" hidden>退出登录</button>
   <span id="admin-status" role="status"></span>
 </footer>
@@ -96,10 +104,10 @@
     <div class="note-body">
       <div class="card-meta"><p class="category" id="note-category"></p><span class="business"></span></div>
       <h2 id="note-title"></h2>
-      <p class="note-lead" id="note-summary"></p>
+      <p class="metrics" hidden></p><p class="note-lead" id="note-summary"></p>
       <div class="note-share">
         <button type="button" id="note-copy">复制链接分享给好友</button>
-        <a id="note-feedback" title="提交地点纠错">信息有误</a>
+        <a id="note-feedback" title="提交反馈">反馈</a>
         <button id="see-comments" type="button">地点评论</button>
         <span id="note-copy-status" role="status"></span>
         <input id="note-share-url" aria-label="地点分享链接" type="text" readonly hidden>
@@ -149,9 +157,9 @@
       <ul class="note-sources" id="note-sources"></ul>
       <section id="comments" aria-labelledby="comments-title">
         <h3 id="comments-title">地点评论</h3>
-        <p class="note-checked">公开留言，昵称由访客自填。请勿留下个人联系方式。</p>
-        <form id="comment-form" method="post">
-          <input name="nickname" aria-label="评论昵称" maxlength="20" placeholder="你的昵称" required autocomplete="nickname">
+        <p class="note-checked">评论公开显示用户名，请勿留下个人联系方式。</p>
+        <button class="auth-gate" type="button">登录后评论或评分</button><form data-gated hidden id="comment-form" method="post">
+          <fieldset class="stars"><legend>评分（可选）</legend><label><input type="radio" name="stars" value="1" aria-label="1 星"><span>★</span></label><label><input type="radio" name="stars" value="2" aria-label="2 星"><span>★</span></label><label><input type="radio" name="stars" value="3" aria-label="3 星"><span>★</span></label><label><input type="radio" name="stars" value="4" aria-label="4 星"><span>★</span></label><label><input type="radio" name="stars" value="5" aria-label="5 星"><span>★</span></label><label class="clear-star"><input type="radio" name="stars" value="" checked>不评分</label></fieldset>
           <textarea name="message" aria-label="评论内容" maxlength="400" rows="3" placeholder="去过这里吗？分享一下你的体验…" required></textarea>
           <button>发布评论</button>
         </form>
@@ -173,7 +181,7 @@
     <div class="card-text">
       <div class="card-meta"><p class="category"></p><span class="business"></span></div>
       <h3></h3>
-      <p class="summary"></p>
+      <p class="metrics" hidden></p><p class="summary"></p>
       <p class="place"></p>
       <p class="card-travel" hidden>
         <span class="card-walk" hidden></span>

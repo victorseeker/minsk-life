@@ -45,6 +45,7 @@ function drawStatus(el,id,now){
   el.textContent=text;
 }
 function updateStatuses(){
+  document.dispatchEvent(new Event('clock-refresh'));
   const now=localMinutes(new Date());
   document.querySelectorAll('[data-hours]').forEach(el=>drawStatus(el,el.dataset.hours,now));
 }
