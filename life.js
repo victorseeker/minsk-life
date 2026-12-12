@@ -24,7 +24,7 @@ function account(){
  d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2>
  <form method="post"><input aria-label="用户名" name="name" autocomplete="username" placeholder="用户名" required minlength="2" maxlength="16" autofocus>
  <input aria-label="密码" name="password" autocomplete="current-password" type="password" placeholder="密码" required minlength="8" maxlength="128">
- <p class="help">用户名可用中英文、数字、下划线和短横线，2–16 个字符。用户名不区分大小写，不能包含 admin 或管理员。密码至少 8 位，请妥善保存。</p>
+ <p class="help">用户名 2–16 位，密码至少 8 位</p>
  <button type="submit">登录</button></form><button class="swap"></button><p role="alert"></p>`;
  document.body.append(d);
  const form=d.querySelector('form'), title=d.querySelector('h2'), swap=d.querySelector('.swap'), error=d.querySelector('[role=alert]');
