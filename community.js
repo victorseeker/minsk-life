@@ -29,6 +29,7 @@ function setAdmin(value){
 }
 async function request(path,body){
  const headers={};
+ const sentOwner=token;
  if(path==='/admin') headers.Authorization='Bearer '+token;
  else if(body&&path!=='/login'&&path!=='/signin'&&path!=='/register'){
   const key=token||localStorage.getItem('mlUser');
@@ -38,7 +39,9 @@ async function request(path,body){
  const response=await fetch(api+path,{headers,method:body?'POST':'GET',body:JSON.stringify(body),signal:AbortSignal.timeout(12000)});
  if(response.status===401){
   if(['/signin','/login'].includes(path))throw Error('账号或密码不正确');
-  if(path==='/admin'||token)setAdmin('');else setUser('','');
+  if(sentOwner){
+   if(token===sentOwner&&sessionStorage.getItem('mlAdmin')===sentOwner)setAdmin('');
+  }else if(!token&&headers['X-Member']===localStorage.getItem('mlUser'))setUser('','');
   throw Error('登录已失效，请重新登录');
  }
  if(response.status===403)throw Error('账号已停用或没有操作权限');
@@ -393,7 +396,11 @@ window.ML={loginOwner,logoutOwner,request,api,add,explain,get admin(){return !!t
 async function start(){
  token=sessionStorage.getItem('mlAdmin')||'';
  if(token){
-  try{await request('/admin',{action:'check'})}catch{setAdmin('')}
+  // Only an explicit 401 for this session invalidates it (handled in request).
+  for(const button of document.querySelectorAll('.account-btn'))button.textContent='Victor';
+  try{await request('/admin',{action:'check'})}catch{
+   // Preserve the session during temporary outages. The server checks each action.
+  }
  }
  setAdmin(token);
  if(!token&&localStorage.getItem('mlUser')){
