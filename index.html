@@ -31,6 +31,8 @@
 <script src="./site.js?v=22" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./planner.js?v=19" defer></script>
+<script defer src="./community.js?v=3"></script>
+<link rel="stylesheet" href="./signature.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
@@ -78,7 +80,9 @@
   </section>
 </main>
 <footer class="shell footer">
-  <p>Made with love by Victor</p>
+  <p>Made with love by <button type="button" id="signature">Victor</button></p>
+  <button type="button" id="admin" hidden>退出登录</button>
+  <span id="admin-status" role="status"></span>
 </footer>
 <dialog class="note-dialog" id="note-detail" aria-labelledby="note-title">
   <form method="dialog" class="note-dismiss">

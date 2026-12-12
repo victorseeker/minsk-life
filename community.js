@@ -1,7 +1,8 @@
+(() => {
 'use strict';
 const api=location.origin==='http://127.0.0.1:8097' ? 'http://127.0.0.1:8797' : 'https://minsk-life-community.a851799314.workers.dev';
 const $=selector=>document.querySelector(selector);
-const form=$('form'), login=$('#login'), admin=$('#admin'), notice=$('#status');
+const form=$('.community > form, .community details form'), admin=$('#admin'), notice=$('#status');
 const chat=$('#messages'), list=chat||$('#reports'), endpoint=chat?'/messages':'/reports';
 const names=new Map();
 let token=sessionStorage.getItem('mlAdmin')||'', cursor=0, revision=0, lastChat='';
@@ -9,7 +10,7 @@ function setAdmin(value){
  token=value;
  if(token) sessionStorage.setItem('mlAdmin',token);
  else sessionStorage.removeItem('mlAdmin');
- admin.textContent=token?'Victor · 退出登录':'管理员登录';
+ admin.hidden=!token;
 }
 async function request(path,body){
  const headers={};
@@ -65,6 +66,7 @@ function render(item){
  return row;
 }
 async function load(more=false){
+ if(!list)return;
  const seq=++revision;
  try{
   const data=await request(endpoint+(more?'?before='+cursor:''));
@@ -91,56 +93,107 @@ async function load(more=false){
   notice.textContent=explain(e);notice.dataset.offline='1';
  }
 }
-if(chat){
- form.elements.nickname.value=localStorage.getItem('mlNickname')||'';
- setInterval(()=>{if(!document.hidden)load()},8000);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-}else{
- const select=form.elements.place;
- for(const {id,title} of window.minskMapPlaces.entries){
-  names.set(id,title);select.add(new Option(title,id));
- }
- const place=new URLSearchParams(location.search).get('place');
- if(names.has(place)){select.value=place;$('#new').open=true}
- $('#more').onclick=()=>load(true);
-}
-form.onsubmit=async event=>{
- event.preventDefault();
- const data=Object.fromEntries(new FormData(form));
- if(Object.values(data).some(value=>!value.trim())){notice.textContent='请填写完整内容';return}
- const submit=form.querySelector('button');
- submit.disabled=true;
- try{
-  await request(endpoint,data);
-  if(chat){
-   form.elements.message.value='';localStorage.setItem('mlNickname',data.nickname);
-   notice.textContent='';list.scrollTop=list.scrollHeight;
-  }else{
-   form.reset();$('#new').open=false;notice.textContent='已公开提交，感谢纠错！';
+if(list){
+ if(chat){
+  form.elements.nickname.value=localStorage.getItem('mlNickname')||'';
+  setInterval(()=>{if(!document.hidden)load()},8000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+ }else{
+  const select=form.elements.place;
+  for(const {id,title} of window.minskMapPlaces.entries){
+   names.set(id,title);select.add(new Option(title,id));
   }
-  await load();
- }catch(e){notice.textContent=explain(e)}
- finally{submit.disabled=false}
+  const place=new URLSearchParams(location.search).get('place');
+  if(names.has(place)){select.value=place;$('#new').open=true}
+  $('#more').onclick=()=>load(true);
+ }
+ form.onsubmit=async event=>{
+  event.preventDefault();
+  const data=Object.fromEntries(new FormData(form));
+  if(Object.values(data).some(value=>!value.trim())){notice.textContent='请填写完整内容';return}
+  const submit=form.querySelector('button');
+  submit.disabled=true;
+  try{
+   await request(endpoint,data);
+   if(chat){
+    form.elements.message.value='';localStorage.setItem('mlNickname',data.nickname);
+    notice.textContent='';list.scrollTop=list.scrollHeight;
+   }else{
+    form.reset();$('#new').open=false;notice.textContent='已公开提交，感谢纠错！';
+   }
+   await load();
+  }catch(e){notice.textContent=explain(e)}
+  finally{submit.disabled=false}
+ };
+}
+
+const signature=$('#signature');
+const status=$('#admin-status');
+const dialog=document.createElement('dialog');
+dialog.id='admin-dialog';
+dialog.setAttribute('aria-labelledby','login-heading');
+dialog.innerHTML=`
+ <button type="button" aria-label="关闭登录" class="dismiss-login">×</button>
+ <h2 id="login-heading">管理员登录</h2>
+ <form id="login" method="post">
+  <input name="username" placeholder="管理员账号" aria-label="管理员账号" autocomplete="username" required autofocus>
+  <input name="password" type="password" placeholder="密码" aria-label="密码" autocomplete="current-password" required>
+  <button type="submit">登录</button>
+  <p role="alert"></p>
+ </form>`;
+document.body.append(dialog);
+const login=$('#login');
+const error=login.querySelector('p');
+const submit=login.querySelector('button');
+let clicks=0, lastTap=0;
+signature.onclick=()=>{
+ const now=performance.now();
+ clicks=now-lastTap<1200?clicks+1:1;
+ lastTap=now;
+ if(clicks<5)return;
+ clicks=0;
+ if(token){admin.focus();return}
+ status.textContent='';
+ dialog.showModal();
 };
+dialog.querySelector('.dismiss-login').onclick=()=>dialog.close();
+dialog.onclose=()=>{login.reset();error.textContent=''};
 admin.onclick=async()=>{
- if(!token){login.hidden=!login.hidden;if(!login.hidden)login.elements.username.focus();return}
- try{await request('/admin',{action:'logout'})}catch(e){notice.textContent=explain(e)}
- setAdmin('');await load();
+ admin.disabled=true;
+ try{
+  await request('/admin',{action:'logout'});
+  setAdmin('');
+  status.textContent='已退出登录';
+ }catch(e){status.textContent=explain(e)}
+ finally{admin.disabled=false}
+ await load();
 };
 login.onsubmit=async event=>{
  event.preventDefault();
- const error=login.querySelector('p');
+ if(submit.disabled)return;
  error.textContent='';
+ submit.disabled=true;
  try{
   const data=await request('/login',Object.fromEntries(new FormData(login)));
-  setAdmin(data.token);login.reset();login.hidden=true;
-  await load();window.scrollTo(0,0);
- }catch(e){error.textContent=explain(e)}
+  if(!dialog.open)return;
+  setAdmin(data.token);
+  dialog.close();
+  status.textContent='已登录';
+  if(list){await load();window.scrollTo(0,0)}
+ }catch(e){if(dialog.open)error.textContent=explain(e)}
+ finally{submit.disabled=false}
 };
 async function start(){
- if(token){
+ const saved=sessionStorage.getItem('mlAdmin')||'';
+ token=saved;
+ if(saved){
   try{await request('/admin',{action:'check'})}catch{setAdmin('')}
  }
- setAdmin(token);await load();
+ setAdmin(token);
+ await load();
 }
+window.addEventListener('pageshow',event=>{
+ if(event.persisted){status.textContent='';start()}
+});
 start();
+})();

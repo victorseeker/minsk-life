@@ -1,0 +1,14 @@
+.footer p { color:inherit; font:inherit; }
+#signature,#admin { width:auto; border:0; background:transparent; color:inherit; padding:0; }
+#signature { font:inherit; min-height:44px; min-width:44px; touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
+#admin,#admin-status { font:14px/1.5 system-ui,sans-serif; color:var(--accent); }
+#admin { text-decoration:underline; text-underline-offset:3px; margin-right:8px; }
+#admin-dialog { color:var(--ink); background:var(--paper); width:min(360px,90%); padding:28px 24px; border:none; border-radius:12px; }
+#admin-dialog::backdrop { background:rgb(32 25 19 / .68); }
+#login-heading { font:600 1.4rem var(--serif); margin:0; }
+#admin-dialog .dismiss-login { position:absolute; top:10px; right:10px; padding:0; width:44px; height:44px; font-size:24px; color:inherit; border:none; background:none; }
+#login { display:grid; gap:14px; margin-top:22px; }
+#login input,#login button { width:100%; min-width:0; background:#fffcf6; color:var(--ink); border:1px solid var(--rule); padding:12px; border-radius:6px; font:16px/1.4 system-ui,sans-serif; }
+#login button { background:var(--accent); color:white; border:none; }
+#login p { color:var(--accent); font-size:14px; }
+#login p:empty { display:none; }

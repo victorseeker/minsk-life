@@ -4,9 +4,10 @@
 <title>Minsk Life · Feedback</title>
 <link rel="icon" href="./favicon.ico">
 <link rel="stylesheet" href="./site.css?v=19">
-<link rel="stylesheet" href="./community.css?v=2">
+<link rel="stylesheet" href="./community.css?v=3">
 <script defer src="./map-places.js?v=15"></script>
-<script defer src="./community.js?v=2"></script>
+<script defer src="./community.js?v=3"></script>
+<link rel="stylesheet" href="./signature.css">
 </head><body><main class="community">
 <nav><a href="./">Minsk <i>Life</i></a></nav>
 <div class="page-title"><h1>地点纠错</h1><a class="home-link" href="./"><span aria-hidden="true">←</span> 返回首页</a></div>
@@ -21,11 +22,9 @@
 <p id="status" role="status"></p>
 <section id="reports" aria-label="公开反馈">正在加载…</section>
 <button id="more" hidden>查看更多</button>
-<footer>
-<button id="admin">管理员登录</button>
-<form method="post" id="login" hidden>
-<input name="username" placeholder="管理员账号" aria-label="管理员账号" autocomplete="username" required>
-<input name="password" type="password" placeholder="密码" aria-label="密码" autocomplete="current-password" required>
-<button>登录</button><p role="alert"></p>
-</form></footer>
+<footer class="footer">
+  <p>Made with love by <button type="button" id="signature">Victor</button></p>
+  <button type="button" id="admin" hidden>退出登录</button>
+  <span id="admin-status" role="status"></span>
+</footer>
 </main></body></html>
