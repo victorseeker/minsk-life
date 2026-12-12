@@ -157,16 +157,9 @@ button { cursor: pointer; }
 .map-links :is(a, button):hover { border-color: var(--accent); color: var(--accent); }
 #note-address-copy-status:not(:empty) { flex-basis: 100%; }
 .note-tip { margin-top: 21px; padding: 4px 0 4px 13px; border-left: 2px solid var(--accent); color: var(--muted); font-size: .9rem; }
-.gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 10px; }
-.gallery-grid figure { min-width: 0; }
-.gallery-grid figure > button { border:0; padding:0; width:100%; cursor:zoom-in; display: block; overflow: hidden; background: var(--wash); }
-.gallery-grid img { display: block; width: 100%; aspect-ratio: 1.5; object-fit: cover; }
-.gallery-grid figcaption { margin-top: 5px; color: var(--muted); font-size: .75rem; }
-.gallery-grid figcaption span { display: block; color: var(--ink); font-size: .82rem; }
-.gallery-links, .note-sources { display: flex; flex-wrap: wrap; gap: 6px 15px; color: var(--muted); font-size: .84rem; }
-.gallery-links:not(:empty) { margin-top: 10px; }
+.note-sources { display: flex; flex-wrap: wrap; gap: 6px 15px; color: var(--muted); font-size: .84rem; }
 .note-sources { list-style: none; padding: 0; margin: 0; }
-.note-body :where(.gallery-grid, .gallery-links, .note-sources) a { text-underline-offset: .19em; }
+.note-body :where(.note-sources) a { text-underline-offset: .19em; }
 .empty { padding-block: 28px; color: var(--muted); }
 .footer { padding-block: 23px 35px; border-top: 1px solid var(--rule); color: var(--muted); font: italic .95rem/1.5 Georgia, serif; text-align: center; }
 
@@ -191,7 +184,6 @@ button { cursor: pointer; }
   .card { grid-column: 1 / -1; }
   .card-image { aspect-ratio: 1.66; }
   .card h3 { font-size: 1.36rem; }
-  .gallery-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .card-image img { transition: none; }
@@ -277,3 +269,5 @@ button { cursor: pointer; }
 #week-fields input { font:16px/1.5 system-ui; padding:7px; border-radius:5px; background:#fffaf1; border:1px solid var(--rule); flex:1; min-width:0; }
 #hours-editor button { padding:8px 12px; border-radius:5px; color:white; background:var(--accent); border:0; margin:8px 6px 0 0; }
 #hours-editor :is(#hours-repeat,#hours-reset) { color:var(--ink); background:var(--wash); }
+
+#viewer .photo-credit:not(:empty){position:absolute;right:12px;bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100% - 110px);padding:6px 10px;background:#12110fc9;color:#fff;border-radius:6px;font-size:12px;overflow-wrap:anywhere}

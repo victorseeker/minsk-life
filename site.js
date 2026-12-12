@@ -114,7 +114,17 @@ function photoDeck(container, start, large) {
   count.className = 'photo-count';
   let index = start;
   const total = currentPhotos.length;
-  const display = () => { count.textContent = (index + 1) + ' / ' + total; };
+  const credit = large ? document.createElement('div') : null;
+  if (credit) credit.className = 'photo-credit';
+  const display = () => {
+    count.textContent = (index + 1) + ' / ' + total;
+    if (!credit) return;
+    const photo = currentPhotos[index];
+    credit.replaceChildren();
+    if (!photo?.source || !photo.credit) return;
+    credit.append(externalLink(photo.credit, photo.source));
+    if (photo.licenseUrl) credit.append(' · ', externalLink(photo.license, photo.licenseUrl));
+  };
   function go(next, animate = true) {
     index = (next + total) % total;
     const smooth = animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -154,6 +164,7 @@ function photoDeck(container, start, large) {
   };
   const move = delta => { reset(); go(index + delta); };
   container.replaceChildren(track);
+  if (credit) container.append(credit);
   if (total > 1) {
     container.append(count);
     for (const delta of [-1, 1]) {
@@ -204,36 +215,6 @@ viewer.addEventListener('close', () => {
   fullDeck = null;
 });
 detail.addEventListener('close', () => { if (viewer.open) viewer.close(); });
-
-function renderGallery(note) {
-  const gallery = detail.querySelector('.note-gallery');
-  const photos = note.gallery ?? [];
-  const albums = note.photoLinks ?? [];
-  gallery.hidden = photos.length === 0 && albums.length === 0;
-  gallery.querySelector('.gallery-links').replaceChildren(...albums.map(([label, url]) => externalLink(label, url)));
-  gallery.querySelector('.gallery-grid').replaceChildren(...photos.map((photo, index) => {
-    const figure = document.createElement('figure');
-    const image = document.createElement('img');
-    image.src = photo.image;
-    image.alt = photo.description;
-    image.loading = 'lazy';
-    image.decoding = 'async';
-    const enlarge = document.createElement('button');
-    enlarge.type = 'button';
-    enlarge.onclick = () => enlargePhoto(index + Number(Boolean(note.image)));
-    enlarge.setAttribute('aria-label', '放大查看：' + photo.description);
-    enlarge.append(image);
-    const caption = document.createElement('figcaption');
-    const description = document.createElement('span');
-    description.textContent = photo.description;
-    caption.append(description, externalLink(photo.credit, photo.source));
-    if (photo.licenseUrl) {
-      caption.append(' · ', externalLink(photo.license, photo.licenseUrl));
-    }
-    figure.append(enlarge, caption);
-    return figure;
-  }));
-}
 
 function openNote(note) {
   const place = placesByTitle.get(note.title);
@@ -303,13 +284,12 @@ function openNote(note) {
   }
 
   for (const link of maps.children) addIcon(link, 'route');
-  renderGallery(note);
 
   const sources = detail.querySelector('#note-sources');
   const originals = note.originals.map((original, index) => [
     note.originals.length === 1 ? '小红书原帖' : '小红书原帖 ' + (index + 1), original
   ]);
-  const sourceLinks = [...note.sources, ...originals];
+  const sourceLinks = [...note.sources, ...originals, ...(note.photoLinks ?? [])];
   if (place?.walkFromCampus || place?.taxiFromCampus) {
     sourceLinks.push(['路线时间估算 · FOSSGIS / OpenStreetMap', 'https://routing.openstreetmap.de/about.html']);
   }
