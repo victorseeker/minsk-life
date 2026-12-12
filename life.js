@@ -18,54 +18,34 @@ function showDaily(claimed=false){
  dailyClaim.querySelector('span').textContent=claimed?'今日已签到':'签到 +1 金币';
  claimNotice.textContent='';
 }
+const balance=$('.coin-count');
 async function refreshWallet(claim=false){
  if(claiming)return;
- const boxes=all('.wallet');
- if(!boxes.length&&!dailyClaim)return;
  const seq=++walletSeq;
- for(const box of boxes)box.hidden=!ML.name||!!box.closest('dialog')?.querySelector('.rename-btn[hidden]');
- if(!ML.name||ML.admin)showDaily();
- if(!ML.name)return;
- if(ML.admin){
-  for(const box of boxes)box.textContent='管理员免费发布';
+ if(!ML.name||ML.admin){
+  balance.hidden=true;
+  balance.textContent='';
+  showDaily();
   return;
  }
  if(claim){
   claiming=true;
-  if(dailyClaim){dailyClaim.disabled=true;claimNotice.textContent=''}
-  for(const b of all('.wallet button'))b.disabled=true;
+  dailyClaim.disabled=true;
+  claimNotice.textContent='';
  }
  try{
   const info=await request(claim?'/checkin':'/wallet',{});
-  if(seq!==walletSeq)return;
+  if(seq!==walletSeq||!ML.name||ML.admin)return;
+  balance.textContent=info.balance+' 金币';
+  balance.hidden=false;
   showDaily(info.claimed);
-  if(dailyClaim&&info.earned)claimNotice.textContent='已领取 1 金币，余额 '+info.balance+' 金币';
-  for(const box of all('.wallet')){
-   box.replaceChildren();
-   const line=add(box,'div','');
-   line.className='wallet-line';
-   add(line,'strong',info.balance+' 金币');
-   if(box.closest('dialog')){
-    const list=add(box,'details','');
-    add(list,'summary','最近收支');
-    const names={welcome:'注册赠送',daily:'每日签到',post:'信息板发布',admin:'管理员调整'};
-    for(const item of info.entries){
-     const row=add(list,'div','');
-     const date=new Date(item.created).toLocaleDateString('zh-CN',{timeZone:'Europe/Minsk',month:'numeric',day:'numeric'});
-     add(row,'span',date+'　'+names[item.kind]);
-     add(row,'b',(item.delta>0?'+':'')+item.delta);
-    }
-   }
-  }
+  if(info.earned&&claimNotice)claimNotice.textContent='已领取 1 金币';
  }catch(err){
   if(seq!==walletSeq)return;
+  balance.hidden=true;
   if(dailyClaim){
    dailyClaim.disabled=false;
    if(claim)claimNotice.textContent=explain(err);
-  }
-  for(const box of all('.wallet')){
-   box.textContent=explain(err)+' ';
-   add(box,'button','重试').onclick=()=>refreshWallet();
   }
  }finally{if(claim)claiming=false}
 }
@@ -93,7 +73,7 @@ function account(){
  const d=document.createElement('dialog');
  d.className='account-box';
  d.setAttribute('aria-label','账号');
- d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2><section class="wallet" hidden></section>
+ d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2>
  <button class="rename-btn" hidden>修改用户名</button>
  <form method="post"><input aria-label="用户名" name="name" autocomplete="username" placeholder="用户名" required minlength="2" maxlength="16" autofocus>
  <input aria-label="密码" name="password" autocomplete="current-password" type="password" placeholder="密码" required minlength="8" maxlength="128">
@@ -114,7 +94,6 @@ function account(){
  const refresh=()=>{
   error.textContent='';
   rename.hidden=!ML.name||renaming;
-  d.querySelector('.wallet').hidden=renaming||!ML.name;
   form.elements.name.placeholder=renaming?'新用户名':'用户名';
   form.elements.password.placeholder=renaming?'当前密码':'密码';
   form.elements.name.setAttribute('aria-label',form.elements.name.placeholder);
@@ -122,7 +101,7 @@ function account(){
   title.textContent=renaming?'修改用户名':ML.name|| (register?'注册账号':'登录 Minsk Life');
   form.hidden=!!ML.name&&!renaming;
   form.querySelector('.help').hidden=!register&&!renaming;
-  if(renaming)form.querySelector('.help').textContent='2–16 位。历史发言同步改名，其他设备需重新登录。';
+  if(renaming)form.querySelector('.help').textContent='改名后，其他设备请重新登录。';
   form.elements.password.autocomplete=register?'new-password':'current-password';
   form.querySelector('button').textContent=renaming?'保存新用户名':register?'注册并登录':'登录';
   swap.textContent=renaming?'取消':ML.name?'退出登录':register?'已有账号，去登录':'没有账号？注册';
@@ -167,7 +146,7 @@ function account(){
   }catch(err){error.textContent=explain(err)}
   finally{form.querySelector('button').disabled=swap.disabled=false}
  };
- refresh();d.showModal();if(ML.name)refreshWallet();
+ refresh();d.showModal();
 }
 all('.account-btn,.auth-gate').forEach(el=>el.onclick=account);
 document.addEventListener('identity',identity);

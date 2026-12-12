@@ -36,8 +36,8 @@
 <script src="./planner.js?v=24" defer></script>
 <script defer src="./community.js?v=10"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
-<link rel="stylesheet" href="./life.css?v=8">
-<script defer src="./life.js?v=11"></script>
+<link rel="stylesheet" href="./life.css?v=9">
+<script defer src="./life.js?v=12"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
@@ -59,7 +59,7 @@
       <img src="./media/minsk-gates.webp" srcset="./media/preview/minsk-gates.webp 850w, ./media/minsk-gates.webp 1800w" sizes="(max-width: 720px) 94vw, (max-width: 1320px) 92vw, 1220px" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
-  <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>反馈</a><a href="./board.html"><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM7 9h10M7 14h6"/></svg>信息板</a><button id="daily-claim" type="button" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg><span>签到 +1 金币</span></button><button class="account-btn">登录 / 注册</button></nav>
+  <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>反馈</a><a href="./board.html"><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM7 9h10M7 14h6"/></svg>信息板</a><button id="daily-claim" type="button" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg><span>签到 +1 金币</span></button><span class="account-group"><button class="account-btn">登录 / 注册</button><span class="coin-count" aria-live="polite" hidden></span></span></nav>
   <p id="claim-notice" role="status"></p>
   <aside class="pin" hidden></aside>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">

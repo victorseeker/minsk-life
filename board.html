@@ -8,15 +8,14 @@
 
 <script defer src="./community.js?v=10"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
-<link rel="stylesheet" href="./life.css?v=8">
-<script defer src="./life.js?v=11"></script>
+<link rel="stylesheet" href="./life.css?v=9">
+<script defer src="./life.js?v=12"></script>
 </head><body><main class="community">
-<nav><button class="account-btn">登录 / 注册</button></nav><aside class="pin" hidden></aside>
+<nav><span class="account-group"><button class="account-btn">登录 / 注册</button><span class="coin-count" aria-live="polite" hidden></span></span></nav><aside class="pin" hidden></aside>
 <div class="page-title"><h1>信息板</h1><a class="home-link" href="./">← 返回首页</a></div>
 <div class="tabs" id="sections"><button>二手交易</button><button>租房</button><button>拼车</button></div>
 <p>公开信息，请自行核实。请勿公开证件、家庭门牌或银行资料。</p>
 <p class="cost-info">注册送 5 金币，发布每条信息需 10 金币。</p>
-<section class="wallet" hidden aria-label="我的金币"></section>
 <details id="publish"><summary>＋ 发布信息</summary>
 <button class="auth-gate" type="button">请登录后发布</button>
 <form id="listing-form" method="post" data-gated hidden>
