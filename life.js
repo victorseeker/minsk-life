@@ -239,7 +239,6 @@ if(!document.querySelector('#dashboard')){
  dock.className='dock';
  for(const [label,url,path] of [
  ['首页','./','M3 11 12 3l9 8v10h-7v-7h-4v7H3Z'],
- ['地图','./#map-panel','M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 1 0-6 0'],
  ['聊天室','./chat.html','M21 11a9 8 0 0 1-12 7.6L3 21l1.4-5.6A9 8 0 1 1 21 11Z'],
  ['信息板','./board.html','M3 4h18v16H3ZM7 9h10M7 14h6'],
  ['反馈','./feedback.html','M12 4H4v16h16v-8M10 11l9-9 3 3-9 9-4 1Z']]){
@@ -248,8 +247,10 @@ if(!document.querySelector('#dashboard')){
   dock.append(a);
  }
  document.body.append(dock);
- function track(){
-  for(const a of dock.children)a.classList.toggle('active',a.pathname===location.pathname&&a.hash===(location.hash==='#map-panel'?location.hash:''));
+ for(const a of dock.children){
+  if(a.pathname===location.pathname.replace(/index[.]html$/,'')){
+   a.classList.add('active');
+   a.setAttribute('aria-current','page');
+  }
  }
- track();window.addEventListener('hashchange',track);
 }
