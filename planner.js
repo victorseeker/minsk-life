@@ -98,7 +98,7 @@
   }
 
   function initMap() {
-    map = L.map(mapElement, { scrollWheelZoom: false });
+    map = L.map(mapElement, { scrollWheelZoom: true });
     const zoom = map.zoomControl;
     zoom.getContainer().querySelector('.leaflet-control-zoom-in').setAttribute('aria-label', '放大');
     zoom.getContainer().querySelector('.leaflet-control-zoom-out').setAttribute('aria-label', '缩小');
