@@ -170,12 +170,6 @@ button { cursor: pointer; }
 .empty { padding-block: 28px; color: var(--muted); }
 .footer { padding-block: 23px 35px; border-top: 1px solid var(--rule); color: var(--muted); font: italic .95rem/1.5 Georgia, serif; text-align: center; }
 
-@media (min-width: 1020px) {
-  .grid-home .card:first-child { grid-column: span 6; }
-  .grid-home .card:nth-child(2), .grid-home .card:nth-child(3) { grid-column: span 3; }
-  .grid-home .card:nth-child(-n+3) .card-image { height: clamp(188px, 20vw, 260px); aspect-ratio: auto; }
-  .grid-home .card:first-child h3 { font-size: clamp(1.7rem, 2.8vw, 2.25rem); }
-}
 @media (max-width: 1019px) {
   .shell { width: calc(100% - 56px); }
   .grid { gap: 26px 21px; }
