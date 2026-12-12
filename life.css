@@ -126,3 +126,26 @@ body:has(#dashboard[open]){overflow:hidden}
 .account-box .rename-btn:not([hidden])~.swap{width:100%;padding:10px 0}
 @media(max-width:760px){.community-links .account-group{margin-left:auto}}
 @media(max-width:380px){#daily-claim{padding:8px;gap:4px}.account-group .account-btn,.coin-count{padding-inline:7px}}
+
+/* Keep pointer-opened dialogs free of the page's default focus outline. */
+.account-box .close-auth,#dashboard .panel-close{
+ display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;line-height:1
+}
+.leaflet-container a.leaflet-popup-close-button{border-radius:50%}
+:is(.close-auth,.panel-close,.note-dismiss button,#viewer form button,.leaflet-popup-close-button,.map-expand){
+ -webkit-tap-highlight-color:transparent
+}
+:is(.close-auth,.panel-close,.note-dismiss button,#viewer form button,.leaflet-popup-close-button,.map-expand):focus{
+ outline:none
+}
+html:not(.keyboard-nav) .note-dismiss button:focus-visible:focus,
+html:not(.keyboard-nav) .card:focus-within,
+html:not(.keyboard-nav) :is(.close-auth,.panel-close,.leaflet-popup-close-button,.map-expand,#viewer form button):focus{
+ outline:none;box-shadow:none
+}
+.keyboard-nav :is(.close-auth,.panel-close,.note-dismiss button,#viewer form button,.leaflet-popup-close-button,.map-expand):focus-visible{
+ outline:2px solid var(--muted);outline-offset:-4px
+}
+.account-box input:focus,#dashboard :is(input,textarea,select):focus,.community :is(input,textarea,select):focus,#comment-form textarea:focus{
+ outline:none;border-color:var(--muted);box-shadow:inset 0 0 0 1px var(--muted)
+}

@@ -1,5 +1,9 @@
 (() => {
 'use strict';
+document.addEventListener('keydown',e=>{
+ if(e.key==='Tab'||e.key==='Enter'||e.key===' ')document.documentElement.classList.add('keyboard-nav');
+},true);
+document.addEventListener('pointerdown',()=>document.documentElement.classList.remove('keyboard-nav'),true);
 const $=s=>document.querySelector(s);
 const all=s=>[...document.querySelectorAll(s)];
 const {add,request,explain}=window.ML;
