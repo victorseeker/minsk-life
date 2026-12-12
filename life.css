@@ -61,3 +61,27 @@
 @media(max-width:760px){
  .community-links:before{content:"Minsk Life";font:italic 21px Georgia}
 }
+@media (prefers-color-scheme:dark){
+ :root{color-scheme:dark;--paper:#191b1c;--ink:#f4efe6;--rule:#535451;--wash:#26292a;--accent:#ffb394;--muted:#c6c4be}
+ .summary{color:#d7d4ce}
+ .map-legend button{background:var(--wash);border-color:#474b4a}
+ .map-legend button:hover{background:#343937}
+ .map-legend button[aria-pressed=true],.map-legend button[aria-pressed=true]:hover{background:#214a43;color:#effff9;border-color:#85d5bc}
+ .category-amount{opacity:1;color:var(--muted)}
+ .map-legend button[aria-pressed=true] small{color:#a1efd6}
+ .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.88)}
+ .leaflet-popup-content-wrapper,.leaflet-popup-tip,.leaflet-bar a,.leaflet-bar a:hover,.leaflet-container .leaflet-control-attribution{background:var(--wash);color:var(--ink)}
+ .leaflet-container .leaflet-popup a,.leaflet-container a.leaflet-popup-close-button,.leaflet-container .leaflet-control-attribution a{color:var(--accent)}
+ #places-map .map-expand{color:var(--ink)}
+ .business[data-state=open]{color:#87e3bb}
+ .business[data-state=soon]{color:#ffca81}
+ .community :is(input,select,textarea),#login input,#comment-form textarea,#week-fields input,.account-box input{background:var(--wash);color:var(--ink)}
+ input::placeholder,textarea::placeholder{color:#aeafaa;opacity:1}
+ #note-maps a:first-child,#comment-form button,#hours-editor button,#login button,.community summary,.community form button,.community #user-more,.community #board-more{color:var(--paper)}
+ .community #queue form button{color:var(--accent)}
+ .stars label{color:#8c928f}
+ .stars label:has(:checked),.stars label:has(~label:not(.clear-star) :checked){color:#ffca6a}
+ .stars .clear-star{color:var(--muted)}
+ #reports b{background:#483225;color:#ffcf9e}
+ #reports b.done{background:#1d4237;color:#adf3d0}
+}
