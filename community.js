@@ -97,7 +97,10 @@ function render(item){
  const row=document.createElement('article');
  row.entry=item;
  const head=add(row,'header','');
- if(chat) add(head,'strong',item.nickname+(item.registered?'':' · 游客'));
+ if(chat){
+  const author=add(head,'strong',item.nickname+(item.registered?'':' · 游客'));
+  if(item.isAdmin===1)add(author,'span','管理员').className='chat-admin-badge';
+ }
  else add(head,'b',item.resolved?'已处理':'待处理').className=item.resolved?'done':'';
  add(head,'time',new Date(item.created).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}));
  if(!chat){
