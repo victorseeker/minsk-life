@@ -146,7 +146,11 @@ async function updates(){
   if(seq!==publicSeq)return;
   for(const pin of all('.pin')){
    pin.hidden=!data.pin;
-   pin.textContent=data.pin?'公告 · '+data.pin:'';
+   if(!data.pin){pin.replaceChildren();continue}
+   if(pin.querySelector('span')?.textContent===data.pin)continue;
+   pin.replaceChildren();
+   add(pin,'strong','公告');
+   add(pin,'span',data.pin);
   }
   if($('#pin-form')&&!$('#pin-form').dataset.dirty){
    $('#pin-form').elements.body.value=data.pin;

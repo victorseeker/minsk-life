@@ -2,7 +2,11 @@
 .account-btn,.auth-gate,#sections button,.account-box button,#nearby button{width:auto;background:none;color:var(--accent);font:600 14px/1.5 system-ui;border:1px solid var(--rule);padding:9px 13px;border-radius:8px;overflow-wrap:anywhere}
 .account-btn{max-width:45%;font-size:14px}
 .auth-gate{display:block;margin:14px auto;width:100%;padding:14px}
-.pin,#reply,blockquote{white-space:pre-line;overflow-wrap:anywhere;border-left:3px solid var(--accent);background:var(--wash);padding:10px 14px;margin:14px 0;font-size:14px}
+.pin{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:14px;margin:16px 0;padding:14px 16px;background:var(--wash);border-radius:9px;color:var(--ink)}
+.pin strong{padding:2px 10px;background:var(--accent);color:var(--paper);font-size:15px;font-weight:750;letter-spacing:.06em;line-height:22px;border-radius:5px;white-space:nowrap}
+.pin span{font-size:16px;line-height:26px;overflow-wrap:anywhere;white-space:pre-line}
+@media(max-width:480px){.pin{gap:10px;padding:12px}.pin span{font-size:15px}}
+#reply,blockquote{white-space:pre-line;overflow-wrap:anywhere;border-left:3px solid var(--accent);background:var(--wash);padding:10px 14px;margin:14px 0;font-size:14px}
 .account-box{width:min(400px,92vw);padding:28px;border-radius:14px;border:none;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
 .account-box::backdrop{background:#15110fc2}
 .account-box h2{padding-right:26px;font:600 24px var(--serif)}
