@@ -1244,6 +1244,97 @@ window.minskMapPlaces = {
       ],
       "walkFromCampus": 3017,
       "taxiFromCampus": 438
+    },
+    {
+      "id": "city-printshop",
+      "title": "Карандаш 打印中心（吉卡洛街店）",
+      "points": [
+        {
+          "coordinates": [
+            53.916032,
+            27.587877
+          ],
+          "source": "https://yandex.by/maps/org/karandash/30998797997/"
+        }
+      ],
+      "walkFromCampus": 578,
+      "taxiFromCampus": 298
+    },
+    {
+      "id": "city-tsum",
+      "title": "ЦУМ 中央百货（雅库布·科拉斯广场）",
+      "points": [
+        {
+          "coordinates": [
+            53.916281,
+            27.585937
+          ],
+          "source": "https://yandex.by/maps/org/tsum/1058481112/"
+        }
+      ],
+      "walkFromCampus": 806,
+      "taxiFromCampus": 333
+    },
+    {
+      "id": "city-dana",
+      "title": "Dana Mall 购物中心",
+      "points": [
+        {
+          "coordinates": [
+            53.933853,
+            27.652223
+          ],
+          "source": "https://yandex.by/maps/org/dana_mall/23881345245/"
+        }
+      ],
+      "walkFromCampus": 3487,
+      "taxiFromCampus": 557
+    },
+    {
+      "id": "city-trinity",
+      "title": "三一郊区 · 河畔老街",
+      "points": [
+        {
+          "coordinates": [
+            53.908615,
+            27.55607
+          ],
+          "source": "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/"
+        }
+      ],
+      "walkFromCampus": 2625,
+      "taxiFromCampus": 432
+    },
+    {
+      "id": "city-hall",
+      "title": "自由广场与明斯克市政厅",
+      "points": [
+        {
+          "coordinates": [
+            53.903651,
+            27.556044
+          ],
+          "source": "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/"
+        }
+      ],
+      "walkFromCampus": 2788,
+      "taxiFromCampus": 430
+    },
+    {
+      "id": "city-kupala",
+      "title": "扬卡·库帕拉公园",
+      "points": [
+        {
+          "coordinates": [
+            53.906629,
+            27.567064
+          ],
+          "source": "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/"
+        }
+      ],
+      "walkFromCampus": 2010,
+      "taxiFromCampus": 288,
+      "taxiNearby": true
     }
   ],
   "archived": [

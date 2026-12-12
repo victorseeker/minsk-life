@@ -3462,5 +3462,270 @@ window.minskNotes = [
     "entrance": "雅库布·科拉斯街 31 号，一楼邮局入口。",
     "visitInfoCheckedOn": "2026-12-11",
     "russianAddress": "ул. Якуба Коласа, 31, Минск"
+  },
+  {
+    "category": "生活服务",
+    "title": "Карандаш 打印中心（吉卡洛街店）",
+    "summary": "从 BNTU 主楼步行约 10 分钟，适合赶作业、打海报或拍证件照。",
+    "place": "ул. Гикало, 3",
+    "tip": "地图和店铺目录列出的营业时间有出入，早课前或晚上去建议先联系门店。",
+    "originalTitle": "",
+    "image": "./media/city-printshop-1.webp",
+    "activities": "交课程设计前，先把文件存成 PDF，检查图框和比例。到店说明纸张大小、彩色还是黑白、单面还是双面。工程图要按原尺寸出图的话，可以说 «В масштабе 1:1, пожалуйста»。",
+    "price": "按纸张、尺寸、颜色和份数报价。整本打印前可以先问 «Сколько стоит распечатать весь файл?»（整个文件打出来多少钱？）。",
+    "address": "ул. Гикало, 3，明斯克",
+    "destination": "Карандаш, ул. Гикало, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/karandash/30998797997/",
+    "sources": [
+      [
+        "Карандаш 官网",
+        "https://www.karandash.by/"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/karandash/30998797997/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/karandash/30998797997/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "russianAddress": "ул. Гикало, 3, Минск"
+  },
+  {
+    "category": "购物",
+    "title": "ЦУМ 中央百货（雅库布·科拉斯广场）",
+    "summary": "从学校沿独立大道走到科拉斯广场，顺路补齐宿舍用品。",
+    "place": "просп. Независимости, 54",
+    "tip": "ЦУМ 和市中心的 ГУМ 是两家百货。约朋友见面时，发定位比只说“百货大楼”更准。",
+    "originalTitle": "",
+    "image": "./media/city-tsum-1.webp",
+    "activities": "想买毛巾、床品和餐具，先找家居用品区。准备带回国的小礼物，可以看看白俄罗斯产的亚麻织品。逛完沿广场走到吉卡洛街，还能顺路打印材料。",
+    "price": "免费入场，商品按柜台标价购买。",
+    "address": "просп. Независимости, 54，明斯克",
+    "destination": "ЦУМ, просп. Независимости, 54, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tsum/1058481112/",
+    "sources": [
+      [
+        "ЦУМ 官网",
+        "https://tsum.by/"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/tsum/1058481112/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tsum/1058481112/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/city-tsum-2.webp",
+        "description": "商场内的商品柜台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tsum/1058481112/gallery/"
+      },
+      {
+        "image": "./media/city-tsum-3.webp",
+        "description": "店内陈列",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tsum/1058481112/gallery/"
+      }
+    ],
+    "russianAddress": "просп. Независимости, 54, Минск",
+    "openingHours": "周一、周二 09:00–21:00，周三至周六 09:00–22:00，周日 10:00–21:00。"
+  },
+  {
+    "category": "购物",
+    "title": "Dana Mall 购物中心",
+    "summary": "看完国家图书馆的日落，步行去商场吃晚饭、逛服装店。",
+    "place": "ул. Петра Мстиславца, 11",
+    "tip": "周末饭点，先在美食区找好座位再分头点餐。",
+    "originalTitle": "",
+    "image": "./media/city-dana-1.webp",
+    "activities": "坐地铁到 Восток 站。想给冬天添件外套，可以从服装店开始逛，饿了就上三楼的美食区。打算去国家图书馆观景台的话，先留好日落前的时间，再回来慢慢吃饭。",
+    "price": "商场免费入内，餐饮和购物另付。",
+    "address": "ул. Петра Мстиславца, 11，明斯克",
+    "destination": "Dana Mall, ул. Петра Мстиславца, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/dana_mall/23881345245/",
+    "sources": [
+      [
+        "Dana Mall 官网",
+        "https://dana-mall.com/"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/dana_mall/23881345245/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/dana_mall/23881345245/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/city-dana-4.webp",
+        "description": "商场扶梯与中庭",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/dana_mall/23881345245/gallery/"
+      },
+      {
+        "image": "./media/city-dana-3.webp",
+        "description": "服装店入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/dana_mall/23881345245/gallery/"
+      }
+    ],
+    "russianAddress": "ул. Петра Мстиславца, 11, Минск",
+    "openingHours": "商场每天 10:00–22:00，个别店铺营业时间不同。"
+  },
+  {
+    "category": "景点公园",
+    "title": "三一郊区 · 河畔老街",
+    "summary": "老城里的彩色小楼与砖砌拱门，傍晚过河能拍到成排倒影。",
+    "place": "Старовиленская ул., 10",
+    "tip": "导航设在老街内的一处地标。部分院子仍有人居住，拍照时留在公共通道。",
+    "originalTitle": "",
+    "image": "./media/city-trinity-0.webp",
+    "activities": "从 Старовиленская 街走进小巷，先看坡屋顶、院门和石板路，再沿斯维斯洛奇河散步。想拍整排房子，走到对岸留出水面，等街灯亮起再拍一张。",
+    "price": "街巷与河岸免费开放，沿街展馆和餐饮另计。",
+    "address": "Старовиленская ул., 10，明斯克",
+    "destination": "Троицкое предместье, Старовиленская ул., 10, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/",
+    "sources": [
+      [
+        "Hello Minsk · 三一郊区",
+        "https://hellominsk.by/attraction/trinity-suburb"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/city-trinity-1.webp",
+        "description": "老街坡屋顶",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/gallery/"
+      },
+      {
+        "image": "./media/city-trinity-2.webp",
+        "description": "砖砌拱门",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/gallery/"
+      },
+      {
+        "image": "./media/city-trinity-4.webp",
+        "description": "垂柳下的步道",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/troitskoye_predmestye/175438312944/gallery/"
+      }
+    ],
+    "russianAddress": "Старовиленская ул., 10, Минск"
+  },
+  {
+    "category": "景点公园",
+    "title": "自由广场与明斯克市政厅",
+    "summary": "白色钟楼是上城很容易认出的集合点，适合从这里往斯维斯洛奇河畔走。",
+    "place": "пл. Свободы, 2А",
+    "tip": "只想拍外景可以等到亮灯后再去。若想进展厅，先查当天开放安排。",
+    "originalTitle": "",
+    "image": "./media/city-hall-1.webp",
+    "activities": "先在广场看市政厅的柱廊和钟楼，再绕到建筑侧面，找能把教堂尖顶和老街一起拍进画面的角度。往下坡走到河边，过桥就能接着逛三一郊区。",
+    "price": "广场散步和参观建筑外观免费。市政厅内的展览另行售票，票价按当期展览公布。",
+    "address": "пл. Свободы, 2А，明斯克",
+    "destination": "Минская городская ратуша, пл. Свободы, 2А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/",
+    "sources": [
+      [
+        "Hello Minsk · 上城",
+        "https://hellominsk.by/attraction/upper-town"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/city-hall-3.webp",
+        "description": "市政厅展室",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/gallery/"
+      },
+      {
+        "image": "./media/city-hall-4.webp",
+        "description": "展室内的地球仪",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/minskaya_gorodskaya_ratusha/230603456797/gallery/"
+      }
+    ],
+    "russianAddress": "пл. Свободы, 2А, Минск"
+  },
+  {
+    "category": "景点公园",
+    "title": "扬卡·库帕拉公园",
+    "summary": "马戏团附近的河畔绿地，适合在开演前留半小时走一圈。",
+    "place": "ул. Янки Купалы",
+    "tip": "喷泉季节性运行。冬天可以把散步重点放在河边和纪念碑。",
+    "originalTitle": "",
+    "image": "./media/city-kupala-4.webp",
+    "activities": "从林荫道走到诗人扬卡·库帕拉纪念碑，附近的 «Венок» 喷泉有一组把花环放入水中的少女雕塑。接着沿河散步，或在长椅上坐一会儿，再往独立大道方向走。",
+    "price": "公园免费开放。附近的文学博物馆单独售票。",
+    "address": "ул. Янки Купалы，明斯克",
+    "destination": "Парк имени Янки Купалы, ул. Янки Купалы, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/",
+    "sources": [
+      [
+        "公园与喷泉介绍",
+        "https://visit-minsk.ru/2026/08/14/park-yanki-kupaly-gde-poet-smotrit-na-fontan-s-venkami-a-belki-edyat-s-ruk/"
+      ],
+      [
+        "位置与到访信息",
+        "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/city-kupala-1.webp",
+        "description": "秋天的林荫道",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/gallery/"
+      },
+      {
+        "image": "./media/city-kupala-2.webp",
+        "description": "诗人纪念碑",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/gallery/"
+      },
+      {
+        "image": "./media/city-kupala-3.webp",
+        "description": "公园长椅",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/park_imeni_yanki_kupaly/135913988487/gallery/"
+      }
+    ],
+    "russianAddress": "ул. Янки Купалы, Минск"
   }
 ];

@@ -48,6 +48,8 @@
   };
   const venueTypes = {
     gates: 'landmark',
+    'city-trinity': 'landmark',
+    'city-hall': 'landmark',
     'national-library': 'landmark',
     'october-street': 'landmark',
     bolshoi: 'stage',
