@@ -23,7 +23,7 @@ async function refreshWallet(claim=false){
  const boxes=all('.wallet');
  if(!boxes.length&&!dailyClaim)return;
  const seq=++walletSeq;
- for(const box of boxes)box.hidden=!ML.name;
+ for(const box of boxes)box.hidden=!ML.name||!!box.closest('dialog')?.querySelector('.rename-btn[hidden]');
  if(!ML.name||ML.admin)showDaily();
  if(!ML.name)return;
  if(ML.admin){
@@ -85,12 +85,19 @@ function identity(){
  }
  refreshWallet();
 }
+async function passwordProof(name,password){
+ const enc=new TextEncoder();
+ const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
+ const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('minsk-life-v1/'+name.toLowerCase()),iterations:600000},key,256);
+ return Array.from(new Uint8Array(bits),n=>n.toString(16).padStart(2,'0')).join('');
+}
 function account(){
  if(ML.admin){openDashboard();return}
  const d=document.createElement('dialog');
  d.className='account-box';
  d.setAttribute('aria-label','账号');
  d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2><section class="wallet" hidden></section>
+ <button class="rename-btn" hidden>修改用户名</button>
  <form method="post"><input aria-label="用户名" name="name" autocomplete="username" placeholder="用户名" required minlength="2" maxlength="16" autofocus>
  <input aria-label="密码" name="password" autocomplete="current-password" type="password" placeholder="密码" required minlength="8" maxlength="128">
  <p class="help">用户名 2–16 位，密码至少 8 位</p>
@@ -99,17 +106,32 @@ function account(){
  const form=d.querySelector('form'), title=d.querySelector('h2'), swap=d.querySelector('.swap'), error=d.querySelector('[role=alert]');
  d.querySelector('.close-auth').onclick=()=>d.close();
  d.onclose=()=>d.remove();
- let register=false;
+ let register=false,renaming=false;
+ const rename=d.querySelector('.rename-btn');
+ rename.onclick=()=>{
+  renaming=true;
+  form.reset();
+  refresh();
+  form.elements.name.focus();
+ };
  const refresh=()=>{
   error.textContent='';
-  title.textContent=ML.name|| (register?'注册账号':'登录 Minsk Life');
-  form.hidden=!!ML.name;
-  form.querySelector('.help').hidden=!register;
+  rename.hidden=!ML.name||renaming;
+  d.querySelector('.wallet').hidden=renaming||!ML.name;
+  form.elements.name.placeholder=renaming?'新用户名':'用户名';
+  form.elements.password.placeholder=renaming?'当前密码':'密码';
+  form.elements.name.setAttribute('aria-label',form.elements.name.placeholder);
+  form.elements.password.setAttribute('aria-label',form.elements.password.placeholder);
+  title.textContent=renaming?'修改用户名':ML.name|| (register?'注册账号':'登录 Minsk Life');
+  form.hidden=!!ML.name&&!renaming;
+  form.querySelector('.help').hidden=!register&&!renaming;
+  if(renaming)form.querySelector('.help').textContent='2–16 位。历史发言同步改名，其他设备需重新登录。';
   form.elements.password.autocomplete=register?'new-password':'current-password';
-  form.querySelector('button').textContent=register?'注册并登录':'登录';
-  swap.textContent=ML.name?'退出登录':register?'已有账号，去登录':'没有账号？注册';
+  form.querySelector('button').textContent=renaming?'保存新用户名':register?'注册并登录':'登录';
+  swap.textContent=renaming?'取消':ML.name?'退出登录':register?'已有账号，去登录':'没有账号？注册';
  };
  swap.onclick=async()=>{
+  if(renaming){renaming=false;form.reset();refresh();return}
   if(ML.name){
    try{await request('/signout',{})}catch{}
    ML.setUser('','');d.close();location.reload();return;
@@ -119,9 +141,9 @@ function account(){
  form.onsubmit=async e=>{
   e.preventDefault();
   const name=form.elements.name.value.trim().normalize('NFKC');
-  if(register&&/admin|管理[员員]/iu.test(name.replace(/[-_]/g,''))){error.textContent='用户名不能包含 admin 或管理员';return}
+  if((register||renaming)&&/admin|管理[员員]/iu.test(name.replace(/[-_]/g,''))){error.textContent='用户名不能包含 admin 或管理员';return}
   const owner=name.toLowerCase()==='victor';
-  if(register&&owner){error.textContent='用户名已被使用';return}
+  if((register||renaming)&&owner){error.textContent='用户名已被使用';return}
   const password=form.elements.password.value;
   if(!/^[\p{L}\p{N}_-]{2,16}$/u.test(name)){error.textContent='请使用 2–16 位中英文、数字、下划线或短横线';return}
   form.querySelector('button').disabled=swap.disabled=true;
@@ -132,10 +154,17 @@ function account(){
     d.close();
     return;
    }
-   const enc=new TextEncoder();
-   const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
-   const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('minsk-life-v1/'+name.toLowerCase()),iterations:600000},key,256);
-   const proof=Array.from(new Uint8Array(bits),n=>n.toString(16).padStart(2,'0')).join('');
+   if(renaming){
+    if(name===ML.name)throw Error('请输入不同的用户名');
+    const [proof,newProof]=await Promise.all([passwordProof(ML.name,password),passwordProof(name,password)]);
+    const result=await request('/rename',{name,proof,newProof});
+    ML.setUser(ML.credential,result.name);
+    localStorage.setItem('mlRenamed',crypto.randomUUID());
+    d.close();
+    ML.load();
+    return;
+   }
+   const proof=await passwordProof(name,password);
    const result=await request(register?'/register':'/signin',{name,proof});
    ML.setUser(result.token,result.name); d.close();
   }catch(err){error.textContent=explain(err)}

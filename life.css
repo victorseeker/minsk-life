@@ -127,3 +127,5 @@ body:has(#dashboard[open]){overflow:hidden}
 #daily-claim:disabled{background:var(--wash);color:var(--muted);cursor:default}
 #claim-notice:not(:empty){margin-top:8px;color:var(--accent);font-size:14px;text-align:center}
 .community-links .account-btn{min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;min-height:42px}
+
+.account-box .rename-btn{display:block;width:100%;margin:14px 0 4px}

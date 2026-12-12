@@ -47,10 +47,10 @@ async function request(path,body){
  if(response.status===403)throw Error('账号已停用或没有操作权限');
  if(response.status===409||response.status===400){
   const details=await response.json().catch(()=>({}));
-  const reason={INSUFFICIENT:'金币不足，发布需要 10 金币。每天签到可领 1 金币。',STALE_BALANCE:'余额已变化，请核对最新余额后再修改。',REMOVED:'该信息已被撤下，请重新填写。',RELOAD:'请刷新页面后再发布。'}[details.error];
+  const reason={BAD_PASSWORD:'当前密码不正确',INSUFFICIENT:'金币不足，发布需要 10 金币。每天签到可领 1 金币。',STALE_BALANCE:'余额已变化，请核对最新余额后再修改。',REMOVED:'该信息已被撤下，请重新填写。',RELOAD:'请刷新页面后再发布。'}[details.error];
   if(reason)throw Error(reason);
  }
- if(response.status===409)throw Error(path==='/register'?'用户名已被使用':path==='/messages'?'原消息已移除，请取消回复':'已有同名地点或记录已更新，请刷新');
+ if(response.status===409)throw Error((path==='/register'||path==='/rename')?'用户名已被使用':path==='/messages'?'原消息已移除，请取消回复':'已有同名地点或记录已更新，请刷新');
  if(response.status===400)throw Error('请检查填写的信息，用户名不能使用保留名称');
  if(response.status===429) throw Error('操作太频繁，请稍后再试');
  if(!response.ok) throw Error('操作失败，请刷新后重试');
@@ -414,6 +414,6 @@ async function start(){
  await showAdmin();
 }
 window.addEventListener('pageshow',event=>{if(event.persisted)start()});
-window.addEventListener('storage',e=>{if(e.key==='mlUser')location.reload()});
+window.addEventListener('storage',e=>{if(e.key==='mlUser'||e.key==='mlRenamed')location.reload()});
 window.addEventListener('DOMContentLoaded',start,{once:true});
 })();
