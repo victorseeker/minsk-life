@@ -13,11 +13,11 @@ function identity(){
  for(const el of all('.account-btn'))el.textContent=name||'登录 / 注册';
  for(const el of all('[data-gated]'))el.hidden=!name;
  for(const el of all('.auth-gate'))el.hidden=!!name;
- if($('#dashboard')&&ML.admin)dashboard();
+ if(!ML.admin)$('#dashboard')?.close();
  if($('#listings'))readBoard();
 }
 function account(){
- if(ML.admin){location.href='./admin/';return}
+ if(ML.admin){openDashboard();return}
  const d=document.createElement('dialog');
  d.className='account-box';
  d.setAttribute('aria-label','账号');
@@ -51,11 +51,18 @@ function account(){
   e.preventDefault();
   const name=form.elements.name.value.trim().normalize('NFKC');
   if(register&&/admin|管理[员員]/iu.test(name.replace(/[-_]/g,''))){error.textContent='用户名不能包含 admin 或管理员';return}
+  const owner=name.toLowerCase()==='victor';
+  if(register&&owner){error.textContent='用户名已被使用';return}
   const password=form.elements.password.value;
   if(!/^[\p{L}\p{N}_-]{2,16}$/u.test(name)){error.textContent='请使用 2–16 位中英文、数字、下划线或短横线';return}
   form.querySelector('button').disabled=swap.disabled=true;
   error.textContent='正在验证…';
   try{
+   if(owner){
+    await ML.loginOwner(password);
+    d.close();
+    return;
+   }
    const enc=new TextEncoder();
    const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
    const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('minsk-life-v1/'+name.toLowerCase()),iterations:600000},key,256);
@@ -141,7 +148,11 @@ async function updates(){
    pin.hidden=!data.pin;
    pin.textContent=data.pin?'公告 · '+data.pin:'';
   }
-  if($('#pin-form')&&!$('#pin-form').dataset.dirty)$('#pin-form').elements.body.value=data.pin;
+  if($('#pin-form')&&!$('#pin-form').dataset.dirty){
+   $('#pin-form').elements.body.value=data.pin;
+   $('#pin-form').elements.body.disabled=false;
+   $('#pin-form button').disabled=false;
+  }
   for(const rec of data.recs)document.dispatchEvent(new CustomEvent('approved',{detail:rec}));
   if($('#cards'))applyCommunity(data);
   if($('#reports')&&data.recs.length)ML.load();
@@ -153,9 +164,10 @@ setInterval(()=>{if(!document.hidden)updates()},90000);
 let userBefore=0,usersSeq=0;
 async function members(append=false){
  const seq=++usersSeq,msg=$('#admin-status');
+ if(!msg)return;
  try{
   const {items,more}=await request('/admin',{action:'users',search:$('#user-search').elements.search.value,before:append?userBefore:0});
-  if(seq!==usersSeq||!ML.admin)return;
+  if(seq!==usersSeq||!ML.admin||!msg.isConnected)return;
   const feed=$('#users');
   if(!append)feed.replaceChildren();
   if(!items.length&&!append)add(feed,'p','没有匹配的注册用户。');
@@ -181,9 +193,10 @@ async function members(append=false){
 }
 async function queue(){
  const feed=$('#queue');
+ if(!feed)return;
  try{
   const items=await request('/admin',{action:'queue'});
-  if(!ML.admin)return;
+  if(!ML.admin||!feed.isConnected)return;
   feed.replaceChildren();
   if(!items.length)add(feed,'p','暂时没有推荐地点。');
   for(const rec of items){
@@ -218,7 +231,32 @@ async function queue(){
   }
  }catch(err){feed.textContent=explain(err)}
 }
-async function dashboard(){
+function openDashboard(){
+ if(!ML.admin||$('#dashboard'))return;
+ const panel=document.createElement('dialog');
+ panel.id='dashboard';
+ panel.setAttribute('aria-labelledby','panel-title');
+ panel.innerHTML=`<header><h2 id="panel-title" tabindex="-1" autofocus>管理面板</h2>
+ <button id="admin" type="button">退出登录</button>
+ <button class="panel-close" aria-label="关闭管理面板">×</button></header>
+ <p id="admin-status" role="status"></p>
+<div class="admin-links"><a href="./">地点与评论</a><a href="./chat.html">聊天室</a><a href="./board.html">信息板</a><a href="./feedback.html">反馈</a></div>
+<h2>置顶公告</h2><form id="pin-form" method="post"><textarea disabled name="body" rows="2" maxlength="500" placeholder="所有页面可见，留空保存可撤下公告"></textarea><button disabled>保存公告</button><p role="status"></p></form>
+<h2>用户管理</h2>
+<p>封号将强制退出并永久清除该账号发布的内容。解封不会恢复内容。</p>
+<form id="user-search" method="post" class="compose"><input name="search" placeholder="搜索用户名" maxlength="20"><button>查询</button></form>
+<div id="users"></div><button id="user-more" hidden>加载更多</button>
+<h2>地点推荐</h2><div id="queue"></div>
+`;
+ document.body.append(panel);
+ panel.onclose=()=>panel.remove();
+ panel.querySelector('.panel-close').onclick=()=>panel.close();
+ $('#admin').onclick=async e=>{
+  e.currentTarget.disabled=true;
+  try{await ML.logoutOwner()}catch{}
+ };
+ panel.showModal();
+ updates();
  const f=$('#pin-form');
  f.oninput=()=>f.dataset.dirty='1';
  f.onsubmit=async e=>{
@@ -232,7 +270,7 @@ async function dashboard(){
 }
 })();
 
-if(!document.querySelector('#dashboard')){
+{
  const dock=document.createElement('div');
  dock.setAttribute('role','navigation');
  dock.setAttribute('aria-label','主导航');

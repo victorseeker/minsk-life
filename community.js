@@ -2,7 +2,7 @@
 'use strict';
 const api=location.origin==='http://127.0.0.1:8097' ? 'http://127.0.0.1:8797' : 'https://minsk-life-community.a851799314.workers.dev';
 const $=selector=>document.querySelector(selector);
-const form=$('.community > form, .community details form'), admin=$('#admin'), notice=$('#status');
+const form=$('.community > form, .community details form'), notice=$('#status');
 const chat=$('#messages'), list=chat||$('#reports'), endpoint=chat?'/messages':'/reports';
 const names=new Map();
 document.addEventListener('approved',event=>{
@@ -24,8 +24,6 @@ function setAdmin(value){
  token=value;
  if(token) sessionStorage.setItem('mlAdmin',token);
  else sessionStorage.removeItem('mlAdmin');
- admin.hidden=!token;
- if($('#dashboard')){$('#dashboard').hidden=!token;$('#login').hidden=!!token}
  if(!token&&window.ML)document.dispatchEvent(new Event('identity'));
  document.dispatchEvent(new Event('ml-session'));
 }
@@ -379,34 +377,19 @@ if(commentForm){
  if(note.open)openComments();
 }
 
-const login=$('#login');
-const status=$('#admin-status');
-const dashboard=$('#dashboard');
-admin.onclick=async()=>{
- admin.disabled=true;
- try{await request('/admin',{action:'logout'})}catch{}
- setAdmin('');
- location.reload();
-};
-if(login)login.onsubmit=async event=>{
- event.preventDefault();
- const submit=login.querySelector('button'),error=login.querySelector('p');
- submit.disabled=true;
- try{
-  const data=await request('/login',Object.fromEntries(new FormData(login)));
-  setAdmin(data.token);login.reset();await showAdmin();
- }catch(e){error.textContent=explain(e)}
- finally{submit.disabled=false}
-};
+async function loginOwner(password){
+ const data=await request('/login',{username:'Victor',password});
+ setAdmin(data.token);
+ showAdmin();
+}
+async function logoutOwner(){
+ try{await request('/admin',{action:'logout'})}finally{setAdmin('');location.reload()}
+}
 async function showAdmin(){
- if(login){
-  login.hidden=Boolean(token);
-  dashboard.hidden=!token;
- }
  document.dispatchEvent(new Event('identity'));
  await load();
 }
-window.ML={request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
+window.ML={loginOwner,logoutOwner,request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
 async function start(){
  token=sessionStorage.getItem('mlAdmin')||'';
  if(token){
