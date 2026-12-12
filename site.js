@@ -1,4 +1,4 @@
-const placeCategories = ['景点公园','游乐体验','购物','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','生活服务'];
+const placeCategories = ['景点公园','游乐体验','购物','亚洲食品','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','聚会娱乐','理发','生活服务'];
 const notes = window.minskNotes;
 const mapData = window.minskMapPlaces;
 const notesByTitle = new Map([...notes, mapData.campus.note].map(note => [note.title, note]));
@@ -127,6 +127,8 @@ function photoDeck(container, start, large) {
     button.className = 'slide';
     button.setAttribute('aria-label', (large ? '缩放：' : '放大查看：') + photo.description);
     const image = new Image();
+    image.decoding = 'async';
+    image.loading = i === start ? 'eager' : 'lazy';
     image.src = photo.image;
     image.alt = photo.description;
     image.draggable = false;
@@ -262,13 +264,14 @@ function openNote(note) {
   detail.querySelector('#note-summary').textContent = note.summary;
   const isService = note.category === '生活服务';
   detail.querySelector('.note-key-info').classList.toggle('service-info', isService);
-  detail.querySelector('#note-activities-title').textContent = isService ? '服务' : '怎么玩';
   detail.querySelector('#note-price-title').textContent = isService ? '费用' : '价格';
   detail.querySelector('#note-activities').textContent = note.activities;
   detail.querySelector('#note-price').textContent = note.price;
   detail.querySelector('#note-address').textContent = note.address;
-  detail.querySelector('#note-hours-block').hidden = !note.openingHours;
-  detail.querySelector('#note-hours').textContent = note.openingHours ?? '';
+  drawStatus(detail.querySelector('.business'),place?.id||'',localMinutes(new Date()));
+  showSchedule(place?.id,note);
+  detail.querySelector('#note-activities-title').textContent =
+    ({'理发':'预约建议','亚洲食品':'逛店建议','餐厅':'点单建议','咖啡与烘焙':'到店建议'})[note.category] || (isService?'服务':'怎么玩');
   const entrance = detail.querySelector('#note-entrance');
   entrance.textContent = note.entrance ?? '';
   entrance.hidden = !note.entrance;
@@ -316,17 +319,24 @@ function openNote(note) {
   }));
   if (!detail.open) detail.showModal();
   detail.scrollTop = 0;
+  document.dispatchEvent(new CustomEvent('place-open',{detail:place?.id}));
 }
 
 function makeCard(note) {
   const card = template.content.cloneNode(true);
   card.querySelector('.card-image').hidden = !note.image;
-  if (note.image) card.querySelector('img').src = note.image;
+  if (note.image) {
+    const img=card.querySelector('img');
+    img.fetchPriority='low';
+    img.onerror=()=>{img.onerror=null;img.src=note.image};
+    img.src=note.image.replace('./media/','./media/preview/');
+  }
   card.querySelector('.category').textContent = note.category;
   card.querySelector('h3').textContent = note.title;
   card.querySelector('.summary').textContent = note.summary;
   card.querySelector('.place').textContent = note.place;
   const place = placesByTitle.get(note.title);
+  drawStatus(card.querySelector('.business'),place?.id||'',localMinutes(new Date()));
   const { walkFromCampus, taxiFromCampus, taxiNearby } = place ?? {};
   const travel = card.querySelector('.card-travel');
   const walk = travel.querySelector('.card-walk');

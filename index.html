@@ -23,15 +23,17 @@
 <title>Minsk Life</title>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
 <link rel="image_src" href="https://victorr.cv/media/minsk-share-square.jpg">
-<link rel="stylesheet" href="./site.css?v=21">
+<link rel="stylesheet" href="./site.css?v=22">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=16">
-<script src="./notes.js?v=24" defer></script>
-<script src="./map-places.js?v=16" defer></script>
-<script src="./site.js?v=22" defer></script>
+<link rel="stylesheet" href="./planner.css?v=17">
+<script src="./notes.js?v=25" defer></script>
+<script src="./map-places.js?v=17" defer></script>
+<script defer src="./hours.js"></script>
+<script defer src="./visit.js"></script>
+<script src="./site.js?v=23" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=21" defer></script>
-<script defer src="./community.js?v=3"></script>
+<script src="./planner.js?v=22" defer></script>
+<script defer src="./community.js?v=4"></script>
 <link rel="stylesheet" href="./signature.css">
 </head>
 <body>
@@ -48,10 +50,10 @@
 <main class="shell">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <h1 id="hero-title">Minsk <span>Life</span></h1>
+      <h1 id="hero-title" tabindex="-1">Minsk <span>Life</span></h1>
     </div>
     <figure class="hero-image">
-      <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
+      <img src="./media/minsk-gates.webp" srcset="./media/preview/minsk-gates.webp 850w, ./media/minsk-gates.webp 1800w" sizes="(max-width: 720px) 94vw, (max-width: 1320px) 92vw, 1220px" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
   <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>地点纠错</a></nav>
@@ -79,6 +81,7 @@
     <noscript>请启用 JavaScript 查看收藏笔记。</noscript>
   </section>
 </main>
+<button id="return-top" hidden type="button" aria-label="返回顶部" title="返回顶部">↑</button>
 <footer class="shell footer">
   <p>Made with love by <button type="button" id="signature">Victor</button></p>
   <button type="button" id="admin" hidden>退出登录</button>
@@ -91,19 +94,30 @@
   <article>
     <div class="note-cover photo-deck" hidden></div>
     <div class="note-body">
-      <p class="category" id="note-category"></p>
+      <div class="card-meta"><p class="category" id="note-category"></p><span class="business"></span></div>
       <h2 id="note-title"></h2>
       <p class="note-lead" id="note-summary"></p>
       <div class="note-share">
         <button type="button" id="note-copy">复制链接分享给好友</button>
         <a id="note-feedback" title="提交地点纠错">信息有误</a>
+        <button id="see-comments" type="button">地点评论</button>
         <span id="note-copy-status" role="status"></span>
         <input id="note-share-url" aria-label="地点分享链接" type="text" readonly hidden>
       </div>
       <div class="note-key-info">
         <div id="note-hours-block" hidden>
           <h3><svg class="line-icon" aria-hidden="true"><use href="#i-clock"/></svg>营业时间</h3>
-          <p id="note-hours"></p>
+          <p id="note-hours"></p><p id="hours-source" class="note-checked"></p>
+          <details id="hours-editor" hidden>
+            <summary>编辑营业时间</summary>
+            <form id="hours-edit-form" method="post">
+              <p>按明斯克时间填写，留空代表休息。跨夜可写 20:00-02:00，全天写 00:00-00:00，多段用逗号分隔。</p>
+              <div id="week-fields"></div>
+              <button type="button" id="hours-repeat">把周一时间应用到整周</button>
+              <button>保存营业时间</button><button id="hours-reset">恢复原始资料</button>
+              <p id="hours-error" role="status"></p>
+            </form>
+          </details>
         </div>
         <div>
           <h3><svg class="line-icon" aria-hidden="true"><use href="#i-pin"/></svg>地点</h3>
@@ -133,6 +147,18 @@
       </section>
       <h3>参考来源</h3>
       <ul class="note-sources" id="note-sources"></ul>
+      <section id="comments" aria-labelledby="comments-title">
+        <h3 id="comments-title">地点评论</h3>
+        <p class="note-checked">公开留言，昵称由访客自填。请勿留下个人联系方式。</p>
+        <form id="comment-form" method="post">
+          <input name="nickname" aria-label="评论昵称" maxlength="20" placeholder="你的昵称" required autocomplete="nickname">
+          <textarea name="message" aria-label="评论内容" maxlength="400" rows="3" placeholder="去过这里吗？分享一下你的体验…" required></textarea>
+          <button>发布评论</button>
+        </form>
+        <p id="comment-status" role="status"></p>
+        <div id="comment-list"></div>
+        <button type="button" id="more-comments" hidden>查看更多评论</button>
+      </section>
     </div>
   </article>
   <nav id="note-maps" aria-label="导航到此地点" hidden></nav>
@@ -145,7 +171,7 @@
   <article class="card">
     <div class="card-image"><img alt="" width="480" height="320" loading="lazy" decoding="async"></div>
     <div class="card-text">
-      <p class="category"></p>
+      <div class="card-meta"><p class="category"></p><span class="business"></span></div>
       <h3></h3>
       <p class="summary"></p>
       <p class="place"></p>

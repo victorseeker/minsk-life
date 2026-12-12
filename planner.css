@@ -133,3 +133,16 @@
 @media (max-width: 355px) {
   .map-legend { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+.map-type-hair { --marker-color:#904469; }
+.map-type-groceries { --marker-color:#3e6747; }
+.map-type-billiards,.map-type-dice { --marker-color:#574984; }
+.map-type-phone,.map-type-printer { --marker-color:#426381; }
+html:has(#full-map[open]) { overflow:hidden; }
+#full-map { width:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:none; margin:0; overflow:hidden; }
+#full-map #places-map { height:100%; min-height:0; }
+#places-map .map-expand { margin:10px; min-height:44px; border-radius:8px; border:1px solid #0002; background:var(--paper); box-shadow:0 1px 6px #0002; padding:0 14px; color:var(--ink); font:600 14px system-ui; }
+#places-map .map-expand::before { content:"⛶"; vertical-align:middle; font-size:19px; margin-right:5px; }
+#full-map .leaflet-top { top:env(safe-area-inset-top); }
+#full-map .leaflet-bottom { bottom:env(safe-area-inset-bottom); }
+#full-map .map-popup button { border:1px solid var(--rule); background:var(--paper); color:var(--accent); padding:6px 9px; border-radius:5px; }
+#full-map .route-modes button[aria-pressed=true] { background:var(--wash); border-color:var(--accent); }

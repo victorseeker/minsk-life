@@ -250,3 +250,30 @@ button { cursor: pointer; }
   .note-body { padding:22px 18px 32px; }
   .note-body h2 { font-size:clamp(1.4rem,6.4vw,1.85rem); }
 }
+.card-meta { width:100%; display:flex; align-items:center; flex-wrap:wrap; gap:6px 12px; justify-content:space-between; }
+.business { display:inline-flex; align-items:center; gap:5px; font:550 .75rem/1.5 system-ui; color:var(--muted); }
+.business::before { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
+.business[data-state=open] { color:#17664b; }
+.business[data-state=soon] { color:#974207; }
+.business[data-state=unknown]::before { background:none; border:1px solid; }
+#hours-source:not(:empty) { margin-top:5px; }
+#return-top { width:46px; height:46px; border-radius:50%; position:fixed; bottom:max(18px,env(safe-area-inset-bottom)); right:16px; z-index:5; color:white; background:#193b36; box-shadow:0 2px 10px #0003; border:1px solid #fff8; font-size:24px; }
+#hero-title:focus { outline:none; }
+#comments { margin-top:26px; padding-top:15px; border-top:1px solid var(--rule); scroll-margin-top:12px; }
+#comments h3 { margin-top:0; font-size:1.15rem; color:var(--ink); }
+#comment-form { display:grid; gap:10px; margin:14px 0; }
+#comment-form :is(input,textarea) { border:1px solid var(--rule); background:#fffcf6; border-radius:6px; width:100%; min-width:0; padding:10px 12px; font:16px/1.55 system-ui; color:inherit; }
+#comment-form textarea { resize:vertical; }
+#comments button { border:0; color:var(--accent); background:none; min-height:40px; padding:4px 0; }
+#comment-form button { justify-self:end; padding:9px 18px; border-radius:7px; background:var(--accent); color:white; }
+#comment-status,#comment-list time { font-size:.8rem; color:var(--muted); }
+#comment-list article { padding:14px 0; border-top:1px solid var(--rule); }
+#comment-list header { display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; justify-content:space-between; }
+#comment-list p { margin-top:5px; white-space:pre-wrap; }
+#hours-editor { font-size:.88rem; color:var(--accent); margin-top:10px; }
+#hours-editor summary { cursor:pointer; }
+#hours-edit-form { margin:10px 0; }
+#week-fields label { display:flex; gap:12px; align-items:center; margin-top:6px; }
+#week-fields input { font:16px/1.5 system-ui; padding:7px; border-radius:5px; background:#fffaf1; border:1px solid var(--rule); flex:1; min-width:0; }
+#hours-editor button { padding:8px 12px; border-radius:5px; color:white; background:var(--accent); border:0; margin:8px 6px 0 0; }
+#hours-editor :is(#hours-repeat,#hours-reset) { color:var(--ink); background:var(--wash); }

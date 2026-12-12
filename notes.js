@@ -3727,5 +3727,1353 @@ window.minskNotes = [
       }
     ],
     "russianAddress": "ул. Янки Купалы, Минск"
+  },
+  {
+    "title": "Пицца Темпо 披萨店",
+    "category": "餐厅",
+    "place": "ул. Якуба Коласа, 37",
+    "summary": "两个人下课分一张披萨，走回学校也方便。",
+    "activities": "从 BNTU 主楼步行十来分钟。菜单里先看直径再选口味，想控制花费，可以点一张披萨分着吃，饮料分开算。",
+    "price": "地图列出人均约 12–18 BYN。",
+    "tip": "这栋楼也有理发店，认准 Pizza Tempo 的招牌。",
+    "image": "./media/student-tempo-6.webp",
+    "gallery": [
+      {
+        "image": "./media/student-tempo-1.webp",
+        "description": "门店外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pitstsa_tempo/1063604969/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://www.pizzatempo.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/pitstsa_tempo/1063604969/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/pitstsa_tempo/1063604969/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 37，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 37, Минск",
+    "destination": "Пицца Темпо, ул. Якуба Коласа, 37, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/pitstsa_tempo/1063604969/"
+  },
+  {
+    "title": "Pad Thai 泰式炒面",
+    "category": "餐厅",
+    "place": "ул. Льва Толстого, 1",
+    "summary": "火车站附近想吃一份热炒面，可以来这家。",
+    "activities": "赶车时可以单点照烧鸡肉乌冬。想吃带汤的，看看鸡肉拉面和乌冬的双拼套餐。菜单上的 лапша 是面条，рис 是米饭。",
+    "price": "照烧鸡肉乌冬约 14 BYN，拉面加乌冬套餐约 22 BYN。",
+    "tip": "不吃辣可以说 «Не остро, пожалуйста»。",
+    "image": "./media/student-padthai-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-padthai-2.webp",
+        "description": "点餐柜台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pad_thai/122421723806/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://wok.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/pad_thai/122421723806/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/pad_thai/122421723806/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Льва Толстого, 1，明斯克",
+    "russianAddress": "ул. Льва Толстого, 1, Минск",
+    "destination": "Pad Thai, ул. Льва Толстого, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/pad_thai/122421723806/"
+  },
+  {
+    "title": "Мираж 烤肉卷",
+    "category": "餐厅",
+    "place": "ул. Кульман, 9",
+    "summary": "逛完科马罗夫斯基市场，带一份现烤肉卷回宿舍。",
+    "activities": "先看柜台菜单上的克重，分清普通卷和加量卷。想边走边吃，可以请店员少放酱，俄语说 «Поменьше соуса»。",
+    "price": "地图列出人均约 10–25 BYN。",
+    "tip": "附近有名字相似的摊位，导航到 Кульман 街 9 号。",
+    "image": "./media/student-mirage-2.webp",
+    "gallery": [
+      {
+        "image": "./media/student-mirage-1.webp",
+        "description": "点餐招牌",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mirazh/193403044975/gallery/"
+      },
+      {
+        "image": "./media/student-mirage-3.webp",
+        "description": "肉卷内馅",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mirazh/193403044975/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/mirazh/193403044975/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/mirazh/193403044975/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Кульман, 9，明斯克",
+    "russianAddress": "ул. Кульман, 9, Минск",
+    "destination": "Мираж, ул. Кульман, 9, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mirazh/193403044975/"
+  },
+  {
+    "title": "Пельмени 俄式饺子馆",
+    "category": "餐厅",
+    "place": "ул. Толбухина, 14А",
+    "summary": "天冷时来一碗热饺子，适合一个人吃顿简餐。",
+    "activities": "Пельмени 通常是小个的肉馅饺子。第一次尝试可以先点原味，再单独要酸奶油，蘸着吃比直接拌进汤里更容易控制酸度。",
+    "price": "按馅料和份量收费，未查到稳定的单份价格。",
+    "tip": "问每份有多少克可以说 «Сколько граммов в порции?»。",
+    "image": "./media/student-pelmeni-5.webp",
+    "gallery": [
+      {
+        "image": "./media/student-pelmeni-6.webp",
+        "description": "街边入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pelmeni/31276592208/gallery/"
+      },
+      {
+        "image": "./media/student-pelmeni-2.webp",
+        "description": "热食",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/pelmeni/31276592208/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/pelmeni/31276592208/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/pelmeni/31276592208/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Толбухина, 14А，明斯克",
+    "russianAddress": "ул. Толбухина, 14А, Минск",
+    "destination": "Пельмени, ул. Толбухина, 14А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/pelmeni/31276592208/"
+  },
+  {
+    "title": "Мама Дома 家常薄饼",
+    "category": "餐厅",
+    "place": "ул. Льва Толстого, 1",
+    "summary": "在明斯克火车站一带，薄饼配热汤就能解决一餐。",
+    "activities": "赶时间点火腿奶酪馅薄饼；想坐下来吃，选酸黄瓜肉汤或肉饼配土豆泥。菜单里的 блин 是薄饼，сметана 是酸奶油。",
+    "price": "酸奶油杂拌汤 8.90 BYN，双份火腿奶酪薄饼 12.80 BYN，肉饼配土豆泥 18.37 BYN。",
+    "tip": "和 Pad Thai 在同一地址，几个人口味不同可以各自选餐。",
+    "image": "./media/student-mama-2.webp",
+    "gallery": [
+      {
+        "image": "./media/student-mama-3.webp",
+        "description": "杂拌汤",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mama_doma/233874089777/gallery/"
+      },
+      {
+        "image": "./media/student-mama-1.webp",
+        "description": "商场外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/mama_doma/233874089777/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://mama-doma.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/mama_doma/233874089777/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/mama_doma/233874089777/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Льва Толстого, 1，明斯克",
+    "russianAddress": "ул. Льва Толстого, 1, Минск",
+    "destination": "Мама Дома, ул. Льва Толстого, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mama_doma/233874089777/"
+  },
+  {
+    "title": "Papa Doner 科拉斯广场烤肉卷",
+    "category": "餐厅",
+    "place": "просп. Независимости, 56А",
+    "summary": "从主楼步行约 6 分钟，课间可以顺路打包。",
+    "activities": "想吃饱先看 300 克的奶油奶酪卷。只想垫垫肚子有小份鸡块和芝士条，先看单点价格再决定是否要套餐。",
+    "price": "300 克奶酪卷 10.50 BYN，6 块鸡块 7.10 BYN。",
+    "tip": "带走说 «С собой»，堂食说 «Здесь»。",
+    "image": "./media/student-doner-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-doner-2.webp",
+        "description": "取餐柜台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/papa_doner/208378612254/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://papadoner.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/papa_doner/208378612254/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/papa_doner/208378612254/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 56А，明斯克",
+    "russianAddress": "просп. Независимости, 56А, Минск",
+    "destination": "Papa Doner, просп. Независимости, 56А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/papa_doner/208378612254/"
+  },
+  {
+    "title": "Мак.by 独立大道汉堡店",
+    "category": "餐厅",
+    "place": "просп. Независимости, 23",
+    "summary": "在市中心逛街时，想花几卢布吃点东西可以来这里。",
+    "activities": "单点普通汉堡适合垫肚子，双层芝士堡更适合正餐。先看单品页，再比较加薯条和饮料的差价。",
+    "price": "普通汉堡 4.20 BYN，双层芝士堡 9.60 BYN。",
+    "tip": "这张卡定位的是独立大道 23 号分店。",
+    "image": "./media/student-mak-1.webp",
+    "gallery": [],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://mak.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/mak_by/83060720944/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/mak_by/83060720944/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 23，明斯克",
+    "russianAddress": "просп. Независимости, 23, Минск",
+    "destination": "Мак.by, просп. Независимости, 23, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mak_by/83060720944/"
+  },
+  {
+    "title": "Додо Пицца 南城披萨店",
+    "category": "餐厅",
+    "place": "ул. Иосифа Гошкевича, 3",
+    "summary": "在明斯克南边活动，适合几个人拼一张披萨。",
+    "activities": "先按人数比较披萨直径，再看整张和套餐的价差。靠窗有一排高脚座，等朋友时一个人也能坐。",
+    "price": "地图人均参考约 17 BYN。",
+    "tip": "这家离 BNTU 较远，去南城时再顺路安排。",
+    "image": "./media/student-dodo-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-dodo-2.webp",
+        "description": "窗边座位",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/dodo_pitstsa/49547904910/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://dodopizza.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/dodo_pitstsa/49547904910/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/dodo_pitstsa/49547904910/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Иосифа Гошкевича, 3，明斯克",
+    "russianAddress": "ул. Иосифа Гошкевича, 3, Минск",
+    "destination": "Додо Пицца, ул. Иосифа Гошкевича, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/dodo_pitstsa/49547904910/"
+  },
+  {
+    "title": "Панда Рамен 熊猫拉面",
+    "category": "餐厅",
+    "place": "просп. Победителей, 84",
+    "summary": "胜利者大道上的热汤面，适合逛商场中途补充体力。",
+    "activities": "看柜台照片对照配料选面。清淡口味可以问有没有不辣的汤底，想加肉或蛋先确认哪些配料已包含在碗里。",
+    "price": "按碗点单，加料另计，未核实当前单碗价格。",
+    "tip": "和朋友约在餐饮区时，找带熊猫图案的门头。",
+    "image": "./media/student-panda-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-panda-0.webp",
+        "description": "餐饮区档口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/panda_ramen/82049074691/gallery/"
+      },
+      {
+        "image": "./media/student-panda-2.webp",
+        "description": "汤面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/panda_ramen/82049074691/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/panda_ramen/82049074691/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/panda_ramen/82049074691/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Победителей, 84，明斯克",
+    "russianAddress": "просп. Победителей, 84, Минск",
+    "destination": "Панда Рамен, просп. Победителей, 84, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/panda_ramen/82049074691/"
+  },
+  {
+    "title": "Burger King 独立大道东段店",
+    "category": "餐厅",
+    "place": "просп. Независимости, 179",
+    "summary": "独立大道东段的快餐选择，单点小皇堡更省。",
+    "activities": "小皇堡和普通皇堡的份量不同，下单前看清 Джуниор。回学校路上只想吃一份汉堡，可以直接跳过套餐。",
+    "price": "小皇堡 6.90 BYN，双层芝士堡 8.90 BYN，皇堡 11.90 BYN。",
+    "tip": "导航到独立大道 179 号，别走到市中心分店。",
+    "image": "./media/student-burger-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-burger-2.webp",
+        "description": "餐品近景",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/burger_king/45024254709/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://burger-king.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/burger_king/45024254709/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/burger_king/45024254709/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 179，明斯克",
+    "russianAddress": "просп. Независимости, 179, Минск",
+    "destination": "Burger King, просп. Независимости, 179, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/burger_king/45024254709/"
+  },
+  {
+    "title": "Yoomi 亚洲食品店",
+    "category": "亚洲食品",
+    "place": "просп. Дзержинского, 94",
+    "summary": "想换换宿舍里的泡面口味，可以来找韩式辣面和亚洲零食。",
+    "activities": "货架上有不同口味的火鸡面和小包零食。挑面时留意汤面和拌面的做法，顺手比较同一品牌单袋和多包装的单价。",
+    "price": "地图商品页的 75 克花生、青豆零食约 5.90 BYN 一袋。",
+    "tip": "第一次买不熟悉的口味，先试单包。",
+    "image": "./media/student-yoomi-5.webp",
+    "gallery": [
+      {
+        "image": "./media/student-yoomi-4.webp",
+        "description": "临街门面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/yoomi/9941960444/gallery/"
+      },
+      {
+        "image": "./media/student-yoomi-6.webp",
+        "description": "沿街位置",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/yoomi/9941960444/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/yoomi/9941960444/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/yoomi/9941960444/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Дзержинского, 94，明斯克",
+    "russianAddress": "просп. Дзержинского, 94, Минск",
+    "destination": "Yoomi, просп. Дзержинского, 94, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/yoomi/9941960444/"
+  },
+  {
+    "title": "РМБ 中国食品店",
+    "category": "亚洲食品",
+    "place": "ул. Короля, 51",
+    "summary": "科罗利亚街上的中国食品店，适合补一轮宿舍零食。",
+    "activities": "沿货架找熟悉的中文包装，想买指定品牌可以先把照片存到手机。买酱料前看净重，合租的话再考虑大包装。",
+    "price": "商品按件标价，进口食品到货批次和价格会变。",
+    "tip": "和 Liberica 咖啡馆同在 51 号，注意看各自招牌。",
+    "image": "./media/student-rmb-5.webp",
+    "gallery": [
+      {
+        "image": "./media/student-rmb-4.webp",
+        "description": "零食货架",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/gallery/"
+      },
+      {
+        "image": "./media/student-rmb-7.webp",
+        "description": "包装食品",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Короля, 51，明斯克",
+    "russianAddress": "ул. Короля, 51, Минск",
+    "destination": "Китайский магазин РМБ, ул. Короля, 51, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/"
+  },
+  {
+    "title": "Азия-продукт 亚洲食品铺",
+    "category": "亚洲食品",
+    "place": "ул. Веры Хоружей, 8",
+    "summary": "逛科马罗夫斯基市场时顺路找亚洲酱料和拉面。",
+    "activities": "先按橙色招牌找店。想自己煮面可以看看调味酱和面饼，鲜菜再到市场一起买，回宿舍就能开火。",
+    "price": "按件计价，散装与袋装看清单位。",
+    "tip": "地图只列出了周日的时间，其余日期信息不完整，建议先确认。",
+    "image": "./media/student-asia-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-asia-1.webp",
+        "description": "市场外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/aziya_produkt/186014667033/gallery/"
+      },
+      {
+        "image": "./media/student-asia-6.webp",
+        "description": "市场入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/aziya_produkt/186014667033/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/aziya_produkt/186014667033/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/aziya_produkt/186014667033/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Веры Хоружей, 8，明斯克",
+    "russianAddress": "ул. Веры Хоружей, 8, Минск",
+    "destination": "Азия-продукт, ул. Веры Хоружей, 8, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/aziya_produkt/186014667033/"
+  },
+  {
+    "title": "图钦巷亚洲食品店",
+    "category": "亚洲食品",
+    "place": "Тучинский пер., 2А",
+    "summary": "喜欢尝鲜零食、饮料和方便面的同学可以逛这家。",
+    "activities": "这家店在 Тучинский 巷。先看即食面和小包零食，再挑一两瓶没喝过的饮料。想找下锅煮的面条，记得和速食面分开问。",
+    "price": "单品随批次变化，按货架价结算。",
+    "tip": "门店下午才开门，上午不用专程跑过去。",
+    "image": "./media/student-tuch-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-tuch-1.webp",
+        "description": "零食与饮料",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
+      },
+      {
+        "image": "./media/student-tuch-7.webp",
+        "description": "袋装食品",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Тучинский пер., 2А，明斯克",
+    "russianAddress": "Тучинский пер., 2А, Минск",
+    "destination": "Магазин азиатских продуктов, Тучинский пер., 2А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
+  },
+  {
+    "title": "Узбекская лавка 乌兹别克香料铺",
+    "category": "亚洲食品",
+    "place": "Партизанский проспект, 99",
+    "summary": "想在宿舍做抓饭，来这里看看中亚香料。",
+    "activities": "找孜然可以说 зира，抓饭混合香料叫 приправа для плова。先买小份试味，问清混合料里是否已经加盐。",
+    "price": "按品种、重量或包装计价，散装先问每 100 克的价格。",
+    "tip": "在游击队员大道 99 号，周一通常休息。",
+    "image": "./media/student-uzbek-4.webp",
+    "gallery": [
+      {
+        "image": "./media/student-uzbek-6.webp",
+        "description": "店铺所在建筑",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/gallery/"
+      },
+      {
+        "image": "./media/student-uzbek-7.webp",
+        "description": "八角",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://priprava-uz.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Партизанский проспект, 99，明斯克",
+    "russianAddress": "Партизанский проспект, 99, Минск",
+    "destination": "Узбекская лавка, Партизанский проспект, 99, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/"
+  },
+  {
+    "title": "Глориус 社区理发店",
+    "category": "理发",
+    "place": "ул. Якуба Коласа, 69",
+    "summary": "男女基础剪发价格接近，适合定期修短。",
+    "activities": "先给理发师看正面和侧面照片。只想修发尾可以说 «Только подровнять кончики»。再确认洗发和吹干是否算在报价里。",
+    "price": "地图列出男剪、女剪均约 20–25 BYN。",
+    "tip": "周六比工作日早关门。",
+    "image": "./media/student-glorius-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-glorius-1.webp",
+        "description": "店内工位",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/glorius/1252698000/gallery/"
+      },
+      {
+        "image": "./media/student-glorius-3.webp",
+        "description": "室内陈设",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/glorius/1252698000/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/glorius/1252698000/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/glorius/1252698000/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 69，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 69, Минск",
+    "destination": "Глориус, ул. Якуба Коласа, 69, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/glorius/1252698000/"
+  },
+  {
+    "title": "Арт 理发店",
+    "category": "理发",
+    "place": "ул. Максима Богдановича, 78",
+    "summary": "适合预算有限、只想把头发修整齐的同学。",
+    "activities": "报名前说清楚想用推剪还是剪刀。两侧想留长一点可以说 «По бокам не слишком коротко»，也可以直接给理发师看长度。",
+    "price": "地图列出的男剪约 7–21 BYN，女剪约 15–26 BYN。",
+    "tip": "最低价可能仅适用于简单项目，先确认总价。",
+    "image": "./media/student-art-6.webp",
+    "gallery": [
+      {
+        "image": "./media/student-art-1.webp",
+        "description": "理发椅",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/art/170521428939/gallery/"
+      },
+      {
+        "image": "./media/student-art-0.webp",
+        "description": "入口通道",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/art/170521428939/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/art/170521428939/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/art/170521428939/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Максима Богдановича, 78，明斯克",
+    "russianAddress": "ул. Максима Богдановича, 78, Минск",
+    "destination": "Арт, ул. Максима Богдановича, 78, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/art/170521428939/"
+  },
+  {
+    "title": "Sacuz 发型工作室",
+    "category": "理发",
+    "place": "ул. Якуба Коласа, 21",
+    "summary": "靠近学校，适合想换发型或处理长发造型的同学。",
+    "activities": "预约时可以发一张现在的发型和一张目标图。如果需要烫染，提前说清头发长度和上次染发时间，方便店里估算用时。",
+    "price": "男剪约 55 BYN，女剪约 80–100 BYN，烫染另计。",
+    "tip": "想保留长度可以说 «Сохранить длину»。",
+    "image": "./media/student-salon-6.webp",
+    "gallery": [
+      {
+        "image": "./media/student-salon-7.webp",
+        "description": "进店通道",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/salon_sacuz/1012626697/gallery/"
+      },
+      {
+        "image": "./media/student-salon-4.webp",
+        "description": "发型展示",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/salon_sacuz/1012626697/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "http://sacuz.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/salon_sacuz/1012626697/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/salon_sacuz/1012626697/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 21，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 21, Минск",
+    "destination": "Sacuz, ул. Якуба Коласа, 21, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/salon_sacuz/1012626697/"
+  },
+  {
+    "title": "Хулиган 男士理发店",
+    "category": "理发",
+    "place": "ул. Якуба Коласа, 37",
+    "summary": "主楼往雅库布·科拉斯街走，适合剪短发或修胡须。",
+    "activities": "预约时区分单剪和剪发加修胡须。想让两侧自然渐变可以说 «Плавный переход»，再用手示意渐变从多高开始。",
+    "price": "门店项目表列男士剪发 45 BYN，剪发加修胡须 65 BYN。",
+    "tip": "与 Pizza Tempo 门牌相同，认准理发店转灯。",
+    "image": "./media/student-hooligan-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-hooligan-5.webp",
+        "description": "夜间门面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/khuligan/52088927048/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://dikidi.net/557289"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/khuligan/52088927048/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/khuligan/52088927048/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 37，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 37, Минск",
+    "destination": "Хулиган, ул. Якуба Коласа, 37, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/khuligan/52088927048/"
+  },
+  {
+    "title": "Солана 理发与造型",
+    "category": "理发",
+    "place": "ул. Якуба Коласа, 7",
+    "summary": "离学校近的综合沙龙，可约剪发和造型。",
+    "activities": "只做剪发就明确说 стрижка，若还想做吹整则问 укладка。长发可以先发照片询价，避免把造型和基础剪发混在一起。",
+    "price": "男剪约 30–64 BYN，女剪约 70–90 BYN。",
+    "tip": "预约时确认理发师、时间以及洗吹是否另收费。",
+    "image": "./media/student-solana-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-solana-6.webp",
+        "description": "造型区",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/solana_byuti_bar/188412534360/gallery/"
+      },
+      {
+        "image": "./media/student-solana-4.webp",
+        "description": "前台细节",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/solana_byuti_bar/188412534360/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://dikidi.net/743397"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/solana_byuti_bar/188412534360/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/solana_byuti_bar/188412534360/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 7，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 7, Минск",
+    "destination": "Солана, ул. Якуба Коласа, 7, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/solana_byuti_bar/188412534360/"
+  },
+  {
+    "title": "Happy Coffee 自习咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "просп. Машерова, 12",
+    "summary": "有插座的咖啡馆，适合带电脑处理课件。",
+    "activities": "进店先找插座附近的小桌，确认能充电再点单。写完一份作业后可以沿马舍罗夫大道走走，换换脑子。",
+    "price": "卡布奇诺约 8–9 BYN。",
+    "tip": "插座座位有限，带好充电器，忙时尽量避开大桌。",
+    "image": "./media/student-happy-6.webp",
+    "gallery": [
+      {
+        "image": "./media/student-happy-5.webp",
+        "description": "室内座位",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/happy_coffee/186313076001/gallery/"
+      },
+      {
+        "image": "./media/student-happy-4.webp",
+        "description": "店铺标识",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/happy_coffee/186313076001/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/happy_coffee/186313076001/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/happy_coffee/186313076001/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Машерова, 12，明斯克",
+    "russianAddress": "просп. Машерова, 12, Минск",
+    "destination": "Happy coffee, просп. Машерова, 12, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/happy_coffee/186313076001/"
+  },
+  {
+    "title": "Кофейня М 自习咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "ул. Карла Маркса, 17",
+    "summary": "卡尔·马克思街上有桌面空间的咖啡馆，适合读材料。",
+    "activities": "在窗边摊开笔记本，先花一杯咖啡的时间读完一篇文章。这里有客人带电脑工作的记录，想保持专注建议带耳机。",
+    "price": "卡布奇诺约 8 BYN 起，地图人均参考 20 BYN 起。",
+    "tip": "临街座位采光好，介意屏幕反光可以先看看内侧。",
+    "image": "./media/student-coffeem-4.webp",
+    "gallery": [
+      {
+        "image": "./media/student-coffeem-5.webp",
+        "description": "街边门面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kofeynya_m/58035816480/gallery/"
+      },
+      {
+        "image": "./media/student-coffeem-7.webp",
+        "description": "甜点柜",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/kofeynya_m/58035816480/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "http://mcafe.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/kofeynya_m/58035816480/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/kofeynya_m/58035816480/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Карла Маркса, 17，明斯克",
+    "russianAddress": "ул. Карла Маркса, 17, Минск",
+    "destination": "Кофейня М, ул. Карла Маркса, 17, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/kofeynya_m/58035816480/"
+  },
+  {
+    "title": "Liberica 工作日自习咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "ул. Короля, 51",
+    "summary": "科罗利亚街的白天自习点，地图资料标注允许用电脑。",
+    "activities": "适合上午来整理笔记或写报告，下午早点收工。要买中国食品的话，结束后可以顺路去同一门牌的 РМБ。",
+    "price": "未查到稳定的饮品单价，点单前看吧台菜单。",
+    "tip": "仅查到工作日营业，傍晚就关门。",
+    "image": "./media/student-liberica-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-liberica-4.webp",
+        "description": "店内小桌",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/liberica/103190636215/gallery/"
+      },
+      {
+        "image": "./media/student-liberica-7.webp",
+        "description": "吧台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/liberica/103190636215/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/liberica/103190636215/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/liberica/103190636215/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Короля, 51，明斯克",
+    "russianAddress": "ул. Короля, 51, Минск",
+    "destination": "Liberica, ул. Короля, 51, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/liberica/103190636215/"
+  },
+  {
+    "title": "Ne’on 自习咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "ул. Якуба Коласа, 33",
+    "summary": "学校附近开到晚上的咖啡馆，适合下课后短时复习。",
+    "activities": "店里有彩色灯光，适合用电脑改文档或与同学讨论小组作业。要读纸质材料，优先找光线充足的位置。",
+    "price": "卡布奇诺约 6.50–8 BYN。",
+    "tip": "晚上也有人来聊天，需要安静环境时建议带耳机。",
+    "image": "./media/student-neon-5.webp",
+    "gallery": [
+      {
+        "image": "./media/student-neon-2.webp",
+        "description": "桌面与饮品",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/ne_on/151719792446/gallery/"
+      },
+      {
+        "image": "./media/student-neon-3.webp",
+        "description": "店内灯光",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/ne_on/151719792446/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/ne_on/151719792446/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/ne_on/151719792446/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 33，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 33, Минск",
+    "destination": "Ne’on, ул. Якуба Коласа, 33, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/ne_on/151719792446/"
+  },
+  {
+    "title": "Red Coffee Store 自习咖啡馆",
+    "category": "咖啡与烘焙",
+    "place": "Октябрьская ул., 19, корп. 4",
+    "summary": "十月街有宽桌的咖啡馆，适合和同学一起改演示稿。",
+    "activities": "地图标注可以带电脑。两个人可以面对面坐，先把报告过一遍，再去十月街看壁画。一个人来也可以选靠窗的位置。",
+    "price": "卡布奇诺约 7–8.50 BYN，人均参考 10–15 BYN。",
+    "tip": "十月街同一门牌有多栋建筑，注意是第 4 栋。",
+    "image": "./media/student-red-6.webp",
+    "gallery": [
+      {
+        "image": "./media/student-red-4.webp",
+        "description": "点单台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/red_coffee_store/73143785962/gallery/"
+      },
+      {
+        "image": "./media/student-red-5.webp",
+        "description": "咖啡设备",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/red_coffee_store/73143785962/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/red_coffee_store/73143785962/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/red_coffee_store/73143785962/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Октябрьская ул., 19, корп. 4，明斯克",
+    "russianAddress": "Октябрьская ул., 19, корп. 4, Минск",
+    "destination": "Red Coffee Store, Октябрьская ул., 19, корп. 4, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/red_coffee_store/73143785962/"
+  },
+  {
+    "title": "Пирамида 台球厅",
+    "category": "聚会娱乐",
+    "place": "ул. Чернышевского, 10А",
+    "summary": "切尔尼舍夫斯基街上的台球厅，适合两三个人拼桌费。",
+    "activities": "先问有没有美式落袋球桌，美式叫 пул，俄式叫 русский бильярд。订一小时试手感，再决定是否续台。",
+    "price": "地图参考桌费每小时 10–16 BYN，按桌计费方式请向店里确认。",
+    "tip": "进门前先看绿色招牌，周末开门更早。",
+    "image": "./media/student-pyramid-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-pyramid-5.webp",
+        "description": "场馆入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/piramida/1078739120/gallery/"
+      },
+      {
+        "image": "./media/student-pyramid-6.webp",
+        "description": "球桌细节",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/piramida/1078739120/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://www.probilliard.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/piramida/1078739120/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/piramida/1078739120/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Чернышевского, 10А，明斯克",
+    "russianAddress": "ул. Чернышевского, 10А, Минск",
+    "destination": "Пирамида, ул. Чернышевского, 10А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/piramida/1078739120/"
+  },
+  {
+    "title": "Мерлинова Борода 桌游俱乐部",
+    "category": "聚会娱乐",
+    "place": "Октябрьская ул., 16, корп. 28",
+    "summary": "十月街的桌游馆，整面墙都是可以挑选的桌游。",
+    "activities": "第一次去先向店员说明人数和想玩的时长。俄语不太熟时，可以请店员推荐一款卡牌文字少、靠图案或动作就能玩的游戏。",
+    "price": "公开预订项目列出大厅桌位 20、VIP 房 25、休闲房 30 BYN。先确认计费时长和人数。",
+    "tip": "在十月街 16 号第 28 栋，第一次去留几分钟找入口。",
+    "image": "./media/student-merlin-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-merlin-2.webp",
+        "description": "桌游收藏",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/merlinova_boroda/166932698632/gallery/"
+      },
+      {
+        "image": "./media/student-merlin-3.webp",
+        "description": "游戏桌面",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/merlinova_boroda/166932698632/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://boardgamelab.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/merlinova_boroda/166932698632/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/merlinova_boroda/166932698632/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Октябрьская ул., 16, корп. 28，明斯克",
+    "russianAddress": "Октябрьская ул., 16, корп. 28, Минск",
+    "destination": "Мерлинова Борода, Октябрьская ул., 16, корп. 28, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/merlinova_boroda/166932698632/"
+  },
+  {
+    "title": "Табу 卡拉 OK（KTV）",
+    "category": "聚会娱乐",
+    "place": "Интернациональная ул., 36",
+    "summary": "市中心的夜间 KTV，有公共歌厅，适合想上台唱歌的朋友。",
+    "activities": "订位先问大厅排歌规则。想唱中文歌，可以提前把歌名和歌手发给店家查曲库。需要独立包厢时另问，别默认订桌就是包厢。",
+    "price": "地图所列歌厅桌位最低消费为每人 100 BYN，订位前确认当晚规则。",
+    "tip": "属于夜间娱乐场所，出发前确认入场年龄要求并带证件。",
+    "image": "./media/student-tabu-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-tabu-2.webp",
+        "description": "舞台灯光",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tabu/116120302700/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://tabu.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/tabu/116120302700/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tabu/116120302700/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "Интернациональная ул., 36，明斯克",
+    "russianAddress": "Интернациональная ул., 36, Минск",
+    "destination": "Табу, Интернациональная ул., 36, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tabu/116120302700/"
+  },
+  {
+    "title": "Клуб Центр 台球厅",
+    "category": "聚会娱乐",
+    "place": "ул. Свердлова, 11",
+    "summary": "斯维尔德洛夫街上的台球厅，适合晚饭后约一局。",
+    "activities": "约球时先说清桌型和人数。想问有没有空桌，说 «Есть свободный стол на час?»，再确认起算时间。",
+    "price": "未核实固定桌费，预订前问每小时价格和不足一小时如何算。",
+    "tip": "营业跨午夜，凌晨出发时注意核对具体日期。",
+    "image": "./media/student-center-1.webp",
+    "gallery": [],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/klub_tsentr/71682766371/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/klub_tsentr/71682766371/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Свердлова, 11，明斯克",
+    "russianAddress": "ул. Свердлова, 11, Минск",
+    "destination": "Клуб центр, ул. Свердлова, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/klub_tsentr/71682766371/"
+  },
+  {
+    "title": "Европа 台球俱乐部",
+    "category": "聚会娱乐",
+    "place": "ул. Сурганова, 57Б",
+    "summary": "苏尔加诺夫街的大型台球场所，适合几个人分组打球。",
+    "activities": "先问能否预留相邻球桌。如果想比赛，可以按每局轮换搭档，开球前确认桌费和餐饮是否分开结算。",
+    "price": "地图参考桌费每小时 21–24 BYN，餐饮另计。",
+    "tip": "周末晚上建议提前订桌。",
+    "image": "./media/student-europa-0.webp",
+    "gallery": [],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/europa_club/1207500113/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/europa_club/1207500113/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Сурганова, 57Б，明斯克",
+    "russianAddress": "ул. Сурганова, 57Б, Минск",
+    "destination": "Европа, ул. Сурганова, 57Б, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/europa_club/1207500113/"
+  },
+  {
+    "title": "RoboCopy 自助打印点",
+    "category": "生活服务",
+    "place": "ул. Якуба Коласа, 12, корп. 1",
+    "summary": "从主楼步行约 5 分钟，适合上课前临时补打文件。",
+    "activities": "找蓝色自助打印机。出发前把文档另存为 PDF，确认纸张和页码，再按机器提示操作。印长报告前先打一页检查边距。",
+    "price": "按机器显示的页数和选项结算，付款前检查预览。",
+    "tip": "设备在建筑内，注意第 1 栋的开放时间。",
+    "image": "./media/student-robo-5.webp",
+    "gallery": [
+      {
+        "image": "./media/student-robo-6.webp",
+        "description": "楼栋入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/robocopy/127615660122/gallery/"
+      },
+      {
+        "image": "./media/student-robo-0.webp",
+        "description": "建筑外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/robocopy/127615660122/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "http://www.robocopy.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/robocopy/127615660122/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/robocopy/127615660122/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 12, корп. 1，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 12, корп. 1, Минск",
+    "destination": "RoboCopy, ул. Якуба Коласа, 12, корп. 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/robocopy/127615660122/"
+  },
+  {
+    "title": "Формат 打印与证件照",
+    "category": "生活服务",
+    "place": "ул. Богдана Хмельницкого, 10",
+    "summary": "能打材料也能拍证件照，适合一次办完几件事。",
+    "activities": "打印图纸先说明纸张大小和比例。拍证件照带上学校给的尺寸和背景要求，需要电子版就在拍摄前告诉店员。",
+    "price": "地图列出的文印项目 0.60 BYN，快照项目 20 BYN，具体张数和规格到店确认。",
+    "tip": "复印用 копия，双面打印用 двусторонняя печать。",
+    "image": "./media/student-format-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-format-5.webp",
+        "description": "服务柜台",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/format/126255872850/gallery/"
+      },
+      {
+        "image": "./media/student-format-6.webp",
+        "description": "证件照样例",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/format/126255872850/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://formatprint.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/format/126255872850/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/format/126255872850/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Богдана Хмельницкого, 10，明斯克",
+    "russianAddress": "ул. Богдана Хмельницкого, 10, Минск",
+    "destination": "Формат, ул. Богдана Хмельницкого, 10, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/format/126255872850/"
+  },
+  {
+    "title": "Техсвязь 手机维修",
+    "category": "生活服务",
+    "place": "просп. Независимости, 58",
+    "summary": "独立大道上的维修点，适合课间带手机去询价。",
+    "activities": "把型号和故障现象提前记好。询问检测费、配件类型和取机时间，确认不修时是否仍要支付检测费。",
+    "price": "维修按机型和故障报价，未查到统一检测费。",
+    "tip": "送修前自行备份重要资料，保留取机凭证。",
+    "image": "./media/student-tek-0.webp",
+    "gallery": [
+      {
+        "image": "./media/student-tek-1.webp",
+        "description": "街边入口",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tekhsvyaz/1293252930/gallery/"
+      },
+      {
+        "image": "./media/student-tek-6.webp",
+        "description": "门店标识",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/tekhsvyaz/1293252930/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/tekhsvyaz/1293252930/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/tekhsvyaz/1293252930/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "просп. Независимости, 58，明斯克",
+    "russianAddress": "просп. Независимости, 58, Минск",
+    "destination": "Техсвязь, просп. Независимости, 58, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tekhsvyaz/1293252930/"
+  },
+  {
+    "title": "РемТех 手机与电脑维修",
+    "category": "生活服务",
+    "place": "ул. Якуба Коласа, 40",
+    "summary": "雅库布·科拉斯街的维修店，也有电脑系统服务。",
+    "activities": "问价时将人工费和屏幕等配件费分开。电脑需要重装时，先说明哪些资料必须保留，再确认是否已有备份。",
+    "price": "地图列出 Windows 和驱动安装 90 BYN。Galaxy A50 换屏人工 130 BYN 起，屏幕另计。",
+    "tip": "带上设备的准确型号，先拿到总报价再决定。",
+    "image": "./media/student-rem-1.webp",
+    "gallery": [
+      {
+        "image": "./media/student-rem-6.webp",
+        "description": "进店通道",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/remtekh_elektroniks/122102313991/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://remteh.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/remtekh_elektroniks/122102313991/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/remtekh_elektroniks/122102313991/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Якуба Коласа, 40，明斯克",
+    "russianAddress": "ул. Якуба Коласа, 40, Минск",
+    "destination": "РемТех, ул. Якуба Коласа, 40, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/remtekh_elektroniks/122102313991/"
+  },
+  {
+    "title": "Чайка 洗衣店",
+    "category": "生活服务",
+    "place": "ул. Кульман, 5",
+    "summary": "宿舍洗衣机装不下大件时，可以带来咨询。",
+    "activities": "先确认衣物材质和洗标，问能否处理床品、如何称重、多久取件。需要烘干的话，提前问清是否另计。",
+    "price": "按衣物类型和服务项目报价，未核实每公斤价格。",
+    "tip": "周一和周日没有查到营业时段，带大件出门前先联系门店。",
+    "image": "./media/student-laundry-2.webp",
+    "gallery": [
+      {
+        "image": "./media/student-laundry-1.webp",
+        "description": "门店外观",
+        "credit": "Yandex Maps · 场地相册",
+        "source": "https://yandex.by/maps/org/chayka/1241179436/gallery/"
+      }
+    ],
+    "sources": [
+      [
+        "门店网站或预约页",
+        "https://chaika.by/"
+      ],
+      [
+        "门店资料与价格参考",
+        "https://yandex.by/maps/org/chayka/1241179436/"
+      ],
+      [
+        "封面与实景照片",
+        "https://yandex.by/maps/org/chayka/1241179436/gallery/"
+      ]
+    ],
+    "originals": [],
+    "address": "ул. Кульман, 5，明斯克",
+    "russianAddress": "ул. Кульман, 5, Минск",
+    "destination": "Чайка, ул. Кульман, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/chayka/1241179436/"
   }
 ];

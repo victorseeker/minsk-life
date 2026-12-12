@@ -15,6 +15,12 @@
   };
 
   const markerPaths = {
+    groceries: '<path d="m3 10 2 10h14l2-10zM7 10l4-7m6 7-4-7M9 14v3m6-3v3"/>',
+    hair: '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l13 12M8 16 21 4"/>',
+    billiards: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="9" r="2.5"/><ellipse cx="12" cy="14.5" rx="3.2" ry="3"/>',
+    dice: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.1M16 8h.1M12 12h.1M8 16h.1M16 16h.1" stroke-width="3"/>',
+    printer: '<path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM16 10.5h1"/>',
+    phone: '<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>',
     restaurant: '<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 2-4 5-4 9h4m0-9v18"/>',
     chinese: '<path d="M3 12h18c0 5-3 8-7 8h-4c-4 0-7-3-7-8Zm5 10h8M4 5l15 4M7 2l13 4"/>',
     coffee: '<path d="M4 8h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a2 2 0 0 1 0 4h-2M3 21h17M8 3v2m4-2v2"/>',
@@ -43,11 +49,17 @@
     '演出博物馆': 'museum',
     '运动体验': 'activity',
     '购物': 'shopping',
+    '亚洲食品': 'groceries',
+    '理发': 'hair',
+    '聚会娱乐': 'dice',
     '按摩与放松': 'wellness',
     '生活服务': 'services'
   };
   const venueTypes = {
     gates: 'landmark',
+    'student-pyramid':'billiards','student-center':'billiards','student-europa':'billiards',
+    'student-tabu':'stage','student-robo':'printer','student-format':'printer','city-printshop':'printer',
+    'student-tek':'phone','student-rem':'phone',
     'city-trinity': 'landmark',
     'city-hall': 'landmark',
     'national-library': 'landmark',
@@ -110,6 +122,35 @@
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://www.openstreetmap.org/fixthemap">纠正地图</a>'
     }).addTo(map);
     markers = L.layerGroup().addTo(map);
+    const panel = document.createElement('dialog');
+    panel.id = 'full-map';
+    panel.setAttribute('aria-label','全屏地图');
+    document.body.append(panel);
+    const home = mapElement.parentNode;
+    const placeholder = document.createElement('div');
+    const expand = button('全屏', () => {
+      if(panel.open){ panel.close(); return; }
+      placeholder.style.height = mapElement.offsetHeight + 'px';
+      home.insertBefore(placeholder,mapElement);
+      panel.append(mapElement);
+      expand.textContent='退出全屏';
+      panel.showModal();
+      map.invalidateSize({animate:false});
+      expand.focus({preventScroll:true});
+    });
+    expand.className='map-expand';
+    expand.setAttribute('aria-controls',panel.id);
+    L.DomEvent.disableClickPropagation(expand);
+    const control=L.control({position:'topright'});
+    control.onAdd=()=>expand;
+    control.addTo(map);
+    panel.addEventListener('close',()=>{
+      placeholder.replaceWith(mapElement);
+      expand.textContent='全屏';
+      map.invalidateSize({animate:false});
+      expand.focus({preventScroll:true});
+    });
+    new ResizeObserver(()=>map.invalidateSize({animate:false})).observe(mapElement);
   }
 
   function showCampus() {
@@ -278,7 +319,7 @@
     if (!place?.points.length) return;
     if (place !== campusPlace && selectedCategory !== '全部') selectCategory(place.note.category);
     showMap();
-    document.querySelector('#map-panel').scrollIntoView({ block: 'start' });
+    if(!mapElement.closest('dialog')) document.querySelector('#map-panel').scrollIntoView({ block: 'start' });
     const marker = firstMarkerByPlaceId.get(place.id);
     if (!marker) return;
     map.setView(marker.getLatLng(), 16, { animate: false });

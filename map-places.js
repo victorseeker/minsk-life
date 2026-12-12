@@ -1335,6 +1335,532 @@ window.minskMapPlaces = {
       "walkFromCampus": 2010,
       "taxiFromCampus": 288,
       "taxiNearby": true
+    },
+    {
+      "id": "student-tempo",
+      "title": "Пицца Темпо 披萨店",
+      "points": [
+        {
+          "coordinates": [
+            53.925833,
+            27.592936
+          ],
+          "source": "https://yandex.by/maps/org/pitstsa_tempo/1063604969/"
+        }
+      ],
+      "walkFromCampus": 618,
+      "taxiFromCampus": 142
+    },
+    {
+      "id": "student-padthai",
+      "title": "Pad Thai 泰式炒面",
+      "points": [
+        {
+          "coordinates": [
+            53.88972,
+            27.545688
+          ],
+          "source": "https://yandex.by/maps/org/pad_thai/122421723806/"
+        }
+      ],
+      "walkFromCampus": 4080,
+      "taxiFromCampus": 622
+    },
+    {
+      "id": "student-mirage",
+      "title": "Мираж 烤肉卷",
+      "points": [
+        {
+          "coordinates": [
+            53.921292,
+            27.579842
+          ],
+          "source": "https://yandex.by/maps/org/mirazh/193403044975/"
+        }
+      ],
+      "walkFromCampus": 938,
+      "taxiFromCampus": 288
+    },
+    {
+      "id": "student-pelmeni",
+      "title": "Пельмени 俄式饺子馆",
+      "points": [
+        {
+          "coordinates": [
+            53.929937,
+            27.611349
+          ],
+          "source": "https://yandex.by/maps/org/pelmeni/31276592208/"
+        }
+      ],
+      "walkFromCampus": 1582,
+      "taxiFromCampus": 334
+    },
+    {
+      "id": "student-mama",
+      "title": "Мама Дома 家常薄饼",
+      "points": [
+        {
+          "coordinates": [
+            53.889731,
+            27.545689
+          ],
+          "source": "https://yandex.by/maps/org/mama_doma/233874089777/"
+        }
+      ],
+      "walkFromCampus": 4080,
+      "taxiFromCampus": 622
+    },
+    {
+      "id": "student-doner",
+      "title": "Papa Doner 科拉斯广场烤肉卷",
+      "points": [
+        {
+          "coordinates": [
+            53.917439,
+            27.587924
+          ],
+          "source": "https://yandex.by/maps/org/papa_doner/208378612254/"
+        }
+      ],
+      "walkFromCampus": 362,
+      "taxiFromCampus": 246
+    },
+    {
+      "id": "student-mak",
+      "title": "Мак.by 独立大道汉堡店",
+      "points": [
+        {
+          "coordinates": [
+            53.900957,
+            27.559171
+          ],
+          "source": "https://yandex.by/maps/org/mak_by/83060720944/"
+        }
+      ],
+      "walkFromCampus": 2601,
+      "taxiFromCampus": 353
+    },
+    {
+      "id": "student-dodo",
+      "title": "Додо Пицца 南城披萨店",
+      "points": [
+        {
+          "coordinates": [
+            53.839909,
+            27.569397
+          ],
+          "source": "https://yandex.by/maps/org/dodo_pitstsa/49547904910/"
+        }
+      ],
+      "walkFromCampus": 8763,
+      "taxiFromCampus": 989
+    },
+    {
+      "id": "student-panda",
+      "title": "Панда Рамен 熊猫拉面",
+      "points": [
+        {
+          "coordinates": [
+            53.938095,
+            27.488626
+          ],
+          "source": "https://yandex.by/maps/org/panda_ramen/82049074691/"
+        }
+      ],
+      "walkFromCampus": 6244,
+      "taxiFromCampus": 768
+    },
+    {
+      "id": "student-burger",
+      "title": "Burger King 独立大道东段店",
+      "points": [
+        {
+          "coordinates": [
+            53.946613,
+            27.689084
+          ],
+          "source": "https://yandex.by/maps/org/burger_king/45024254709/"
+        }
+      ],
+      "walkFromCampus": 5987,
+      "taxiFromCampus": 699
+    },
+    {
+      "id": "student-yoomi",
+      "title": "Yoomi 亚洲食品店",
+      "points": [
+        {
+          "coordinates": [
+            53.865766,
+            27.485959
+          ],
+          "source": "https://yandex.by/maps/org/yoomi/9941960444/"
+        }
+      ],
+      "walkFromCampus": 8034,
+      "taxiFromCampus": 954
+    },
+    {
+      "id": "student-rmb",
+      "title": "РМБ 中国食品店",
+      "points": [
+        {
+          "coordinates": [
+            53.904745,
+            27.53437
+          ],
+          "source": "https://yandex.by/maps/org/kitayskiy_magazin_rmb/218182987153/"
+        }
+      ],
+      "walkFromCampus": 3988,
+      "taxiFromCampus": 540
+    },
+    {
+      "id": "student-asia",
+      "title": "Азия-продукт 亚洲食品铺",
+      "points": [
+        {
+          "coordinates": [
+            53.919871,
+            27.577938
+          ],
+          "source": "https://yandex.by/maps/org/aziya_produkt/186014667033/"
+        }
+      ],
+      "walkFromCampus": 1065,
+      "taxiFromCampus": 268,
+      "taxiNearby": true
+    },
+    {
+      "id": "student-tuch",
+      "title": "图钦巷亚洲食品店",
+      "points": [
+        {
+          "coordinates": [
+            53.906541,
+            27.529545
+          ],
+          "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
+        }
+      ],
+      "walkFromCampus": 4197,
+      "taxiFromCampus": 543
+    },
+    {
+      "id": "student-uzbek",
+      "title": "Узбекская лавка 乌兹别克香料铺",
+      "points": [
+        {
+          "coordinates": [
+            53.872895,
+            27.640353
+          ],
+          "source": "https://yandex.by/maps/org/uzbekskiye_spetsii/205320017744/"
+        }
+      ],
+      "walkFromCampus": 5652,
+      "taxiFromCampus": 865
+    },
+    {
+      "id": "student-glorius",
+      "title": "Глориус 社区理发店",
+      "points": [
+        {
+          "coordinates": [
+            53.937784,
+            27.602516
+          ],
+          "source": "https://yandex.by/maps/org/glorius/1252698000/"
+        }
+      ],
+      "walkFromCampus": 1896,
+      "taxiFromCampus": 312
+    },
+    {
+      "id": "student-art",
+      "title": "Арт 理发店",
+      "points": [
+        {
+          "coordinates": [
+            53.927958,
+            27.57438
+          ],
+          "source": "https://yandex.by/maps/org/art/170521428939/"
+        }
+      ],
+      "walkFromCampus": 1400,
+      "taxiFromCampus": 371
+    },
+    {
+      "id": "student-salon",
+      "title": "Sacuz 发型工作室",
+      "points": [
+        {
+          "coordinates": [
+            53.922277,
+            27.588866
+          ],
+          "source": "https://yandex.by/maps/org/salon_sacuz/1012626697/"
+        }
+      ],
+      "walkFromCampus": 442,
+      "taxiFromCampus": 138
+    },
+    {
+      "id": "student-hooligan",
+      "title": "Хулиган 男士理发店",
+      "points": [
+        {
+          "coordinates": [
+            53.925784,
+            27.592515
+          ],
+          "source": "https://yandex.by/maps/org/khuligan/52088927048/"
+        }
+      ],
+      "walkFromCampus": 630,
+      "taxiFromCampus": 145
+    },
+    {
+      "id": "student-solana",
+      "title": "Солана 理发与造型",
+      "points": [
+        {
+          "coordinates": [
+            53.91975,
+            27.586174
+          ],
+          "source": "https://yandex.by/maps/org/solana_byuti_bar/188412534360/"
+        }
+      ],
+      "walkFromCampus": 513,
+      "taxiFromCampus": 137
+    },
+    {
+      "id": "student-happy",
+      "title": "Happy Coffee 自习咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.913812,
+            27.575066
+          ],
+          "source": "https://yandex.by/maps/org/happy_coffee/186313076001/"
+        }
+      ],
+      "walkFromCampus": 1254,
+      "taxiFromCampus": 205
+    },
+    {
+      "id": "student-coffeem",
+      "title": "Кофейня М 自习咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.89671,
+            27.553884
+          ],
+          "source": "https://yandex.by/maps/org/kofeynya_m/58035816480/"
+        }
+      ],
+      "walkFromCampus": 3127,
+      "taxiFromCampus": 492
+    },
+    {
+      "id": "student-liberica",
+      "title": "Liberica 工作日自习咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.90483,
+            27.534429
+          ],
+          "source": "https://yandex.by/maps/org/liberica/103190636215/"
+        }
+      ],
+      "walkFromCampus": 3974,
+      "taxiFromCampus": 537
+    },
+    {
+      "id": "student-neon",
+      "title": "Ne’on 自习咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.924881,
+            27.591894
+          ],
+          "source": "https://yandex.by/maps/org/ne_on/151719792446/"
+        }
+      ],
+      "walkFromCampus": 520,
+      "taxiFromCampus": 139
+    },
+    {
+      "id": "student-red",
+      "title": "Red Coffee Store 自习咖啡馆",
+      "points": [
+        {
+          "coordinates": [
+            53.891295,
+            27.573245
+          ],
+          "source": "https://yandex.by/maps/org/red_coffee_store/73143785962/"
+        }
+      ],
+      "walkFromCampus": 3751,
+      "taxiFromCampus": 566
+    },
+    {
+      "id": "student-pyramid",
+      "title": "Пирамида 台球厅",
+      "points": [
+        {
+          "coordinates": [
+            53.928327,
+            27.601185
+          ],
+          "source": "https://yandex.by/maps/org/piramida/1078739120/"
+        }
+      ],
+      "walkFromCampus": 1184,
+      "taxiFromCampus": 230
+    },
+    {
+      "id": "student-merlin",
+      "title": "Мерлинова Борода 桌游俱乐部",
+      "points": [
+        {
+          "coordinates": [
+            53.888407,
+            27.576212
+          ],
+          "source": "https://yandex.by/maps/org/merlinova_boroda/166932698632/"
+        }
+      ],
+      "walkFromCampus": 3906,
+      "taxiFromCampus": 582
+    },
+    {
+      "id": "student-tabu",
+      "title": "Табу 卡拉 OK（KTV）",
+      "points": [
+        {
+          "coordinates": [
+            53.904684,
+            27.561761
+          ],
+          "source": "https://yandex.by/maps/org/tabu/116120302700/"
+        }
+      ],
+      "walkFromCampus": 2434,
+      "taxiFromCampus": 401
+    },
+    {
+      "id": "student-center",
+      "title": "Клуб Центр 台球厅",
+      "points": [
+        {
+          "coordinates": [
+            53.893161,
+            27.557036
+          ],
+          "source": "https://yandex.by/maps/org/klub_tsentr/71682766371/"
+        }
+      ],
+      "walkFromCampus": 3549,
+      "taxiFromCampus": 506
+    },
+    {
+      "id": "student-europa",
+      "title": "Европа 台球俱乐部",
+      "points": [
+        {
+          "coordinates": [
+            53.928438,
+            27.58286
+          ],
+          "source": "https://yandex.by/maps/org/europa_club/1207500113/"
+        }
+      ],
+      "walkFromCampus": 1184,
+      "taxiFromCampus": 392
+    },
+    {
+      "id": "student-robo",
+      "title": "RoboCopy 自助打印点",
+      "points": [
+        {
+          "coordinates": [
+            53.920958,
+            27.589231
+          ],
+          "source": "https://yandex.by/maps/org/robocopy/127615660122/"
+        }
+      ],
+      "walkFromCampus": 278,
+      "taxiFromCampus": 80
+    },
+    {
+      "id": "student-format",
+      "title": "Формат 打印与证件照",
+      "points": [
+        {
+          "coordinates": [
+            53.92391,
+            27.595282
+          ],
+          "source": "https://yandex.by/maps/org/format/126255872850/"
+        }
+      ],
+      "walkFromCampus": 408,
+      "taxiFromCampus": 165
+    },
+    {
+      "id": "student-tek",
+      "title": "Техсвязь 手机维修",
+      "points": [
+        {
+          "coordinates": [
+            53.918115,
+            27.58961
+          ],
+          "source": "https://yandex.by/maps/org/tekhsvyaz/1293252930/"
+        }
+      ],
+      "walkFromCampus": 338,
+      "taxiFromCampus": 248
+    },
+    {
+      "id": "student-rem",
+      "title": "РемТех 手机与电脑维修",
+      "points": [
+        {
+          "coordinates": [
+            53.929289,
+            27.597996
+          ],
+          "source": "https://yandex.by/maps/org/remtekh_elektroniks/122102313991/"
+        }
+      ],
+      "walkFromCampus": 987,
+      "taxiFromCampus": 196
+    },
+    {
+      "id": "student-laundry",
+      "title": "Чайка 洗衣店",
+      "points": [
+        {
+          "coordinates": [
+            53.920483,
+            27.581104
+          ],
+          "source": "https://yandex.by/maps/org/chayka/1241179436/"
+        }
+      ],
+      "walkFromCampus": 862,
+      "taxiFromCampus": 323
     }
   ],
   "archived": [

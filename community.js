@@ -11,6 +11,7 @@ function setAdmin(value){
  if(token) sessionStorage.setItem('mlAdmin',token);
  else sessionStorage.removeItem('mlAdmin');
  admin.hidden=!token;
+ document.dispatchEvent(new Event('ml-session'));
 }
 async function request(path,body){
  const headers={};
@@ -125,6 +126,166 @@ if(list){
   }catch(e){notice.textContent=explain(e)}
   finally{submit.disabled=false}
  };
+}
+
+if($('#hours-editor')){
+ const editor=$('#hours-editor'), fields=$('#week-fields'), note=$('#note-detail');
+ const entry=$('#hours-edit-form'), message=$('#hours-error');
+ const dayIndexes=[1,2,3,4,5,6,0];
+ const inputs=[];
+ let version=0;
+ function refresh(){
+  updateStatuses();
+  const key=note.dataset.placeId;
+  editor.hidden=!token||!key;
+  if(note.open && notesByPlaceId.has(key))showSchedule(key,notesByPlaceId.get(key));
+ }
+ async function fetchHours(){
+  const n=++version;
+  try{
+   const rows=await request('/hours');
+   if(n!==version)return;
+   for(const id of updatedHours.keys())applySchedule(id,null);
+   for(const row of rows)applySchedule(row.place,row.week,row.updated);
+   refresh();
+  }catch{if(token)message.textContent='未能同步营业时间，请刷新后再编辑。'}
+ }
+ for(const i of dayIndexes){
+  const label=add(fields,'label','周'+'日一二三四五六'[i]);
+  const input=add(label,'input','');
+  input.placeholder='休息';
+  inputs[i]=input;
+ }
+ function fillWeek(){
+  const week=window.minskHours[note.dataset.placeId];
+  for(const i of dayIndexes)inputs[i].value=(week?.[i]||[]).map(([a,b])=>clockText(a)+'-'+clockText(b)).join(', ');
+  message.textContent='';
+ }
+ editor.querySelector('summary').onclick=()=>{if(!editor.open)fillWeek()};
+ $('#hours-repeat').onclick=()=>{for(const i of dayIndexes)inputs[i].value=inputs[1].value};
+ function readDay(input){
+  const text=input.value.trim().replaceAll('：',':');
+  if(!text||text==='休息')return [];
+  const slots=text.split(/[,，、]/);
+  if(slots.length>4)throw Error('每天最多 4 段营业时间');
+  return slots.map(slot=>{
+   const m=slot.trim().match(/^([01]?\d|2[0-3]):([0-5]\d)\s*[-–—]\s*([01]?\d|2[0-3]):([0-5]\d)$/);
+   if(!m){input.focus();throw Error('时间格式请用 09:00-21:00，午夜写 00:00')}
+   const a=Number(m[1])*60+Number(m[2]),b=Number(m[3])*60+Number(m[4]);
+   if(a===b&&a!==0)throw Error('全天营业请填写 00:00-00:00');
+   return [a,b];
+  }).sort((a,b)=>a[0]-b[0]);
+ }
+ entry.onsubmit=async e=>{
+  e.preventDefault();
+  const key=note.dataset.placeId;
+  try{
+   const reset=e.submitter?.id==='hours-reset';
+   if(reset&&!confirm('清除对这家店时间的修改，恢复站点原始资料？'))return;
+   const week=reset?null:inputs.map(readDay);
+   if(week&&!week.some(d=>d.length)&&!confirm('将此地点设为整周休息？'))return;
+   version++;
+   const result=await request('/admin',{action:'hours',place:key,week});
+   applySchedule(key,week,result.updated);
+   refresh();
+   if(key===note.dataset.placeId){fillWeek();message.textContent=reset?'已恢复原始资料':'已保存，所有访客可见'}
+  }catch(err){if(key===note.dataset.placeId)message.textContent=explain(err)}
+ };
+ document.addEventListener('place-open',()=>{editor.open=false;refresh()});
+ document.addEventListener('ml-session',refresh);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!editor.open)fetchHours()});
+ setInterval(()=>{if(!document.hidden&&!editor.open)fetchHours()},300000);
+ refresh();
+ fetchHours();
+}
+const commentForm=$('#comment-form');
+if(commentForm){
+ const area=$('#comments'), feed=$('#comment-list'), msg=$('#comment-status');
+ const more=$('#more-comments'), note=$('#note-detail'), jump=$('#see-comments');
+ const submit=commentForm.querySelector('button');
+ let place='', before=0, generation=0;
+ const url=()=>'/comments?place='+encodeURIComponent(place);
+ jump.onclick=()=>{area.scrollIntoView({block:'start'});commentForm.elements.message.focus({preventScroll:true})};
+ function commentRow(item){
+  const row=document.createElement('article');
+  const header=add(row,'header','');
+  add(header,'strong',item.nickname);
+  add(header,'time',new Date(item.created).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',dateStyle:'short',timeStyle:'short'})+' · 明斯克');
+  add(row,'p',item.message);
+  if(token){
+   const remove=add(row,'button','删除评论');
+   remove.type='button';
+   remove.onclick=async()=>{
+    if(!confirm('确定删除这条评论？'))return;
+    const version=generation;
+    try{
+     await request('/admin',{action:'removeComment',id:item.id});
+     if(version===generation){row.remove();msg.textContent='评论已删除'}
+    }catch(e){if(version===generation)msg.textContent=explain(e)}
+   };
+  }
+  return row;
+ }
+ async function readComments(append=false){
+  const version=++generation;
+  more.disabled=true;
+  try{
+   const data=await request(url()+(append?'&before='+before:''));
+   if(version!==generation)return;
+   if(!append)feed.replaceChildren();
+   feed.append(...data.items.map(commentRow));
+   before=data.items.at(-1)?.id||0;
+   more.hidden=!data.more;
+   more.textContent='查看更多评论';
+   msg.textContent=feed.childElementCount?'':'还没有评论，欢迎分享你的体验。';
+  }catch(e){
+   if(version!==generation)return;
+   msg.textContent=explain(e);
+   more.hidden=false;
+   more.textContent='重新加载';
+  }finally{if(version===generation)more.disabled=false}
+ }
+ more.onclick=()=>readComments(Boolean(before));
+ function openComments(){
+  generation++;
+  place=note.dataset.placeId;
+  area.hidden=jump.hidden=!place;
+  feed.replaceChildren();
+  more.hidden=true;
+  before=0;
+  commentForm.reset();
+  commentForm.elements.nickname.value=localStorage.getItem('mlNickname')||'';
+  submit.disabled=false;
+  if(place){
+   msg.textContent='正在读取评论…';
+   readComments();
+  }
+ }
+ commentForm.onsubmit=async event=>{
+  event.preventDefault();
+  if(submit.disabled||!place)return;
+  const body=Object.fromEntries(new FormData(commentForm));
+  if(!body.nickname.trim()||!body.message.trim()){msg.textContent='请填写昵称和评论';return}
+  const version=++generation;
+  submit.disabled=true;
+  more.disabled=true;
+  msg.textContent='正在发布…';
+  try{
+   await request(url(),body);
+   if(version!==generation)return;
+   localStorage.setItem('mlNickname',body.nickname);
+   commentForm.elements.message.value='';
+   before=0;
+   submit.disabled=false;
+   msg.textContent='评论已发布';
+   await readComments();
+  }catch(e){
+   if(version===generation){msg.textContent=explain(e);submit.disabled=more.disabled=false}
+  }
+ };
+ document.addEventListener('place-open',openComments);
+ note.addEventListener('close',()=>{generation++;place=''});
+ if(note.open)openComments();
 }
 
 const signature=$('#signature');
