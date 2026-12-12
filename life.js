@@ -388,6 +388,45 @@ async function queue(){
   }
  }catch(err){feed.textContent=explain(err)}
 }
+// Count each visible document once. Polls, dialogs and history restores are not page loads.
+function countView(){
+ if(document.visibilityState!=='visible')return;
+ document.removeEventListener('visibilitychange',countView);
+ fetch(ML.api+'/view',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});
+}
+document.addEventListener('visibilitychange',countView);
+countView();
+
+function trafficPanel(panel){
+ const section=panel.querySelector('.ml-stats');
+ const status=section.querySelector('[role=status]');
+ const refresh=section.querySelector('button');
+ const fmt=n=>n==null?'—':n.toLocaleString('zh-CN');
+ async function read(){
+  refresh.disabled=true;
+  status.textContent='正在读取统计…';
+  try{
+   const {days,total,since}=await request('/admin',{action:'traffic'});
+   if(!panel.open||!ML.admin)return;
+   const today=days[0];
+   const values=[today.views,today.registrations,total];
+   section.querySelectorAll('dd').forEach((el,i)=>el.textContent=fmt(values[i]));
+   const rows=section.querySelector('tbody');
+   rows.replaceChildren();
+   for(const item of days){
+    const row=add(rows,'tr','');
+    add(row,'th',item.day).scope='row';
+    add(row,'td',fmt(item.views));
+    add(row,'td',fmt(item.registrations));
+   }
+   status.textContent='按明斯克时间统计 · '+today.day;
+   section.querySelector('.stats-note').textContent='打开或刷新页面计一次。'+(since?'浏览量从 '+since+' 起记录，首日仅含上线后的数据。':'暂无浏览量记录。')+'「—」表示没有历史数据。';
+  }catch(e){status.textContent=explain(e)}
+  finally{refresh.disabled=false}
+ }
+ refresh.onclick=read;
+ read();
+}
 function openDashboard(){
  if(!ML.admin||$('#dashboard'))return;
  const panel=document.createElement('dialog');
@@ -398,6 +437,14 @@ function openDashboard(){
  <button class="panel-close" aria-label="关闭管理面板">×</button></header>
  <p id="admin-status" role="status"></p>
 <div class="admin-links"><a href="./">地点与评论</a><a href="./chat.html">聊天室</a><a href="./board.html">信息板</a><a href="./feedback.html">反馈</a></div>
+<section class="ml-stats" aria-label="网站统计">
+<div><h2>网站统计</h2><button type="button">刷新</button></div>
+<p role="status"></p>
+<dl><div><dt>今日浏览量</dt><dd>—</dd></div><div><dt>今日注册</dt><dd>—</dd></div><div><dt>累计注册</dt><dd>—</dd></div></dl>
+<details><summary>近 30 天每日数据</summary>
+<p class="stats-note"></p>
+<table><thead><tr><th>日期</th><th>浏览量</th><th>注册人数</th></tr></thead><tbody></tbody></table></details>
+</section>
 <h2>用户管理</h2>
 <p>封号将强制退出并永久清除该账号发布的内容。解封不会恢复内容。</p>
 <form id="user-search" method="post" class="compose"><input name="search" placeholder="搜索用户名" maxlength="20"><button>查询</button></form>
@@ -413,6 +460,7 @@ function openDashboard(){
   try{await ML.logoutOwner()}catch{}
  };
  panel.showModal();
+ trafficPanel(panel);
  updates();
  const f=$('#pin-form');
  f.oninput=()=>f.dataset.dirty='1';
