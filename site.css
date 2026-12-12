@@ -99,9 +99,9 @@ button { cursor: pointer; }
 .place { margin-top: 9px; color: var(--muted); font-size: .76rem; overflow-wrap: anywhere; }
 .card-travel {
   display: flex;
-  flex-wrap: wrap;
-  gap: 3px 12px;
-  margin-top: 5px;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 9px;
   color: var(--accent);
   font-size: .82rem;
   font-weight: 700;
@@ -196,7 +196,6 @@ button { cursor: pointer; }
 .community-links a:first-child::after { content:''; height:16px; width:1px; background:var(--rule); position:relative; left:clamp(9px,2vw,22px); margin-left:-8px; }
 .community-links .line-icon { color:var(--accent); width:20px; height:20px; }
 .card h3,.note-body h2 { text-wrap:balance; }
-.card-travel { margin-top:9px; gap:5px 14px; }
 .card-travel span,.note-key-info h3 { display:flex; align-items:center; gap:5px; }
 .card-travel .line-icon { width:17px; height:17px; }
 .note-key-info { gap:18px; padding-block:20px; }
