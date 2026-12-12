@@ -5741,5 +5741,51 @@ window.minskNotes = [
     "russianAddress": "ул. Алеся Дудара, 3, Минск",
     "destination": "ЛукОстрелье, ул. Алеся Дудара, 3, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/org/tir_lukostrelye/236835680020/"
+  },
+  {
+    "category": "餐厅",
+    "title": "MARUMI 亚洲餐厅（Galleria Minsk 店）",
+    "summary": "逛完 Galleria Minsk，去六楼吃寿司卷或一碗热汤。工作日午餐有 18 BYN 的套餐。",
+    "place": "просп. Победителей, 9, 6 этаж",
+    "tip": "到六楼找 MARUMI（Маруми）招牌。想点午餐套餐，可以向店员要「обеденное меню」。",
+    "originalTitle": "",
+    "image": "./media/marumi-3.webp",
+    "activities": "一个人来，可以点一碗有米饭、蔬菜和配料的波奇饭，想吃热的就选炒面或咖喱。两个人可以合点一份寿司卷，再各选一道热菜。菜单上还有汤、沙拉和甜点。",
+    "price": "商场官网列出的工作日午餐为 18 BYN，11:00–16:00 供应。寿司卷或汤二选一，再配一道主菜。其他时段按单点菜单计价，价格以门店为准。",
+    "address": "明斯克胜利者大街 9 号，Galleria Minsk 商场 6 楼",
+    "destination": "MARUMI, Galleria Minsk, просп. Победителей, 9, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/marumi/33677650840/",
+    "sources": [
+      [
+        "商场官网 · 营业时间、午餐与实拍图",
+        "https://galleria-minsk.by/shops/cafe/marumi/"
+      ],
+      [
+        "门店位置与联系方式",
+        "https://yandex.by/maps/org/marumi/33677650840/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [
+      {
+        "image": "./media/marumi-11.webp",
+        "description": "寿司卷",
+        "credit": "Galleria Minsk · MARUMI",
+        "source": "https://galleria-minsk.by/shops/cafe/marumi/"
+      },
+      {
+        "image": "./media/marumi-7.webp",
+        "description": "波奇饭",
+        "credit": "Galleria Minsk · MARUMI",
+        "source": "https://galleria-minsk.by/shops/cafe/marumi/"
+      },
+      {
+        "image": "./media/marumi-6.webp",
+        "description": "煎饺",
+        "credit": "Galleria Minsk · MARUMI",
+        "source": "https://galleria-minsk.by/shops/cafe/marumi/"
+      }
+    ],
+    "russianAddress": "просп. Победителей, 9, 6 этаж, Минск"
   }
 ];

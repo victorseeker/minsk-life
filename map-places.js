@@ -2118,6 +2118,21 @@ window.minskMapPlaces = {
       ],
       "walkFromCampus": 9074,
       "taxiFromCampus": 1010
+    },
+    {
+      "id": "marumi-galleria",
+      "title": "MARUMI 亚洲餐厅（Galleria Minsk 店）",
+      "points": [
+        {
+          "coordinates": [
+            53.908538,
+            27.548427
+          ],
+          "source": "https://bestbelarus.by/services/all/fudkort-v-trts-galleria-minsk/"
+        }
+      ],
+      "walkFromCampus": 3184,
+      "taxiFromCampus": 590
     }
   ],
   "archived": [
