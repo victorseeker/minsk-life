@@ -19,11 +19,12 @@ function setUser(key,name){
  if(key)localStorage.setItem('mlUser',key);else localStorage.removeItem('mlUser');
  document.dispatchEvent(new Event('identity'));
 }
-let token=sessionStorage.getItem('mlAdmin')||'', cursor=0, revision=0;
+const ownerKey='mlAdmin';
+let token=localStorage.getItem(ownerKey)||'', cursor=0, revision=0;
 function setAdmin(value){
  token=value;
- if(token) sessionStorage.setItem('mlAdmin',token);
- else sessionStorage.removeItem('mlAdmin');
+ if(token)localStorage.setItem(ownerKey,token);
+ else localStorage.removeItem(ownerKey);
  if(!token&&window.ML)document.dispatchEvent(new Event('identity'));
  document.dispatchEvent(new Event('ml-session'));
 }
@@ -40,7 +41,7 @@ async function request(path,body){
  if(response.status===401){
   if(['/signin','/login'].includes(path))throw Error('账号或密码不正确');
   if(sentOwner){
-   if(token===sentOwner&&sessionStorage.getItem('mlAdmin')===sentOwner)setAdmin('');
+   if((headers.Authorization||headers['X-Member'])&&token===sentOwner&&localStorage.getItem(ownerKey)===sentOwner)setAdmin('');
   }else if(!token&&headers['X-Member']===localStorage.getItem('mlUser'))setUser('','');
   throw Error('登录已失效，请重新登录');
  }
@@ -391,7 +392,11 @@ async function loginOwner(password){
  showAdmin();
 }
 async function logoutOwner(){
- try{await request('/admin',{action:'logout'})}finally{setAdmin('');location.reload()}
+ const ending=token;
+ try{await request('/admin',{action:'logout'})}finally{
+  if(localStorage.getItem(ownerKey)===ending)setAdmin('');
+  location.reload();
+ }
 }
 async function showAdmin(){
  document.dispatchEvent(new Event('identity'));
@@ -399,21 +404,29 @@ async function showAdmin(){
 }
 window.ML={loginOwner,logoutOwner,request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
 async function start(){
- token=sessionStorage.getItem('mlAdmin')||'';
+ // Move an existing tab session only after the server confirms it.
+ const legacy=sessionStorage.getItem(ownerKey);
+ sessionStorage.removeItem(ownerKey);
+ token=localStorage.getItem(ownerKey)||legacy||'';
  if(token){
   // Only an explicit 401 for this session invalidates it (handled in request).
   for(const button of document.querySelectorAll('.account-btn'))button.textContent='Victor';
-  try{await request('/admin',{action:'check'})}catch{
+  const restoring=token;
+  try{
+   await request('/admin',{action:'check'});
+   if(restoring===legacy&&token===restoring&&!localStorage.getItem(ownerKey))localStorage.setItem(ownerKey,restoring);
+  }catch{
    // Preserve the session during temporary outages. The server checks each action.
   }
  }
- setAdmin(token);
+ token=localStorage.getItem(ownerKey)||'';
+ document.dispatchEvent(new Event('ml-session'));
  if(!token&&localStorage.getItem('mlUser')){
   try{memberName=(await request('/me',{})).name}catch{memberName=''}
  }
  await showAdmin();
 }
 window.addEventListener('pageshow',event=>{if(event.persisted)start()});
-window.addEventListener('storage',e=>{if(e.key==='mlUser'||e.key==='mlRenamed')location.reload()});
+window.addEventListener('storage',e=>{if(e.key===ownerKey||e.key===null||e.key==='mlUser'||e.key==='mlRenamed')location.reload()});
 window.addEventListener('DOMContentLoaded',start,{once:true});
 })();
