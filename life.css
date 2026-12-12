@@ -102,3 +102,23 @@ body:has(#dashboard[open]){overflow:hidden}
 #dashboard button:not(#admin,.panel-close){background:var(--ink);color:var(--paper);padding:10px 14px;border:none;border-radius:6px;width:fit-content;text-decoration:none;font-size:14px}
 #dashboard article button{margin-top:10px}
 #dashboard article a{color:var(--accent)}
+.wallet{padding:14px 16px;border-radius:10px;background:var(--wash);margin:16px 0}
+.wallet-line,.wallet details div{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.wallet-line strong{font-size:20px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.wallet small,.member-line small{display:block;color:var(--muted);margin-top:5px;font-size:13px}
+.wallet button{flex:none;background:var(--ink);color:var(--paper);padding:9px 13px;border-radius:8px;border:0;width:auto;font-size:14px}
+.wallet button:disabled{background:none;color:var(--muted);opacity:1;cursor:default;padding-right:0}
+.wallet details{border-top:1px solid var(--rule);margin-top:12px;padding-top:10px}
+.wallet details summary{font-size:14px;cursor:pointer;color:var(--accent);background:none;text-align:left;padding:0}
+.wallet details div{margin-top:6px;font-size:14px}
+.cost-info,#post-error{color:var(--accent);margin-top:7px}
+#post-error:empty{display:none}
+.member-line{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center;gap:12px;margin-bottom:8px}
+.member-line b{font-variant-numeric:tabular-nums;color:var(--accent)}
+#dashboard #users .member-line button{margin:0;padding:9px 11px}
+#dashboard #users .member-line .ban{color:var(--accent);border:1px solid var(--rule);background:transparent}
+@media(max-width:520px){
+ .member-line{grid-template-columns:minmax(0,1fr) auto;gap:9px}
+ .member-line b{text-align:right}
+ #dashboard #users .member-line button{width:100%}
+}

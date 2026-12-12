@@ -8,20 +8,72 @@ function options(select){
  for(const cat of categories)select.add(new Option(cat,cat));
 }
 all('.categories').forEach(options);
+let walletSeq=0,claiming=false;
+async function refreshWallet(claim=false){
+ if(claim&&claiming)return;
+ const boxes=all('.wallet');
+ if(!boxes.length)return;
+ const seq=++walletSeq;
+ for(const box of boxes)box.hidden=!ML.name;
+ if(!ML.name)return;
+ if(ML.admin){
+  for(const box of boxes)box.textContent='管理员免费发布';
+  return;
+ }
+ if(claim){
+  claiming=true;
+  for(const b of all('.wallet button'))b.disabled=true;
+ }
+ try{
+  const info=await request(claim?'/checkin':'/wallet',{});
+  if(seq!==walletSeq)return;
+  for(const box of all('.wallet')){
+   box.replaceChildren();
+   const line=add(box,'div','');
+   line.className='wallet-line';
+   add(line,'strong',info.balance+' 金币');
+   const daily=add(line,'button',info.claimed?'今日已签到':'签到 +1');
+   daily.type='button';daily.disabled=info.claimed;daily.onclick=()=>refreshWallet(true);
+   add(box,'small',(info.earned?'已领取 1 金币 · ':'')+'每天按明斯克时间 00:00 重置');
+   if(box.closest('dialog')){
+    const list=add(box,'details','');
+    add(list,'summary','最近收支');
+    const names={welcome:'注册赠送',daily:'每日签到',post:'信息板发布',admin:'管理员调整'};
+    for(const item of info.entries){
+     const row=add(list,'div','');
+     const date=new Date(item.created).toLocaleDateString('zh-CN',{timeZone:'Europe/Minsk',month:'numeric',day:'numeric'});
+     add(row,'span',date+'　'+names[item.kind]);
+     add(row,'b',(item.delta>0?'+':'')+item.delta);
+    }
+   }
+  }
+ }catch(err){
+  if(seq!==walletSeq)return;
+  for(const box of all('.wallet')){
+   box.textContent=explain(err)+' ';
+   add(box,'button','重试').onclick=()=>refreshWallet();
+  }
+ }finally{if(claim)claiming=false}
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshWallet()});
 function identity(){
  const name=ML.name;
  for(const el of all('.account-btn'))el.textContent=name||'登录 / 注册';
  for(const el of all('[data-gated]'))el.hidden=!name;
  for(const el of all('.auth-gate'))el.hidden=!!name;
  if(!ML.admin)$('#dashboard')?.close();
- if($('#listings'))readBoard();
+ if($('#listings')){
+  $('#listing-form button[type=submit]').textContent=ML.admin?'免费发布':'发布 · 10 金币';
+  readBoard();
+ }
+ refreshWallet();
 }
 function account(){
  if(ML.admin){openDashboard();return}
  const d=document.createElement('dialog');
  d.className='account-box';
  d.setAttribute('aria-label','账号');
- d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2>
+ d.innerHTML=`<button class="close-auth" aria-label="关闭">×</button><h2></h2><section class="wallet" hidden></section>
  <form method="post"><input aria-label="用户名" name="name" autocomplete="username" placeholder="用户名" required minlength="2" maxlength="16" autofocus>
  <input aria-label="密码" name="password" autocomplete="current-password" type="password" placeholder="密码" required minlength="8" maxlength="128">
  <p class="help">用户名 2–16 位，密码至少 8 位</p>
@@ -72,7 +124,7 @@ function account(){
   }catch(err){error.textContent=explain(err)}
   finally{form.querySelector('button').disabled=swap.disabled=false}
  };
- refresh();d.showModal();
+ refresh();d.showModal();if(ML.name)refreshWallet();
 }
 all('.account-btn,.auth-gate').forEach(el=>el.onclick=account);
 document.addEventListener('identity',identity);
@@ -158,7 +210,7 @@ if($('#listings')){
   }catch(e){if(n===seq){photo='';picker.value='';notice.textContent=explain(e)}}
   finally{if(n===seq)send.disabled=false}
  };
- f.onreset=()=>{seq++;photo='';$('#filename').replaceChildren();send.disabled=false};
+ f.onreset=()=>{$('#post-error').textContent='';seq++;photo='';$('#filename').replaceChildren();send.disabled=false};
  function change(index){
   section=buttons[index].textContent;
   buttons.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
@@ -171,16 +223,22 @@ if($('#listings')){
  buttons.forEach((el,i)=>el.onclick=()=>{if(![f.elements.title,f.elements.details,f.elements.contact,picker].some(el=>el.value)||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
  change(Math.max(0,['#market','#rent','#rides'].indexOf(location.hash)));
  $('#board-more').onclick=()=>readBoard(true);
+ let publishKey='',previous='';
+ f.addEventListener('reset',()=>{publishKey=previous=''});
  f.onsubmit=async e=>{
   e.preventDefault();
   if(send.disabled)return;
-  send.disabled=picker.disabled=true;
+  const payload={section,picture:photo,...Object.fromEntries(new FormData(f))};
+  if(!ML.admin&&!confirm('确认花费 10 金币发布这条信息？撤下不退还金币。'))return;
+  const draft=JSON.stringify(payload);
+  if(draft!==previous){publishKey=crypto.randomUUID();previous=draft}
+  $('#post-error').textContent='';send.disabled=picker.disabled=true;
   buttons.forEach(b=>b.disabled=true);
   try{
-   await request('/listings',{section,picture:photo,...Object.fromEntries(new FormData(f))});
+   await request('/listings',{...payload,publishKey});
    f.reset();$('#publish').open=false;readBoard();
-  }catch(err){$('#board-status').textContent=explain(err)}
-  finally{send.disabled=picker.disabled=false;buttons.forEach(b=>b.disabled=false)}
+  }catch(err){$('#post-error').textContent=explain(err)}
+  finally{refreshWallet();send.disabled=picker.disabled=false;buttons.forEach(b=>b.disabled=false)}
  };
 }
 let publicSeq=0;
@@ -222,10 +280,30 @@ async function members(append=false){
   if(!items.length&&!append)add(feed,'p','没有匹配的注册用户。');
   for(const user of items){
    const row=add(feed,'article','');
-   add(row,'strong',user.name+(user.banned?' · 已封号':''));
+   const line=add(row,'div','');
+   line.className='member-line';
+   const account=add(line,'div','');
+   add(account,'strong',user.name);
+   add(account,'small',user.banned?'已封号':'正常');
+   add(line,'b',user.balance+' 金币');
+   const edit=add(line,'button','修改金币');
+   const toggle=add(line,'button',user.banned?'解封':'封号');
+   toggle.className=user.banned?'restore':'ban';
    const counts='聊天 '+user.messages+' · 评论 '+user.comments+' · 信息 '+user.listings+' · 反馈 '+user.reports+' · 推荐 '+user.suggestions;
    add(row,'p',counts);
-   const toggle=add(row,'button',user.banned?'解封':'封号并清除内容');
+   edit.onclick=async()=>{
+    const raw=prompt('设置 '+user.name+' 的金币总数（当前 '+user.balance+'）',String(user.balance));
+    if(raw===null)return;
+    const amount=Number(raw);
+    if(!/^\d+$/.test(raw.trim())||!Number.isSafeInteger(amount)){alert('请输入非负整数');return}
+    if(amount===user.balance||!confirm('确认修改 '+user.name+' 的余额？\n'+user.balance+' → '+amount+' 金币'))return;
+    edit.disabled=true;
+    try{
+     await request('/admin',{action:'setCoins',id:user.id,confirmName:user.name,version:user.version,amount});
+     msg.textContent=user.name+' 的余额已设为 '+amount+' 金币';
+    }catch(err){alert(explain(err))}
+    finally{edit.disabled=false;if(msg.isConnected)await members()}
+   };
    toggle.onclick=async()=>{
     if(!confirm(user.banned?'解封 '+user.name+'？此前删除的内容不会恢复。':'确认封禁 '+user.name+' 并强制所有设备退出？\n'+counts+'\n包括聊天图片、评分及已发布的推荐地点，永久清除，无法恢复。'))return;
     toggle.disabled=true;
@@ -290,11 +368,11 @@ function openDashboard(){
  <button class="panel-close" aria-label="关闭管理面板">×</button></header>
  <p id="admin-status" role="status"></p>
 <div class="admin-links"><a href="./">地点与评论</a><a href="./chat.html">聊天室</a><a href="./board.html">信息板</a><a href="./feedback.html">反馈</a></div>
-<h2>置顶公告</h2><form id="pin-form" method="post"><textarea disabled name="body" rows="2" maxlength="500" placeholder="所有页面可见，留空保存可撤下公告"></textarea><button disabled>保存公告</button><p role="status"></p></form>
 <h2>用户管理</h2>
 <p>封号将强制退出并永久清除该账号发布的内容。解封不会恢复内容。</p>
 <form id="user-search" method="post" class="compose"><input name="search" placeholder="搜索用户名" maxlength="20"><button>查询</button></form>
 <div id="users"></div><button id="user-more" hidden>加载更多</button>
+<h2>置顶公告</h2><form id="pin-form" method="post"><textarea disabled name="body" rows="2" maxlength="500" placeholder="所有页面可见，留空保存可撤下公告"></textarea><button disabled>保存公告</button><p role="status"></p></form>
 <h2>地点推荐</h2><div id="queue"></div>
 `;
  document.body.append(panel);
