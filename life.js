@@ -389,13 +389,29 @@ async function queue(){
  }catch(err){feed.textContent=explain(err)}
 }
 // Count each visible document once. Polls, dialogs and history restores are not page loads.
-function countView(){
+function visitorId(){
+ let id=localStorage.getItem('mlVisitor');
+ if(!id){
+  id=crypto.randomUUID();
+  localStorage.setItem('mlVisitor',id);
+ }
+ return id;
+}
+async function countView(){
  if(document.visibilityState!=='visible')return;
  document.removeEventListener('visibilitychange',countView);
- fetch(ML.api+'/view',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});
+ if(ML.admin)return;
+ try{
+  // Serialize first visits from tabs opened together in the same browser.
+  const id=navigator.locks?await navigator.locks.request('mlVisitor',visitorId):visitorId();
+  if(!ML.admin)await fetch(ML.api+'/view',{method:'POST',body:id,credentials:'omit',referrerPolicy:'no-referrer',keepalive:true});
+ }catch{/* Analytics never blocks the page. */}
 }
-document.addEventListener('visibilitychange',countView);
-countView();
+document.addEventListener('ml-session',()=>{
+ if(ML.admin)return;
+ document.addEventListener('visibilitychange',countView);
+ countView();
+},{once:true});
 
 function trafficPanel(panel){
  const section=panel.querySelector('.ml-stats');
@@ -406,10 +422,10 @@ function trafficPanel(panel){
   refresh.disabled=true;
   status.textContent='正在读取统计…';
   try{
-   const {days,total,since}=await request('/admin',{action:'traffic'});
+   const {days,total,uvSince}=await request('/admin',{action:'traffic'});
    if(!panel.open||!ML.admin)return;
    const today=days[0];
-   const values=[today.views,today.registrations,total];
+   const values=[today.views,today.visitors,today.registrations,total];
    section.querySelectorAll('dd').forEach((el,i)=>el.textContent=fmt(values[i]));
    const rows=section.querySelector('tbody');
    rows.replaceChildren();
@@ -417,10 +433,11 @@ function trafficPanel(panel){
     const row=add(rows,'tr','');
     add(row,'th',item.day).scope='row';
     add(row,'td',fmt(item.views));
+    add(row,'td',fmt(item.visitors));
     add(row,'td',fmt(item.registrations));
    }
    status.textContent='按明斯克时间统计 · '+today.day;
-   section.querySelector('.stats-note').textContent='打开或刷新页面计一次。'+(since?'浏览量从 '+since+' 起记录，首日仅含上线后的数据。':'暂无浏览量记录。')+'「—」表示没有历史数据。';
+   section.querySelector('.stats-note').textContent='每次打开或刷新计一次浏览，同一浏览器每天计一位访客。'+(uvSince?'从 '+uvSince+' 起统计访客并排除已登录的 Victor，首日仅从功能上线时生效。':'')+'「—」表示没有历史数据。';
   }catch(e){status.textContent=explain(e)}
   finally{refresh.disabled=false}
  }
@@ -440,10 +457,10 @@ function openDashboard(){
 <section class="ml-stats" aria-label="网站统计">
 <div><h2>网站统计</h2><button type="button">刷新</button></div>
 <p role="status"></p>
-<dl><div><dt>今日浏览量</dt><dd>—</dd></div><div><dt>今日注册</dt><dd>—</dd></div><div><dt>累计注册</dt><dd>—</dd></div></dl>
+<dl><div><dt>今日浏览量</dt><dd>—</dd></div><div><dt>今日访客</dt><dd>—</dd></div><div><dt>今日注册</dt><dd>—</dd></div><div><dt>累计注册</dt><dd>—</dd></div></dl>
 <details><summary>近 30 天每日数据</summary>
 <p class="stats-note"></p>
-<table><thead><tr><th>日期</th><th>浏览量</th><th>注册人数</th></tr></thead><tbody></tbody></table></details>
+<table><thead><tr><th>日期</th><th>浏览量</th><th>访客数</th><th>注册人数</th></tr></thead><tbody></tbody></table></details>
 </section>
 <h2>用户管理</h2>
 <p>封号将强制退出并永久清除该账号发布的内容。解封不会恢复内容。</p>

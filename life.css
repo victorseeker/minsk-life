@@ -155,7 +155,7 @@ html:not(.keyboard-nav) :is(.close-auth,.panel-close,.leaflet-popup-close-button
 #dashboard .ml-stats h2{margin:0}
 #dashboard .ml-stats>div button:not(#admin){font-size:14px;padding:8px 12px;background:var(--wash);color:var(--accent)}
 #dashboard .ml-stats p{font-size:13px;line-height:1.6;margin:5px 0 10px}
-.ml-stats dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0 4px;padding:16px 0;background:var(--wash);border-radius:8px;text-align:center}
+.ml-stats dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0 4px;padding:16px 0;background:var(--wash);border-radius:8px;text-align:center}
 .ml-stats dl div+div{border-left:1px solid var(--rule)}
 .ml-stats dt{font-size:13px;color:var(--muted)}
 .ml-stats dd{margin:6px 0 0;font-size:clamp(19px,5vw,26px);font-weight:600;overflow-wrap:anywhere}
@@ -164,3 +164,9 @@ html:not(.keyboard-nav) :is(.close-auth,.panel-close,.leaflet-popup-close-button
 .ml-stats :is(td,th){padding:10px 3px;border-bottom:1px solid var(--rule);text-align:right}
 .ml-stats th:first-child{text-align:left}
 .ml-stats tbody th{font-weight:400}
+
+@media(max-width:540px){
+ .ml-stats dl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+ .ml-stats dl div:nth-child(3){border-left:none}
+ .ml-stats table{font-size:13px}
+}
