@@ -45,10 +45,11 @@ async function refreshWallet(claim=false){
    const line=add(box,'div','');
    line.className='wallet-line';
    add(line,'strong',info.balance+' 金币');
-   const daily=add(line,'button',info.claimed?'今日已签到':'签到 +1');
-   daily.type='button';daily.disabled=info.claimed;daily.onclick=()=>refreshWallet(true);
-   add(box,'small',(info.earned?'已领取 1 金币 · ':'')+'每天按明斯克时间 00:00 重置');
-   if(box.closest('dialog')){
+   if(!box.closest('dialog')){
+    const daily=add(line,'button',info.claimed?'今日已签到':'签到 +1');
+    daily.type='button';daily.disabled=info.claimed;daily.onclick=()=>refreshWallet(true);
+    add(box,'small',(info.earned?'已领取 1 金币 · ':'')+'每天按明斯克时间 00:00 重置');
+   }else{
     const list=add(box,'details','');
     add(list,'summary','最近收支');
     const names={welcome:'注册赠送',daily:'每日签到',post:'信息板发布',admin:'管理员调整'};
