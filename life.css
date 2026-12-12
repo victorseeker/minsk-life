@@ -122,3 +122,8 @@ body:has(#dashboard[open]){overflow:hidden}
  .member-line b{text-align:right}
  #dashboard #users .member-line button{width:100%}
 }
+#daily-claim{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;min-height:42px;border:1px solid transparent;border-radius:8px;padding:8px 13px;background:var(--accent);color:var(--paper);font-size:14px;font-weight:650}
+#daily-claim svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#daily-claim:disabled{background:var(--wash);color:var(--muted);cursor:default}
+#claim-notice:not(:empty){margin-top:8px;color:var(--accent);font-size:14px;text-align:center}
+.community-links .account-btn{min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;min-height:42px}

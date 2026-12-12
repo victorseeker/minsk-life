@@ -8,13 +8,23 @@ function options(select){
  for(const cat of categories)select.add(new Option(cat,cat));
 }
 all('.categories').forEach(options);
+const dailyClaim=$('#daily-claim'),claimNotice=$('#claim-notice');
+if(dailyClaim)dailyClaim.onclick=()=>ML.name?refreshWallet(true):account();
 let walletSeq=0,claiming=false;
+function showDaily(claimed=false){
+ if(!dailyClaim)return;
+ dailyClaim.hidden=ML.admin;
+ dailyClaim.disabled=claimed;
+ dailyClaim.querySelector('span').textContent=claimed?'今日已签到':'签到 +1 金币';
+ claimNotice.textContent='';
+}
 async function refreshWallet(claim=false){
- if(claim&&claiming)return;
+ if(claiming)return;
  const boxes=all('.wallet');
- if(!boxes.length)return;
+ if(!boxes.length&&!dailyClaim)return;
  const seq=++walletSeq;
  for(const box of boxes)box.hidden=!ML.name;
+ if(!ML.name||ML.admin)showDaily();
  if(!ML.name)return;
  if(ML.admin){
   for(const box of boxes)box.textContent='管理员免费发布';
@@ -22,11 +32,14 @@ async function refreshWallet(claim=false){
  }
  if(claim){
   claiming=true;
+  if(dailyClaim){dailyClaim.disabled=true;claimNotice.textContent=''}
   for(const b of all('.wallet button'))b.disabled=true;
  }
  try{
   const info=await request(claim?'/checkin':'/wallet',{});
   if(seq!==walletSeq)return;
+  showDaily(info.claimed);
+  if(dailyClaim&&info.earned)claimNotice.textContent='已领取 1 金币，余额 '+info.balance+' 金币';
   for(const box of all('.wallet')){
    box.replaceChildren();
    const line=add(box,'div','');
@@ -49,6 +62,10 @@ async function refreshWallet(claim=false){
   }
  }catch(err){
   if(seq!==walletSeq)return;
+  if(dailyClaim){
+   dailyClaim.disabled=false;
+   if(claim)claimNotice.textContent=explain(err);
+  }
   for(const box of all('.wallet')){
    box.textContent=explain(err)+' ';
    add(box,'button','重试').onclick=()=>refreshWallet();
