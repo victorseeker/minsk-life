@@ -23,16 +23,26 @@
 <title>Minsk Life</title>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
 <link rel="image_src" href="https://victorr.cv/media/minsk-share-square.jpg">
-<link rel="stylesheet" href="./site.css?v=20">
+<link rel="stylesheet" href="./site.css?v=21">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="./planner.css?v=15">
+<link rel="stylesheet" href="./planner.css?v=16">
 <script src="./notes.js?v=23" defer></script>
 <script src="./map-places.js?v=15" defer></script>
-<script src="./site.js?v=21" defer></script>
+<script src="./site.js?v=22" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./planner.js?v=19" defer></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M10 11l9-9 3 3-9 9-4 1zM17 4l3 3"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><path d="M13 4a1.7 1.7 0 1 0 3.4 0A1.7 1.7 0 1 0 13 4ZM5 12l2-4 5-1 3 5 4 1M12 7l-2 7 4 3 1 5M10 14l-2 5-4 2"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M3 10l2.5-6h13L21 10v9H3zM3 10h18M6 14h2m8 0h2M5 19v2m14-2v2"/></symbol>
+<symbol id="i-price" viewBox="0 0 24 24"><path d="M3 4v8l9 9 9-9-9-9H3zM7 8a1 1 0 1 0 2 0 1 1 0 1 0-2 0"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0ZM9 10a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8z"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M3 15v6h6M15 21h6v-6"/></symbol>
+</svg>
 <main class="shell">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
@@ -42,7 +52,7 @@
       <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
-  <nav class="community-links" aria-label="社区"><a href="./chat.html">聊天室</a><a href="./feedback.html">地点纠错</a></nav>
+  <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>地点纠错</a></nav>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
     <div class="map-toolbar">
@@ -75,7 +85,7 @@
     <button type="submit" aria-label="关闭详情" autofocus>×</button>
   </form>
   <article>
-    <div class="note-cover" hidden><img alt=""></div>
+    <div class="note-cover photo-deck" hidden></div>
     <div class="note-body">
       <p class="category" id="note-category"></p>
       <h2 id="note-title"></h2>
@@ -88,11 +98,11 @@
       </div>
       <div class="note-key-info">
         <div id="note-hours-block" hidden>
-          <h3>营业时间</h3>
+          <h3><svg class="line-icon" aria-hidden="true"><use href="#i-clock"/></svg>营业时间</h3>
           <p id="note-hours"></p>
         </div>
         <div>
-          <h3>地点</h3>
+          <h3><svg class="line-icon" aria-hidden="true"><use href="#i-pin"/></svg>地点</h3>
           <p id="note-address"></p>
           <p id="note-entrance" class="note-entrance" hidden></p>
           <div class="map-links" id="note-place-tools">
@@ -101,10 +111,10 @@
             <span id="note-address-copy-status" class="note-checked" role="status"></span>
             <input id="note-copy-address-value" class="note-copy-input" aria-label="可复制的地址或地点名" type="text" readonly hidden>
           </div>
-          <div class="map-links" id="note-maps"></div>
+          <div class="map-links" id="note-phones"></div>
         </div>
         <div class="note-cost">
-          <h3 id="note-price-title">价格</h3>
+          <h3><svg class="line-icon" aria-hidden="true"><use href="#i-price"/></svg><span id="note-price-title">价格</span></h3>
           <p id="note-price"></p>
         </div>
         <p id="note-checked" class="note-checked" hidden></p>
@@ -121,6 +131,11 @@
       <ul class="note-sources" id="note-sources"></ul>
     </div>
   </article>
+  <nav id="note-maps" aria-label="导航到此地点" hidden></nav>
+</dialog>
+<dialog id="viewer" aria-label="放大查看照片">
+  <form method="dialog"><button aria-label="关闭大图" autofocus>×</button></form>
+  <div class="photo-deck"></div>
 </dialog>
 <template id="card-template">
   <article class="card">

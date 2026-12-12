@@ -90,20 +90,135 @@ function setFeedbackLink(placeId) {
   feedbackLink.href = './feedback.html?place=' + encodeURIComponent(placeId);
 }
 
+function addIcon(element, name) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  const use = document.createElementNS(ns, 'use');
+  svg.setAttribute('class', 'line-icon');
+  svg.setAttribute('aria-hidden', 'true');
+  use.setAttribute('href', '#i-' + name);
+  svg.append(use);
+  element.prepend(svg);
+}
+
+const viewer = document.querySelector('#viewer');
+const cover = detail.querySelector('.note-cover');
+let currentPhotos = [];
+let coverDeck;
+let fullDeck;
+
+function photoDeck(container, start, large) {
+  const track = document.createElement('div');
+  track.className = 'photo-track';
+  const count = document.createElement('span');
+  count.className = 'photo-count';
+  let index = start;
+  const total = currentPhotos.length;
+  const display = () => { count.textContent = (index + 1) + ' / ' + total; };
+  function go(next, animate = true) {
+    index = (next + total) % total;
+    const smooth = animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    track.scrollTo({left: index * track.clientWidth, behavior: smooth ? 'smooth' : 'instant'});
+    display();
+  }
+  for (const [i, photo] of currentPhotos.entries()) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'slide';
+    button.setAttribute('aria-label', (large ? '缩放：' : '放大查看：') + photo.description);
+    const image = new Image();
+    image.src = photo.image;
+    image.alt = photo.description;
+    image.draggable = false;
+    button.append(image);
+    button.onclick = () => {
+      if (!large) return enlargePhoto(i);
+      const zoom = button.classList.toggle('zoomed');
+      button.setAttribute('aria-pressed', String(zoom));
+      track.classList.toggle('panning', zoom);
+      if (zoom) {
+        button.scrollLeft = (button.scrollWidth - button.clientWidth) / 2;
+        button.scrollTop = (button.scrollHeight - button.clientHeight) / 2;
+      }
+    };
+    track.append(button);
+  }
+  const reset = () => {
+    track.classList.remove('panning');
+    for (const slide of track.querySelectorAll('.zoomed')) {
+      slide.classList.remove('zoomed');
+      slide.setAttribute('aria-pressed','false');
+    }
+  };
+  const move = delta => { reset(); go(index + delta); };
+  container.replaceChildren(track);
+  if (total > 1) {
+    container.append(count);
+    for (const delta of [-1, 1]) {
+      const control = document.createElement('button');
+      control.type = 'button';
+      control.className = delta < 0 ? 'prev' : 'next';
+      control.setAttribute('aria-label', delta < 0 ? '上一张' : '下一张');
+      control.onclick = () => move(delta);
+      container.append(control);
+    }
+  }
+  if (!large) {
+    const expand = document.createElement('button');
+    expand.className = 'expand';
+    expand.setAttribute('aria-label','查看大图');
+    addIcon(expand, 'zoom');
+    expand.onclick = () => enlargePhoto(index);
+    container.append(expand);
+  }
+  track.onscroll = () => {
+    if (!track.clientWidth) return;
+    index = Math.round(track.scrollLeft / track.clientWidth);
+    display();
+  };
+  container.onkeydown = event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      move(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+  };
+  go(start,false);
+  return { go, move, current: () => index };
+}
+
+function enlargePhoto(index) {
+  viewer.showModal();
+  fullDeck = photoDeck(viewer.querySelector('.photo-deck'),index,true);
+}
+viewer.addEventListener('keydown', event => {
+  if (!event.defaultPrevented && ['ArrowLeft','ArrowRight'].includes(event.key)) {
+    event.preventDefault();
+    fullDeck.move(event.key === 'ArrowLeft' ? -1 : 1);
+  }
+});
+viewer.addEventListener('close', () => {
+  if (detail.open && fullDeck) coverDeck.go(fullDeck.current(),false);
+  viewer.querySelector('.photo-deck').replaceChildren();
+  fullDeck = null;
+});
+detail.addEventListener('close', () => { if (viewer.open) viewer.close(); });
+
 function renderGallery(note) {
   const gallery = detail.querySelector('.note-gallery');
   const photos = note.gallery ?? [];
   const albums = note.photoLinks ?? [];
   gallery.hidden = photos.length === 0 && albums.length === 0;
   gallery.querySelector('.gallery-links').replaceChildren(...albums.map(([label, url]) => externalLink(label, url)));
-  gallery.querySelector('.gallery-grid').replaceChildren(...photos.map(photo => {
+  gallery.querySelector('.gallery-grid').replaceChildren(...photos.map((photo, index) => {
     const figure = document.createElement('figure');
     const image = document.createElement('img');
     image.src = photo.image;
     image.alt = photo.description;
     image.loading = 'lazy';
     image.decoding = 'async';
-    const enlarge = externalLink('', photo.image);
+    const enlarge = document.createElement('button');
+    enlarge.type = 'button';
+    enlarge.onclick = () => enlargePhoto(index + Number(Boolean(note.image)));
     enlarge.setAttribute('aria-label', '放大查看：' + photo.description);
     enlarge.append(image);
     const caption = document.createElement('figcaption');
@@ -138,11 +253,10 @@ function openNote(note) {
   addressInput.hidden = true;
   detail.querySelector('#note-place-tools').hidden = mapButton.hidden && addressButton.hidden;
 
-  const cover = detail.querySelector('.note-cover');
-  cover.hidden = !note.image;
-  const photo = cover.querySelector('img');
-  if (note.image) photo.src = note.image;
-  else photo.removeAttribute('src');
+  currentPhotos = [...(note.gallery ?? [])];
+  if (note.image) currentPhotos.unshift({ image: note.image, description: note.title });
+  cover.hidden = !currentPhotos.length;
+  if (!cover.hidden) coverDeck = photoDeck(cover,0,false);
   detail.querySelector('#note-category').textContent = note.category;
   detail.querySelector('#note-title').textContent = note.title;
   detail.querySelector('#note-summary').textContent = note.summary;
@@ -166,12 +280,15 @@ function openNote(note) {
   tip.hidden = !note.tip;
 
   const maps = detail.querySelector('#note-maps');
+  const phones = detail.querySelector('#note-phones');
+  phones.replaceChildren();
+  maps.hidden = !note.destination;
   maps.replaceChildren();
   for (const [label, number] of note.phones ?? []) {
     const call = document.createElement('a');
     call.href = 'tel:' + number;
     call.textContent = label;
-    maps.append(call);
+    phones.append(call);
   }
   if (note.destination) {
     const destination = encodeURIComponent(note.destination);
@@ -181,6 +298,7 @@ function openNote(note) {
     );
   }
 
+  for (const link of maps.children) addIcon(link, 'route');
   renderGallery(note);
 
   const sources = detail.querySelector('#note-sources');
@@ -222,6 +340,8 @@ function makeCard(note) {
     taxi.textContent = (walkFromCampus ? '' : '从 BNTU ') + label + formatTravelTime(taxiFromCampus);
     if (taxiNearby) taxi.title = '按附近可通车道路估算，不含等车和下车后的步行时间';
   }
+  if (!walk.hidden) addIcon(walk, 'walk');
+  if (!taxi.hidden) addIcon(taxi, 'car');
   const button = card.querySelector('.card-open');
   const photoCount = note.gallery?.length ?? 0;
   const photoLabel = photoCount ? (photoCount + Number(Boolean(note.image))) + ' 张照片' : '';
