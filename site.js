@@ -476,7 +476,7 @@ function render() {
   cards.classList.toggle('grid-home', onHome);
   coverLoader?.disconnect();
   cards.replaceChildren(...shown.map(makeCard));
-  count.textContent = results.length + ' 条笔记';
+  count.textContent = results.length + ' 个地点';
   empty.hidden = results.length !== 0;
   empty.textContent=onlyOpen.checked?'暂无符合条件的营业中地点，可关闭筛选查看时间待核实的地点。':'没有匹配结果，试试标题里的关键词。';
 }
