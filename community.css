@@ -1,0 +1,33 @@
+.community {width:min(660px,90%);margin:20px auto 40px;border-top:2px solid}
+nav,.compose,article header {display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav {padding:12px 0;border-bottom:1px solid var(--rule)}
+nav a:first-child {font:32px Georgia;letter-spacing:-2px;color:var(--ink);text-decoration:none}
+a {color:var(--accent);text-underline-offset:4px}
+h1 {font:600 30px var(--serif);margin:22px 0 8px}
+p,time {color:var(--muted);font-size:14px}
+form {display:grid;gap:16px;margin-top:18px;grid-template-columns:minmax(0,1fr)}
+label {display:grid;gap:7px;grid-template-columns:minmax(0,1fr);font-weight:600}
+select,textarea,input,button {font-weight:400;font-family:inherit;font-size:16px;line-height:1.5;background:#fffcf6;color:inherit;padding:12px;border:1px solid var(--rule);border-radius:6px;min-width:0;width:100%}
+textarea {resize:vertical}
+button {background:var(--accent);color:white;border:0;font-weight:600}
+button:disabled {opacity:.55}
+.compose button {width:84px;flex:none;align-self:stretch}
+#messages {margin-top:16px;height:clamp(210px,calc(100dvh - 385px),620px);overflow:auto;border-block:1px solid var(--rule);padding:12px 0;overflow-wrap:anywhere}
+article {padding:10px 0}
+article + article {border-top:1px dotted var(--rule)}
+article header {color:var(--accent);font-size:14px;margin-bottom:4px}
+time {flex:none;font-size:12px}
+article div {white-space:pre-wrap}
+#status {margin:12px 0;color:var(--accent)}
+footer {margin-top:24px;border-top:1px solid var(--rule);padding-top:14px}
+#admin,article button,#more {width:auto;color:var(--accent);background:none;padding:6px 0;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+article button {margin-right:18px}
+summary {cursor:pointer;padding:12px 16px;color:white;background:var(--accent);border-radius:6px;list-style:none;text-align:center;font-weight:600}
+summary::-webkit-details-marker {display:none}
+details {margin-top:20px}
+#reports article {padding:18px 0;overflow-wrap:anywhere}
+#reports header {margin-bottom:10px}
+#reports article a {display:inline-block;font-weight:600;margin-bottom:8px;color:var(--ink)}
+#reports b {background:#f2dcc3;color:#873823;border-radius:5px;padding:4px 9px;white-space:nowrap}
+#reports b.done {background:#dce8db;color:#246145}
+#reports article p {margin-top:10px}

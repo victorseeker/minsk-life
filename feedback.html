@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minsk Life · Feedback</title>
+<link rel="icon" href="./favicon.ico">
+<link rel="stylesheet" href="./site.css?v=19">
+<link rel="stylesheet" href="./community.css">
+<script defer src="./map-places.js?v=15"></script>
+<script defer src="./community.js"></script>
+</head><body><main class="community">
+<nav><a href="./">Minsk <i>Life</i></a><a href="./chat.html">聊天室 ↗</a></nav>
+<h1>地点纠错</h1>
+<p>所有人都能看到反馈与处理状态，请勿填写个人信息。</p>
+<details id="new"><summary>＋ 提交地点纠错</summary>
+<form method="post">
+<label>地点<select name="place" required><option value="">选择地点</option></select></label>
+<label>哪里有误？<select name="category"><option>地址或定位</option><option>营业时间</option><option>价格</option><option>已停业</option><option>其他</option></select></label>
+<label>更正说明<textarea name="description" rows="5" maxlength="1200" required placeholder="例如，周日改为下午两点开门。也可以附上参考链接。"></textarea></label>
+<button>公开提交</button>
+</form></details>
+<p id="status" role="status"></p>
+<section id="reports" aria-label="公开反馈">正在加载…</section>
+<button id="more" hidden>查看更多</button>
+<footer>
+<button id="admin">管理员登录</button>
+<form method="post" id="login" hidden>
+<input name="username" placeholder="管理员账号" aria-label="管理员账号" autocomplete="username" required>
+<input name="password" type="password" placeholder="密码" aria-label="密码" autocomplete="current-password" required>
+<button>登录</button><p role="alert"></p>
+</form></footer>
+</main></body></html>

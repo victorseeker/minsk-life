@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minsk Life · Chat</title>
+<link rel="icon" href="./favicon.ico">
+<link rel="stylesheet" href="./site.css?v=19">
+<link rel="stylesheet" href="./community.css">
+
+<script defer src="./community.js"></script>
+</head><body><main class="community">
+<nav><a href="./">Minsk <i>Life</i></a><a href="./feedback.html">地点纠错 ↗</a></nav>
+<h1>聊天室</h1>
+<p>公开聊天 · 昵称由访客自填 · 仅保留最近 50 条</p>
+<section id="messages" aria-label="聊天记录" tabindex="0">正在加载…</section>
+<form method="post">
+<input name="nickname" aria-label="昵称" maxlength="20" placeholder="你的昵称" required autocomplete="nickname">
+<div class="compose"><textarea name="message" aria-label="消息" rows="2" maxlength="400" placeholder="聊聊明斯克…" required></textarea><button>发送</button></div>
+</form>
+<p id="status" role="status"></p>
+<footer>
+<button id="admin">管理员登录</button>
+<form method="post" id="login" hidden>
+<input name="username" placeholder="管理员账号" aria-label="管理员账号" autocomplete="username" required>
+<input name="password" type="password" placeholder="密码" aria-label="密码" autocomplete="current-password" required>
+<button>登录</button><p role="alert"></p>
+</form></footer>
+</main></body></html>

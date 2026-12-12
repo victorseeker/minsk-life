@@ -86,14 +86,8 @@ function revealPendingMapPlace() {
   });
 }
 
-function setFeedbackLink(note, placeId) {
-  const siteUrl = document.querySelector('meta[property="og:url"]').content;
-  const report = new URL('https://github.com/victorseeker/minsk-life/issues/new');
-  report.searchParams.set('title', '地点纠错：' + note.title);
-  report.searchParams.set('body', '地点：' + note.title + '\n' +
-    '页面：' + placeLink(placeId, siteUrl).href + '\n\n' +
-    '需要更正的信息：\n\n' + '参考来源（可选）：');
-  feedbackLink.href = report.href;
+function setFeedbackLink(placeId) {
+  feedbackLink.href = './feedback.html?place=' + encodeURIComponent(placeId);
 }
 
 function renderGallery(note) {
@@ -134,7 +128,7 @@ function openNote(note) {
   detail.dataset.placeId = place?.id ?? '';
   copyButton.hidden = !place;
   feedbackLink.hidden = !place;
-  if (place) setFeedbackLink(note, place.id);
+  if (place) setFeedbackLink(place.id);
   shareStatus.textContent = '';
   shareInput.hidden = true;
   mapButton.hidden = !place?.points.length;

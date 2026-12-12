@@ -23,12 +23,12 @@
 <title>Minsk Life</title>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
 <link rel="image_src" href="https://victorr.cv/media/minsk-share-square.jpg">
-<link rel="stylesheet" href="./site.css?v=18">
+<link rel="stylesheet" href="./site.css?v=19">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=15">
 <script src="./notes.js?v=23" defer></script>
 <script src="./map-places.js?v=15" defer></script>
-<script src="./site.js?v=20" defer></script>
+<script src="./site.js?v=21" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
 <script src="./planner.js?v=19" defer></script>
 </head>
@@ -42,6 +42,7 @@
       <img src="./media/minsk-gates.webp" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
+  <nav class="community-links" aria-label="社区"><a href="./chat.html">聊天室</a><a href="./feedback.html">地点纠错</a></nav>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
     <div class="map-toolbar">
@@ -81,7 +82,7 @@
       <p class="note-lead" id="note-summary"></p>
       <div class="note-share">
         <button type="button" id="note-copy">复制链接分享给好友</button>
-        <a id="note-feedback" target="_blank" rel="noopener noreferrer" title="在 GitHub 提交公开反馈（需要登录）">信息有误</a>
+        <a id="note-feedback" title="提交地点纠错">信息有误</a>
         <span id="note-copy-status" role="status"></span>
         <input id="note-share-url" aria-label="地点分享链接" type="text" readonly hidden>
       </div>

@@ -202,3 +202,6 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .card-image img { transition: none; }
 }
+
+.community-links { display:flex; justify-content:flex-end; gap:24px; padding:14px 0; border-bottom:1px solid var(--rule); }
+.community-links a { color:var(--accent); font-weight:600; text-underline-offset:5px; }
