@@ -23,14 +23,14 @@
 <title>Minsk Life</title>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
 <link rel="image_src" href="https://victorr.cv/media/minsk-share-square.jpg">
-<link rel="stylesheet" href="./site.css?v=17">
+<link rel="stylesheet" href="./site.css?v=18">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=15">
-<script src="./notes.js?v=22" defer></script>
-<script src="./map-places.js?v=14" defer></script>
-<script src="./site.js?v=19" defer></script>
+<script src="./notes.js?v=23" defer></script>
+<script src="./map-places.js?v=15" defer></script>
+<script src="./site.js?v=20" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=18" defer></script>
+<script src="./planner.js?v=19" defer></script>
 </head>
 <body>
 <main class="shell">
@@ -81,6 +81,7 @@
       <p class="note-lead" id="note-summary"></p>
       <div class="note-share">
         <button type="button" id="note-copy">复制链接分享给好友</button>
+        <a id="note-feedback" target="_blank" rel="noopener noreferrer" title="在 GitHub 提交公开反馈（需要登录）">信息有误</a>
         <span id="note-copy-status" role="status"></span>
         <input id="note-share-url" aria-label="地点分享链接" type="text" readonly hidden>
       </div>
@@ -93,6 +94,12 @@
           <h3>地点</h3>
           <p id="note-address"></p>
           <p id="note-entrance" class="note-entrance" hidden></p>
+          <div class="map-links" id="note-place-tools">
+            <button type="button" id="note-show-map" hidden>在地图上查看</button>
+            <button type="button" id="note-copy-address" hidden>复制俄语地址</button>
+            <span id="note-address-copy-status" class="note-checked" role="status"></span>
+            <input id="note-copy-address-value" class="note-copy-input" aria-label="可复制的地址或地点名" type="text" readonly hidden>
+          </div>
           <div class="map-links" id="note-maps"></div>
         </div>
         <div class="note-cost">

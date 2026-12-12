@@ -5,6 +5,7 @@
   const mapElement = document.querySelector('#places-map');
   let map;
   let markers;
+  const firstMarkerByPlaceId = new Map();
   let routeQueue = Promise.resolve();
   let lastRouteRequest = 0;
   const routeCache = new Map();
@@ -250,6 +251,7 @@
 
   function renderMap() {
     markers.clearLayers();
+    firstMarkerByPlaceId.clear();
     for (const place of visiblePlaces()) {
       for (const point of place.points) {
         const isCampus = place.id === campus.id;
@@ -264,9 +266,23 @@
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
           .bindPopup(() => popupContent(place, point, marker)).addTo(markers);
+        if (!firstMarkerByPlaceId.has(place.id)) firstMarkerByPlaceId.set(place.id, marker);
       }
     }
   }
+
+  document.addEventListener('minsk-show-map-place', event => {
+    const place = places.find(entry => entry.id === event.detail);
+    if (!place?.points.length) return;
+    if (place !== campusPlace && selectedCategory !== '全部') selectCategory(place.note.category);
+    showMap();
+    document.querySelector('#map-panel').scrollIntoView({ block: 'start' });
+    const marker = firstMarkerByPlaceId.get(place.id);
+    if (!marker) return;
+    map.setView(marker.getLatLng(), 16, { animate: false });
+    marker.openPopup();
+    mapElement.focus({ preventScroll: true });
+  });
 
   function showMap() {
     if (map) return;

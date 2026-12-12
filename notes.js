@@ -34,7 +34,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/bntu_stolovaya_2/1105180031/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Якуба Коласа, 18, 2 этаж, Минск"
   },
   {
     "category": "餐厅",
@@ -63,7 +64,8 @@ window.minskNotes = [
         "https://yandex.by/maps/org/yesh_p_/147002131906/gallery/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Платонова, 49, Минск"
   },
   {
     "category": "餐厅",
@@ -104,7 +106,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/vasilki/1190776897/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 89, Минск"
   },
   {
     "category": "餐厅",
@@ -141,7 +144,8 @@ window.minskNotes = [
         "credit": "Weekend.by 场地照片",
         "source": "https://weekend.by/minsk/kafe-i-restorany/kafe-versal"
       }
-    ]
+    ],
+    "russianAddress": "ул. Сурганова, 6, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -174,7 +178,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/kofeynik/223389188334/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 58А, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -207,7 +212,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/kofeyok/167038615871/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Сурганова, 36, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -236,7 +242,8 @@ window.minskNotes = [
         "https://yandex.by/maps/org/shtolle/1032930668/gallery/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "просп. Независимости, 53, Минск"
   },
   {
     "category": "景点公园",
@@ -273,7 +280,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/park_cheliuskintsiv/104132534046/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 84, Минск"
   },
   {
     "category": "景点公园",
@@ -310,7 +318,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/park_druzhby_narodiv/80834092067/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "парк Дружбы Народов, Советский район, Минск"
   },
   {
     "category": "演出博物馆",
@@ -339,7 +348,8 @@ window.minskNotes = [
         "https://yandex.by/maps/org/zhovten/1049731182/gallery/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "просп. Независимости, 73, Минск"
   },
   {
     "category": "购物",
@@ -376,7 +386,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/akademicheskaya_kniga/1057127173/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 72, Минск"
   },
   {
     "category": "游乐体验",
@@ -421,7 +432,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/rtsop_po_fristaylu/1385990307/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Сурганова, 4А, Минск"
   },
   {
     "category": "中餐厅",
@@ -468,7 +480,8 @@ window.minskNotes = [
         "credit": "Yandex Maps 场地照片",
         "source": "https://yandex.by/maps/org/domik_tan/177775475276/gallery/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Калинина, 7, Минск"
   },
   {
     "category": "中餐厅",
@@ -509,7 +522,8 @@ window.minskNotes = [
         "credit": "场地实景图",
         "source": "https://www.websmi.by/2025/02/aziya-v-minske-aromaty-i-vkusy-restorana-ni-hao/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Ленина, 13, вход № 2, Минск"
   },
   {
     "category": "中餐厅",
@@ -542,7 +556,8 @@ window.minskNotes = [
         "https://yandex.com/maps/org/si_yue/57358418918/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Веры Хоружей, 22, Минск"
   },
   {
     "category": "中餐厅",
@@ -583,7 +598,8 @@ window.minskNotes = [
         "credit": "场地实景图",
         "source": "https://yandex.com/maps/org/kung_fu/234354141092/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Карла Либкнехта, 70, Минск"
   },
   {
     "category": "中餐厅",
@@ -628,7 +644,8 @@ window.minskNotes = [
         "credit": "场地实景图",
         "source": "https://yangtze.by/"
       }
-    ]
+    ],
+    "russianAddress": "пл. Свободы, 8, Минск"
   },
   {
     "category": "中餐厅",
@@ -669,7 +686,8 @@ window.minskNotes = [
         "credit": "场地实景图",
         "source": "https://yandex.com/maps/org/malatan/35249671794/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Советская, 2, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -712,7 +730,8 @@ window.minskNotes = [
         "license": "",
         "licenseUrl": ""
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 46, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -745,7 +764,8 @@ window.minskNotes = [
         "https://brioche.by/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Татарская, 2, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -788,7 +808,8 @@ window.minskNotes = [
         "license": "",
         "licenseUrl": ""
       }
-    ]
+    ],
+    "russianAddress": "ул. Притыцкого, 156, Минск"
   },
   {
     "category": "咖啡与烘焙",
@@ -821,7 +842,8 @@ window.minskNotes = [
         "https://restaurantguru.com/Varka-Coffee-Minsk-9"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Скрыганова, 16, Минск"
   },
   {
     "category": "餐厅",
@@ -854,7 +876,8 @@ window.minskNotes = [
         "https://yandex.by/maps/org/kukhmistr/1295125111/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Карла Маркса, 40, Минск"
   },
   {
     "category": "餐厅",
@@ -897,7 +920,8 @@ window.minskNotes = [
         "license": "",
         "licenseUrl": ""
       }
-    ]
+    ],
+    "russianAddress": "ул. Первомайская, 18, Минск"
   },
   {
     "category": "餐厅",
@@ -940,7 +964,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Витебская, 10, Минск"
   },
   {
     "category": "餐厅",
@@ -973,7 +998,8 @@ window.minskNotes = [
         "https://yandex.by/maps/org/lido/105125762303/gallery/"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "ул. Немига, 5, Минск"
   },
   {
     "category": "购物",
@@ -1006,7 +1032,8 @@ window.minskNotes = [
         "https://creativecommons.org/licenses/by-sa/3.0"
       ]
     ],
-    "originals": []
+    "originals": [],
+    "russianAddress": "просп. Независимости, 19, Минск"
   },
   {
     "category": "购物",
@@ -1049,7 +1076,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 3, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1104,7 +1132,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Азгура, 8, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1151,7 +1180,8 @@ window.minskNotes = [
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
-    ]
+    ],
+    "russianAddress": "Музыкальный пер., 5, Минск"
   },
   {
     "category": "景点公园",
@@ -1210,7 +1240,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 116, Минск"
   },
   {
     "category": "购物",
@@ -1269,7 +1300,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Веры Хоружей, 8, Минск"
   },
   {
     "category": "景点公园",
@@ -1328,7 +1360,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Октябрьская, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1387,7 +1420,8 @@ window.minskNotes = [
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Карла Маркса, 24, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1446,7 +1480,8 @@ window.minskNotes = [
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       }
-    ]
+    ],
+    "russianAddress": "Минская область, Пуховичский район, Новопольский сельсовет, 1А"
   },
   {
     "category": "景点公园",
@@ -1505,7 +1540,8 @@ window.minskNotes = [
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Сурганова, 2В, Минск"
   },
   {
     "category": "景点公园",
@@ -1564,7 +1600,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "пр. Чижевских, 10, Минск"
   },
   {
     "category": "景点公园",
@@ -1615,7 +1652,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "Привокзальная площадь, Минск"
   },
   {
     "category": "购物",
@@ -1674,7 +1712,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 21, Минск"
   },
   {
     "category": "游乐体验",
@@ -1723,7 +1762,8 @@ window.minskNotes = [
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Фрунзе, 2, Минск"
   },
   {
     "category": "游乐体验",
@@ -1776,7 +1816,8 @@ window.minskNotes = [
         "Yandex Maps · 猫咪博物馆相册",
         "https://yandex.by/maps/org/muzey_kota/1034023234/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "ул. Интернациональная, 23, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1829,7 +1870,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 8, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -1882,7 +1924,8 @@ window.minskNotes = [
         "Bardot XXI 官方相册",
         "https://bardot.by/"
       ]
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 9, 21-й этаж, Минск"
   },
   {
     "category": "购物",
@@ -1925,7 +1968,8 @@ window.minskNotes = [
         "Outleto 商场实景与店铺照片",
         "https://bestbelarus.by/what-to-buy/all/torgovyy-tsentr-outleto-autleto-/"
       ]
-    ]
+    ],
+    "russianAddress": "просп. Жукова, 44, Минск"
   },
   {
     "category": "运动体验",
@@ -1973,7 +2017,8 @@ window.minskNotes = [
         "Yandex Maps · 阳光谷相册",
         "https://yandex.by/maps/org/solnechnaya_dolina/71750075687/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "Солнечная долина, ул. Корженевского, 45, Минск"
   },
   {
     "category": "运动体验",
@@ -2010,7 +2055,8 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/65477fed0000000004039746"
       }
-    ]
+    ],
+    "russianAddress": "Горная ул., 7, Минск"
   },
   {
     "category": "景点公园",
@@ -2063,7 +2109,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "ул. Ташкентская, 40, Минск"
   },
   {
     "category": "按摩与放松",
@@ -2100,7 +2147,9 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/6a91210b0000000026036a21"
       }
-    ]
+    ],
+    "russianAddress": "Misuli, Минск",
+    "localNameOnly": true
   },
   {
     "category": "演出博物馆",
@@ -2141,7 +2190,8 @@ window.minskNotes = [
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       }
-    ]
+    ],
+    "russianAddress": "пл. Парижской Коммуны, 1, Минск"
   },
   {
     "category": "运动体验",
@@ -2219,7 +2269,9 @@ window.minskNotes = [
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
-    ]
+    ],
+    "russianAddress": "Историко-культурный комплекс «Линия Сталина», Беларусь",
+    "localNameOnly": true
   },
   {
     "category": "运动体验",
@@ -2262,7 +2314,8 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/6939c9f6000000001e01000c"
       }
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 4А/1, Минск"
   },
   {
     "category": "运动体验",
@@ -2305,7 +2358,8 @@ window.minskNotes = [
         "Yandex Maps · Falcon Club 相册",
         "https://yandex.by/maps/org/falcon_club_tennis_squash_academy/228076433296/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "Falcon Club Tennis & Squash Academy, просп. Победителей, Минск"
   },
   {
     "category": "运动体验",
@@ -2358,7 +2412,8 @@ window.minskNotes = [
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
-    ]
+    ],
+    "russianAddress": "РГЦ Силичи, Логойский район, Минская область"
   },
   {
     "category": "酒吧与夜店",
@@ -2397,7 +2452,8 @@ window.minskNotes = [
         "credit": "Zabava 场地实景图",
         "source": "https://zabava.by/madmen"
       }
-    ]
+    ],
+    "russianAddress": "ул. Интернациональная, 25А, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2436,7 +2492,8 @@ window.minskNotes = [
         "credit": "Re:Public 官网",
         "source": "https://republic-club.by/"
       }
-    ]
+    ],
+    "russianAddress": "ул. Притыцкого, 62М, Минск"
   },
   {
     "category": "运动体验",
@@ -2469,7 +2526,9 @@ window.minskNotes = [
         "Yandex Maps · SKYKART 赛道相册",
         "https://yandex.by/maps/org/skykart/9371083330/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "SKYKART, Немига, Минск",
+    "localNameOnly": true
   },
   {
     "category": "酒吧与夜店",
@@ -2508,7 +2567,8 @@ window.minskNotes = [
         "credit": "场地实景照片",
         "source": "https://zabava.by/pincode"
       }
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 49, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2547,7 +2607,8 @@ window.minskNotes = [
         "credit": "场地实景照片",
         "source": "https://zastol.by/catalog/clublaguna"
       }
-    ]
+    ],
+    "russianAddress": "просп. Пушкина, 39, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2586,7 +2647,8 @@ window.minskNotes = [
         "credit": "场地实景照片",
         "source": "https://yandex.com/maps/org/hot_coffee_house/1710237403/"
       }
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 31, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2625,7 +2687,8 @@ window.minskNotes = [
         "credit": "场地实景照片",
         "source": "https://zabava.by/ghouse"
       }
-    ]
+    ],
+    "russianAddress": "ул. Зыбицкая, 9, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2656,7 +2719,8 @@ window.minskNotes = [
     ],
     "originals": [
       "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
-    ]
+    ],
+    "russianAddress": "ул. Мясникова, 25, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2695,7 +2759,8 @@ window.minskNotes = [
         "credit": "场地实景照片",
         "source": "https://partylive.by/zodiacbarminsk"
       }
-    ]
+    ],
+    "russianAddress": "ул. Зыбицкая, 6, Минск"
   },
   {
     "category": "酒吧与夜店",
@@ -2726,7 +2791,8 @@ window.minskNotes = [
     ],
     "originals": [
       "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
-    ]
+    ],
+    "russianAddress": "ул. Зыбицкая, 2, Минск"
   },
   {
     "category": "运动体验",
@@ -2763,7 +2829,8 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/686efd550000000012020498"
       }
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 114, Минск"
   },
   {
     "category": "演出博物馆",
@@ -2817,7 +2884,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 32, Минск"
   },
   {
     "category": "演出博物馆",
@@ -2846,7 +2914,9 @@ window.minskNotes = [
         "Relax.by · 博物馆照片",
         "https://histmuseum.relax.by/"
       ]
-    ]
+    ],
+    "russianAddress": "Музей современной белорусской государственности, Минск",
+    "localNameOnly": true
   },
   {
     "category": "运动体验",
@@ -2883,7 +2953,8 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/6a2aec480000000035024b02"
       }
-    ]
+    ],
+    "russianAddress": "спорткомплекс «Динамо», ул. Кирова, 8к4, Минск"
   },
   {
     "category": "运动体验",
@@ -2916,7 +2987,8 @@ window.minskNotes = [
         "Yandex Maps · Bowling Haus 场馆相册",
         "https://yandex.by/maps/org/bowling_haus/1060010597/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "просп. Независимости, 117А, Минск"
   },
   {
     "category": "演出博物馆",
@@ -2957,7 +3029,8 @@ window.minskNotes = [
         "credit": "小红书原帖照片",
         "source": "https://www.xiaohongshu.com/explore/68eb980d00000000070337d2"
       }
-    ]
+    ],
+    "russianAddress": "ул. Липковская, 12А, Минск"
   },
   {
     "category": "景点公园",
@@ -3010,7 +3083,8 @@ window.minskNotes = [
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "russianAddress": "Заславское водохранилище, Беларусь"
   },
   {
     "category": "运动体验",
@@ -3057,7 +3131,8 @@ window.minskNotes = [
         "场馆官网 · 泳池照片",
         "https://olimpiysky.by/bassejnyi.html"
       ]
-    ]
+    ],
+    "russianAddress": "ул. Сурганова, 2А, Минск"
   },
   {
     "category": "游乐体验",
@@ -3090,7 +3165,8 @@ window.minskNotes = [
         "Yandex Maps · Lebyazhiy 水上乐园相册",
         "https://yandex.by/maps/org/lebyazhiy/1237100308/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "просп. Победителей, 120, Минск"
   },
   {
     "category": "游乐体验",
@@ -3127,7 +3203,8 @@ window.minskNotes = [
         "Yandex Maps · Legendarium 展馆相册",
         "https://yandex.by/maps/org/legendariy/233736451260/gallery/"
       ]
-    ]
+    ],
+    "russianAddress": "Легендарий, ул. Интернациональная, 3, Минск"
   },
   {
     "category": "生活服务",
@@ -3177,7 +3254,8 @@ window.minskNotes = [
     ],
     "openingHours": "公开目录列为周一至周五 07:30–20:00，周六 09:00–15:00。预约前请电话确认。",
     "entrance": "苏尔加诺夫街 45 号 4 栋，从学生门诊楼正门进入。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "ул. Сурганова, 45, корп. 4, Минск"
   },
   {
     "category": "生活服务",
@@ -3223,7 +3301,8 @@ window.minskNotes = [
     ],
     "openingHours": "接诊时间按科室及预约安排，请提前确认。",
     "entrance": "院区有多个入口，地图标记指向 3 号内科楼。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "просп. Независимости, 64, Минск"
   },
   {
     "category": "生活服务",
@@ -3252,7 +3331,8 @@ window.minskNotes = [
     ],
     "openingHours": "24 小时营业（地图公开信息）。",
     "entrance": "独立大道 87 号，沿街门面，4Н 室。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "просп. Независимости, 87, пом. 4Н, Минск"
   },
   {
     "category": "生活服务",
@@ -3290,7 +3370,8 @@ window.minskNotes = [
     ],
     "openingHours": "每天 10:00–21:00（地图公开信息）。",
     "entrance": "苏尔加诺夫街 57Б 商业楼内。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "ул. Сурганова, 57Б, Минск"
   },
   {
     "category": "生活服务",
@@ -3340,7 +3421,8 @@ window.minskNotes = [
     ],
     "openingHours": "非紧急接待时段请查看区政府公布的安排。",
     "entrance": "别洛莫尔斯卡娅街 10 号警察局大楼。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "Беломорская ул., 10, Минск"
   },
   {
     "category": "生活服务",
@@ -3378,6 +3460,7 @@ window.minskNotes = [
     ],
     "openingHours": "周一至周五 09:00–20:00，周六 09:00–18:00。",
     "entrance": "雅库布·科拉斯街 31 号，一楼邮局入口。",
-    "visitInfoCheckedOn": "2026-12-11"
+    "visitInfoCheckedOn": "2026-12-11",
+    "russianAddress": "ул. Якуба Коласа, 31, Минск"
   }
 ];

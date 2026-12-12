@@ -14,7 +14,13 @@ const detail = document.querySelector('#note-detail');
 const copyButton = detail.querySelector('#note-copy');
 const shareStatus = detail.querySelector('#note-copy-status');
 const shareInput = detail.querySelector('#note-share-url');
+const mapButton = detail.querySelector('#note-show-map');
+const addressButton = detail.querySelector('#note-copy-address');
+const addressStatus = detail.querySelector('#note-address-copy-status');
+const addressInput = detail.querySelector('#note-copy-address-value');
+const feedbackLink = detail.querySelector('#note-feedback');
 let selectedCategory = '全部';
+let pendingMapPlace = '';
 
 function externalLink(label, href) {
   const link = document.createElement('a');
@@ -33,26 +39,62 @@ function formatTravelTime(seconds) {
   return hours + ' 小时' + (remaining ? ' ' + remaining + ' 分钟' : '');
 }
 
-copyButton.addEventListener('click', async () => {
-  const placeId = detail.dataset.placeId;
-  const url = new URL(location.href);
+function placeLink(placeId, base = location.href) {
+  const url = new URL(base);
   url.search = '';
   url.hash = '';
   url.searchParams.set('place', placeId);
+  return url;
+}
+
+async function copyNoteText(value, status, input, confirmation) {
+  const placeId = detail.dataset.placeId;
   try {
-    await navigator.clipboard.writeText(url.href);
+    await navigator.clipboard.writeText(value);
     if (!detail.open || detail.dataset.placeId !== placeId) return;
-    shareInput.hidden = true;
-    shareStatus.textContent = '链接已复制';
+    input.hidden = true;
+    status.textContent = confirmation;
   } catch {
     if (!detail.open || detail.dataset.placeId !== placeId) return;
-    shareInput.value = url.href;
-    shareInput.hidden = false;
-    shareStatus.textContent = '请选择并复制链接';
-    shareInput.focus();
-    shareInput.select();
+    input.value = value;
+    input.hidden = false;
+    status.textContent = '请选择文本并复制';
+    input.focus();
+    input.select();
   }
+}
+
+copyButton.addEventListener('click', () => {
+  copyNoteText(placeLink(detail.dataset.placeId).href, shareStatus, shareInput, '链接已复制');
 });
+addressButton.addEventListener('click', () => {
+  const note = notesByPlaceId.get(detail.dataset.placeId);
+  if (!note?.russianAddress) return;
+  copyNoteText(note.russianAddress, addressStatus, addressInput, note.localNameOnly ? '地点名已复制' : '俄语地址已复制');
+});
+mapButton.addEventListener('click', () => {
+  pendingMapPlace = detail.dataset.placeId;
+  detail.close();
+});
+
+function revealPendingMapPlace() {
+  if (!pendingMapPlace) return;
+  const placeId = pendingMapPlace;
+  pendingMapPlace = '';
+  requestAnimationFrame(() => {
+    document.dispatchEvent(new CustomEvent('minsk-show-map-place', { detail: placeId }));
+  });
+}
+
+function setFeedbackLink(note, placeId) {
+  const siteUrl = document.querySelector('meta[property="og:url"]').content;
+  const report = new URL('https://github.com/victorseeker/minsk-life/issues/new');
+  report.searchParams.set('title', '地点纠错：' + note.title);
+  report.searchParams.set('body', '地点：' + note.title + '\n' +
+    '页面：' + placeLink(placeId, siteUrl).href + '\n\n' +
+    '需要更正的信息：\n\n' + '参考来源（可选）：');
+  feedbackLink.href = report.href;
+}
 
 function renderGallery(note) {
   const gallery = detail.querySelector('.note-gallery');
@@ -91,8 +133,16 @@ function openNote(note) {
   }
   detail.dataset.placeId = place?.id ?? '';
   copyButton.hidden = !place;
+  feedbackLink.hidden = !place;
+  if (place) setFeedbackLink(note, place.id);
   shareStatus.textContent = '';
   shareInput.hidden = true;
+  mapButton.hidden = !place?.points.length;
+  addressButton.hidden = !note.russianAddress;
+  addressButton.textContent = note.localNameOnly ? '复制俄语地点名' : '复制俄语地址';
+  addressStatus.textContent = '';
+  addressInput.hidden = true;
+  detail.querySelector('#note-place-tools').hidden = mapButton.hidden && addressButton.hidden;
 
   const cover = detail.querySelector('.note-cover');
   cover.hidden = !note.image;
@@ -241,7 +291,10 @@ function openNoteFromUrl() {
   const placeId = new URL(location.href).searchParams.get('place');
   const note = notesByPlaceId.get(placeId);
   if (note) openNote(note);
-  else if (detail.open) detail.close();
+  else {
+    if (detail.open) detail.close();
+    revealPendingMapPlace();
+  }
 }
 
 window.addEventListener('popstate', openNoteFromUrl);
@@ -249,12 +302,16 @@ detail.addEventListener('close', () => {
   if (detail.open) return;
   const url = new URL(location.href);
   const placeId = url.searchParams.get('place');
-  if (!placeId) return;
+  if (!placeId) {
+    revealPendingMapPlace();
+    return;
+  }
   if (history.state?.minskNote === placeId) {
     history.back();
     return;
   }
   url.searchParams.delete('place');
   history.replaceState(history.state, '', url);
+  revealPendingMapPlace();
 });
 openNoteFromUrl();

@@ -22,7 +22,8 @@ window.minskMapPlaces = {
       ],
       "originals": [],
       "tip": "",
-      "image": ""
+      "image": "",
+      "russianAddress": "просп. Независимости, 65, Минск"
     }
   },
   "entries": [
