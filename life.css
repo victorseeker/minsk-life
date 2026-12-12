@@ -38,7 +38,6 @@
 .directory-tools{flex-wrap:wrap}
 .directory-tools .count{margin-right:auto}
 .category-amount{font:500 .8em system-ui;opacity:.85;margin-left:4px}
-.place-cluster{border:2px solid white;background:#86402e;color:white;border-radius:50%;box-shadow:0 1px 6px #23170966;text-align:center;font:bold 14px/32px system-ui}
 #nearby{max-height:150px;overflow:auto;margin:8px 0}
 #nearby button{margin:3px;font-size:13px}
 .map-toolbar{flex-wrap:wrap}
@@ -58,9 +57,8 @@
 }
 @media(max-width:392px){.map-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #comment-form .stars input{width:1px;height:1px;padding:0}
-@media(max-width:760px){
- .community-links:before{content:"Minsk Life";font:italic 21px Georgia}
-}
+.community nav .account-btn{margin-left:auto}
+.card-image{background-size:cover;background-position:center}
 @media (prefers-color-scheme:dark){
  :root{color-scheme:dark;--paper:#191b1c;--ink:#f4efe6;--rule:#535451;--wash:#26292a;--accent:#ffb394;--muted:#c6c4be}
  .summary{color:#d7d4ce}

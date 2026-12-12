@@ -401,14 +401,26 @@ document.addEventListener('clock-refresh',()=>{
  if(sig!==prevOpen){prevOpen=sig;render();document.dispatchEvent(new Event('catalog-change'))}
 });
 
-function makeCard(note) {
+const coverLoader=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+    if(!isIntersecting)continue;
+    target.loading='eager';
+    coverLoader.unobserve(target);
+  }
+},{rootMargin:'900px 0px 2200px'}):null;
+
+function makeCard(note,index) {
   const card = template.content.cloneNode(true);
   card.querySelector('.card-image').hidden = !note.image;
   if (note.image) {
     const img=card.querySelector('img');
-    img.fetchPriority='low';
+    const thumb=window.cardThumbs?.[note.image];
+    if(thumb)img.parentElement.style.backgroundImage='url(data:image/webp;base64,'+thumb+')';
+    img.onload=()=>{img.parentElement.style.backgroundImage='none'};
     img.onerror=()=>{img.onerror=null;img.src=note.image};
-    img.src=note.image.replace('./media/','./media/preview/');
+    if(index<3)img.loading='eager';
+    else coverLoader?.observe(img);
+    img.src=note.image.replace('./media/','./media/cards/');
   }
   card.querySelector('.category').textContent = note.category;
   card.querySelector('h3').textContent = note.title;
@@ -462,6 +474,7 @@ function render() {
     shown = [...featured, ...results.filter(note => !featured.includes(note))];
   }
   cards.classList.toggle('grid-home', onHome);
+  coverLoader?.disconnect();
   cards.replaceChildren(...shown.map(makeCard));
   count.textContent = results.length + ' 条笔记';
   empty.hidden = results.length !== 0;

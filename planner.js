@@ -122,10 +122,7 @@
       maxZoom: 19,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://www.openstreetmap.org/fixthemap">纠正地图</a>'
     }).addTo(map);
-    markers = L.markerClusterGroup({
-      maxClusterRadius:42,disableClusteringAtZoom:17,showCoverageOnHover:false,animate:false,
-      iconCreateFunction:group=>L.divIcon({className:'place-cluster',html:String(group.getChildCount()),iconSize:[36,36]})
-    }).addTo(map);
+    markers = L.layerGroup().addTo(map);
     const panel = document.createElement('dialog');
     panel.id = 'full-map';
     panel.setAttribute('aria-label','全屏地图');
