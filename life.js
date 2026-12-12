@@ -14,17 +14,17 @@ function options(select){
 all('.categories').forEach(options);
 const dailyClaim=$('#daily-claim'),claimNotice=$('#claim-notice');
 if(dailyClaim)dailyClaim.onclick=()=>ML.name?refreshWallet(true):account();
-let walletSeq=0,claiming=false;
+let walletSeq=0,claiming=false,claimTimer;
 function showDaily(claimed=false){
  if(!dailyClaim)return;
- dailyClaim.hidden=ML.admin;
+ dailyClaim.hidden=!ML.name||ML.admin;
  dailyClaim.disabled=claimed;
  dailyClaim.querySelector('span').textContent=claimed?'今日已签到':'签到 +1 金币';
  claimNotice.textContent='';
 }
 const balance=$('.coin-count');
 async function refreshWallet(claim=false){
- if(claiming)return;
+ if(claiming&&ML.name&&!ML.admin)return;
  const seq=++walletSeq;
  if(!ML.name||ML.admin){
   balance.hidden=true;
@@ -43,7 +43,11 @@ async function refreshWallet(claim=false){
   balance.textContent=info.balance+' 金币';
   balance.hidden=false;
   showDaily(info.claimed);
-  if(info.earned&&claimNotice)claimNotice.textContent='已领取 1 金币';
+  if(info.earned&&claimNotice){
+   clearTimeout(claimTimer);
+   claimNotice.textContent='已领取 1 金币';
+   claimTimer=setTimeout(()=>{claimNotice.textContent=''},3000);
+  }
  }catch(err){
   if(seq!==walletSeq)return;
   balance.hidden=true;
