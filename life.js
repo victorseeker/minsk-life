@@ -466,7 +466,7 @@ function openDashboard(){
 <p>封号将强制退出并永久清除该账号发布的内容。解封不会恢复内容。</p>
 <form id="user-search" method="post" class="compose"><input name="search" placeholder="搜索用户名" maxlength="20"><button>查询</button></form>
 <div id="users"></div><button id="user-more" hidden>加载更多</button>
-<h2>置顶公告</h2><form id="pin-form" method="post"><textarea disabled name="body" rows="2" maxlength="500" placeholder="所有页面可见，留空保存可撤下公告"></textarea><button disabled>保存公告</button><p role="status"></p></form>
+<h2>置顶公告</h2><form id="pin-form" method="post"><textarea disabled name="body" rows="2" maxlength="500" placeholder="仅首页可见，留空保存可撤下公告"></textarea><button disabled>保存公告</button><p role="status"></p></form>
 <h2>地点推荐</h2><div id="queue"></div>
 `;
  document.body.append(panel);
