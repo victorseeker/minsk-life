@@ -66,6 +66,7 @@ function identity(){
  if(!ML.admin)$('#dashboard')?.close();
  if($('#listings')){
   $('#listing-form button[type=submit]').textContent=ML.admin?'免费发布':'发布 · 10 金币';
+  $('.cost-info').textContent=ML.admin?'管理员免费发布':'每条 10 金币';
   readBoard();
  }
  refreshWallet();
@@ -177,18 +178,34 @@ async function readBoard(append=false){
   if(!append)feed.replaceChildren();
   for(const item of result.items){
    const row=add(feed,'article','');
+   const meta=add(row,'header','');
+   add(meta,'span',section);
+   add(meta,'strong',item.nickname);
+   add(meta,'time',new Date(item.created).toLocaleDateString('zh-CN',{month:'numeric',day:'numeric',year:'numeric'}));
    add(row,'h3',item.title);
-   add(row,'small',item.nickname+' · '+new Date(item.created).toLocaleDateString('zh-CN'));
    add(row,'div',item.details);
    if(item.photo){
     const link=add(row,'a','');
     link.href=ML.api+'/listing-photo?id='+item.id;link.target='_blank';link.rel='noopener';
     const img=add(link,'img','');img.alt=item.title+'配图';img.src=link.href;img.loading='lazy';
    }
-   add(row,'p','联系 · '+item.contact);
+   const contact=add(row,'footer','');
+   const info=add(contact,'section','');
+   add(info,'small','联系方式');
+   add(info,'span',item.contact);
+   const copy=window.socialUI.button(contact,'copy','复制');
+   copy.onclick=async()=>{
+    try{
+     await navigator.clipboard.writeText(item.contact);
+     copy.lastChild.textContent='已复制';
+     setTimeout(()=>copy.lastChild.textContent='复制',1800);
+    }catch{copy.lastChild.textContent='请手动复制'}
+   };
    if(ML.admin||item.nickname===ML.name){
-    add(row,'button',ML.admin?'删除':'撤下').onclick=async()=>{
-     if(!confirm('确认移除此条信息？'))return;
+    const verb=ML.admin?'删除':'撤下';
+    const remove=window.socialUI.button(meta,'remove',verb+'信息',true);
+    remove.onclick=async()=>{
+     if(!await window.socialUI.confirmRemoval(verb+'这条信息？',item.nickname,item.title,verb))return;
      try{
       await request(ML.admin?'/admin':'/listings',ML.admin?{action:'removeListing',id:item.id}:{remove:item.id});
       readBoard();
@@ -198,7 +215,10 @@ async function readBoard(append=false){
   }
   last=result.items.at(-1)?.id||0;
   $('#board-more').hidden=!result.more;
-  status.textContent=feed.childElementCount?'':'暂无'+section+'信息。';
+  status.textContent='';
+  $('#board-empty').hidden=!!feed.childElementCount;
+  $('#board-empty strong').textContent='还没有'+section+'信息';
+  $('#board-empty p').textContent=({'二手交易':'有闲置的教材、家具或电器？在这里给它们找个新主人。','租房':'找室友或转租时，记得写上地段、月租和入住日期。','拼车':'准备一起出发？写上路线、时间和剩余座位。'})[section];
  }catch(err){status.textContent=explain(err)}
 }
 if($('#listings')){
@@ -247,6 +267,7 @@ if($('#listings')){
   $('#publish summary').textContent='＋ 发布'+section;
   f.elements.details.placeholder=['物品状况、价格和取货区域','区域、租金、起租时间和租期','日期、出发地、目的地和人数'][index];
   history.replaceState(null,'','#'+['market','rent','rides'][index]);
+  $('#board-empty').hidden=true;
   $('#listings').replaceChildren();
   readBoard();
  }

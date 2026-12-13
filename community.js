@@ -67,7 +67,7 @@ function add(parent,tag,text){
 function action(row,id,label,type,container=row){
  const button=add(container,'button',label);
  button.onclick=async()=>{
-  if(['hide','removeMessage'].includes(type)&&!confirm('确定移除这条公开内容？'))return;
+  if(type==='hide'&&!confirm('确定移除这条公开内容？'))return;
   button.disabled=true;
   try{
    await request('/admin',{action:type,id});
@@ -93,10 +93,64 @@ function attachReply(item){
  cancel.type='button';cancel.onclick=clearReply;
  form.elements.message.focus();
 }
+function chatControls(row,item,side){
+ const {button,confirmRemoval}=window.socialUI;
+ if(!token){
+  button(side,'reply','回复 '+item.nickname,true).onclick=()=>attachReply(item);
+  return;
+ }
+ const more=button(side,'more','消息操作',true);
+ const menu=add(side,'div','');
+ menu.className='bubble-menu';
+ const native='showPopover' in menu;
+ function closeMenu(){
+  if(native)menu.hidePopover();
+  else{menu.hidden=true;more.setAttribute('aria-expanded','false')}
+ }
+ function position(){
+  const r=more.getBoundingClientRect();
+  menu.style.left=Math.max(8,Math.min(innerWidth-menu.offsetWidth-8,r.left-42))+'px';
+  menu.style.top=Math.max(8,r.bottom+menu.offsetHeight+8<innerHeight?r.bottom:r.top-menu.offsetHeight)+'px';
+ }
+ if(native){
+  menu.setAttribute('popover','auto');
+  more.popoverTargetElement=menu;
+  menu.addEventListener('toggle',()=>{if(menu.matches(':popover-open'))position()});
+ }else{
+  closeMenu();
+  more.onclick=()=>{
+   if(!menu.hidden)return closeMenu();
+   menu.hidden=false;more.setAttribute('aria-expanded','true');position();
+  };
+  side.addEventListener('focusout',e=>{if(!side.contains(e.relatedTarget))closeMenu()});
+  side.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+ }
+ button(menu,'reply','回复').onclick=()=>{closeMenu();attachReply(item)};
+ const remove=button(menu,'remove','删除消息');
+ remove.onclick=async()=>{
+  closeMenu();
+  if(!await confirmRemoval('删除这条消息？',item.nickname,item.message||'[图片]')||!token)return;
+  more.disabled=true;
+  try{
+   await request('/admin',{action:'removeMessage',id:item.id});
+   if(reply===item.id)clearReply();
+   row.remove();notice.textContent='';
+   await load();
+  }catch(e){notice.textContent=explain(e);more.disabled=false}
+ };
+}
 function render(item){
  const row=document.createElement('article');
  row.entry=item;
- const head=add(row,'header','');
+ let stack=row;
+ if(chat){
+  const mine=token?item.isAdmin===1:!!(item.registered&&!item.isAdmin&&memberName&&item.nickname===memberName);
+  row.classList.toggle('mine',mine);
+  const avatar=add(row,'span',Array.from(item.nickname||'?')[0].toUpperCase());
+  avatar.className='chat-avatar';avatar.setAttribute('aria-hidden','true');
+  stack=add(row,'section','');stack.className='chat-stack';
+ }
+ const head=add(stack,'header','');
  if(chat){
   const author=add(head,'strong',item.nickname+(item.registered?'':' · 游客'));
   if(item.isAdmin===1)add(author,'span','管理员').className='chat-admin-badge';
@@ -108,21 +162,20 @@ function render(item){
   else add(row,'a',names.get(item.place)||'地点反馈').href='./?place='+encodeURIComponent(item.place);
   if(item.author)add(row,'small',item.author);
  }
- if(chat&&item.reply)add(row,'blockquote',item.parentName?item.parentName+' · '+(item.parentText||'[图片]'):'原消息已移除');
+ let bubble,side;
+ if(chat){
+  side=add(stack,'div','');side.className='bubble-line';
+  bubble=add(side,'div','');bubble.className='bubble';
+ }
+ if(chat&&item.reply)add(bubble,'blockquote',item.parentName?item.parentName+' · '+(item.parentText||'[图片]'):'原消息已移除');
  if(chat&&item.photo){
-  const link=add(row,'a','');
+  const link=add(bubble,'a','');
   link.href=api+'/photo?id='+item.id;link.target='_blank';link.rel='noopener';
   const img=add(link,'img','');img.src=link.href;img.alt='聊天图片';img.loading='lazy';
  }
  if(chat){
-  if(item.message)add(row,'div',item.message);
-  const actions=add(row,'div','');
-  actions.className='message-actions';
-  if(token)action(row,item.id,'删除消息','removeMessage',actions);
-  const replyButton=add(actions,'button','回复');
-  replyButton.className='message-reply';
-  replyButton.setAttribute('aria-label','回复 '+item.nickname);
-  replyButton.onclick=()=>attachReply(item);
+  if(item.message)add(bubble,'div',item.message);
+  chatControls(row,item,side);
  }else{
   add(row,'div',item.description);
   add(row,'p',item.category);
@@ -133,7 +186,7 @@ function render(item){
  }
  return row;
 }
-let chatVersion=-1,olderBusy=false,chatRole=false;
+let chatVersion=-1,olderBusy=false,chatRole=null;
 const older=document.createElement('button');
 older.type='button';older.id='older';older.textContent='加载更早消息';
 async function previous(){
@@ -159,8 +212,8 @@ function refreshChat(page){
  const latest=chat.querySelector('article:last-of-type');
  const atBottom=chat.scrollHeight-chat.scrollTop-chat.clientHeight<65;
  const offset=latest?page.items.findIndex(item=>item.id===latest.entry.id):-1;
- if(offset<0||page.version!==chatVersion||chatRole!==!!token){
-  chatRole=!!token;
+ if(offset<0||page.version!==chatVersion||chatRole!==window.ML.name){
+  chatRole=window.ML.name;
   chatVersion=page.version;
   older.hidden=!page.more;
   chat.replaceChildren(older,...page.items.map(render));
@@ -194,6 +247,15 @@ async function load(more=false){
 if(list){
  if(chat){
 
+  if('showPopover' in chat)chat.addEventListener('scroll',()=>chat.querySelector('.bubble-menu:popover-open')?.hidePopover());
+  const input=form.elements.message;
+  const resize=()=>{input.style.height='auto';input.style.height=Math.min(130,input.scrollHeight+2)+'px'};
+  input.addEventListener('input',resize);
+  input.addEventListener('keydown',e=>{
+   if(e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&matchMedia('(pointer:fine)').matches){
+    e.preventDefault();if(!form.querySelector('.compose button').disabled)form.requestSubmit();
+   }
+  });
   setInterval(()=>{if(!document.hidden)load()},8000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
  }else{
@@ -215,7 +277,7 @@ if(list){
   try{
    await request(endpoint,data);
    if(chat){
-    form.elements.message.value='';clearReply();
+    form.elements.message.value='';form.elements.message.style.height='';clearReply();
     notice.textContent='';list.scrollTop=list.scrollHeight;
    }else{
     form.reset();$('#new').open=false;notice.textContent='已公开提交，感谢反馈！';

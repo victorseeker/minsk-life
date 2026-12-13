@@ -6,22 +6,24 @@
 <link rel="stylesheet" href="./site.css?v=19">
 <link rel="stylesheet" href="./community.css?v=3">
 <script defer src="./map-places.js?v=19"></script>
-<script defer src="./community.js?v=11"></script>
+<script defer src="./social-ui.js?v=1"></script>
+<script defer src="./community.js?v=13"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
 <link rel="stylesheet" href="./life.css?v=12">
-<script defer src="./life.js?v=17"></script>
-</head><body><main class="community">
+<script defer src="./life.js?v=18"></script>
+<link rel="stylesheet" href="./social-ui.css?v=1">
+</head><body class="feedback-page"><main class="community">
 <nav><span class="account-group"><button class="account-btn">登录 / 注册</button><span class="coin-count" aria-live="polite" hidden></span></span></nav>
 <div class="page-title"><h1>反馈</h1><a class="home-link" href="./"><span aria-hidden="true">←</span> 返回首页</a></div>
 <p>所有人都能看到反馈与处理状态，请勿填写个人信息。</p>
-<details id="new"><summary>＋ 提交反馈</summary>
+<details name="feedback" id="new"><summary>＋ 提交反馈</summary>
 <button class="auth-gate" type="button">请登录后发布</button><form data-gated hidden method="post">
 <label>地点<select name="place" required><option value="">选择地点</option><option value="general">网站整体建议</option></select></label>
 <label>反馈类型<select name="category"><option>地址或定位</option><option>营业时间</option><option>价格</option><option>已停业</option><option>其他</option></select></label>
 <label>反馈说明<textarea name="description" rows="5" maxlength="1200" required placeholder="例如，周日改为下午两点开门。也可以附上参考链接。"></textarea></label>
 <button>公开提交</button>
 </form></details>
-<details id="suggest"><summary>推荐新地点</summary>
+<details name="feedback" id="suggest"><summary>推荐新地点</summary>
 <button class="auth-gate" type="button">请登录后推荐</button>
 <form id="suggest-form" data-gated hidden method="post">
 <label>地点名称<input name="title" required maxlength="70"></label>
