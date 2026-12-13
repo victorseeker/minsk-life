@@ -518,7 +518,7 @@ detail.addEventListener('close', () => {
   if (detail.open) return;
   const url = new URL(location.href);
   const placeId = currentPlace();
-  document.title='Minsk Life';
+  document.title='Minsk Life | Minsk City Guide';
   document.querySelector('link[rel=canonical]')?.setAttribute('href','https://victorr.cv/');
   if (!placeId) {
     revealPendingMapPlace();
