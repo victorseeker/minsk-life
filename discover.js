@@ -1,12 +1,11 @@
 (()=>{
  const random=document.querySelector('#surprise');
- let last='';
+ let last;
  random.onclick=()=>{
-  const choices=Array.from(cards.children,c=>c.dataset.id);
-  if(!choices.length)return;
-  const pool=choices.length>1?choices.filter(id=>id!==last):choices;
+  if(!outingChoices.length)return;
+  const pool=outingChoices.length>1?outingChoices.filter(note=>note!==last):outingChoices;
   last=pool[Math.floor(Math.random()*pool.length)];
-  openNote(notesByPlaceId.get(last));
+  openNote(last);
  };
  const box=document.querySelector('#close-by');
  function distance(a,b){
