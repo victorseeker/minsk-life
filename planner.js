@@ -129,10 +129,12 @@
     document.body.append(panel);
     const home = mapElement.parentNode;
     const placeholder = document.createElement('div');
+    const legendSlot = document.createComment('map legend');
     const expand = button('全屏', () => {
       if(panel.open){ panel.close(); return; }
       placeholder.style.height = mapElement.offsetHeight + 'px';
       home.insertBefore(placeholder,mapElement);
+      legend.before(legendSlot);
       panel.append(legend,mapElement);
       expand.textContent='退出全屏';
       panel.showModal();
@@ -146,7 +148,8 @@
     control.onAdd=()=>expand;
     control.addTo(map);
     panel.addEventListener('close',()=>{
-      placeholder.replaceWith(legend,mapElement);
+      legendSlot.replaceWith(legend);
+      placeholder.replaceWith(mapElement);
       expand.textContent='全屏';
       map.invalidateSize({animate:false});
       expand.focus({preventScroll:true});
@@ -324,7 +327,7 @@
     if(onlyOpen.checked&&!matchesOpen(place.id,localMinutes(new Date()))){onlyOpen.checked=false;onlyOpen.onchange()}
     if (place !== campusPlace && selectedCategory !== '全部') selectCategory(place.note.category);
     showMap();
-    if(!mapElement.closest('dialog')) document.querySelector('#map-panel').scrollIntoView({ block: 'start' });
+    if(!mapElement.closest('dialog')) mapElement.scrollIntoView({ block: 'center' });
     const marker = firstMarkerByPlaceId.get(place.id);
     if (!marker) return;
     map.setView(marker.getLatLng(), 17, { animate: false });

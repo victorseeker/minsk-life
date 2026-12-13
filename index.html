@@ -29,7 +29,7 @@
 <script src="./thumbs.js?v=3" defer></script>
 <script src="./site.js?v=28" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=25" defer></script>
+<script src="./planner.js?v=26" defer></script>
 <script defer src="./community.js?v=14"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
 <link rel="stylesheet" href="./life.css?v=12">
@@ -63,13 +63,13 @@
   <aside class="pin" hidden></aside>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
+    <ul id="map-legend" class="map-legend" aria-labelledby="map-filter-label"></ul>
     <div class="map-toolbar">
       <button type="button" id="map-campus">以 BNTU 为中心</button>
       <button type="button" id="map-all">查看全部点位</button>
       <button id="locate" type="button" aria-pressed="false">◎ 我的位置</button>
     </div>
     <p id="nearby" role="status"></p>
-    <ul id="map-legend" class="map-legend" aria-labelledby="map-filter-label"></ul>
     <div id="places-map" role="region" aria-label="可缩放的明斯克地点地图"></div>
   </section>
   <section class="directory" id="directory" aria-label="地点卡片">
