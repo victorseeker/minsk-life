@@ -1,7 +1,14 @@
 (() => {
   const { campus, entries } = mapData;
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
-  const campusPlace = places.find(place => place.id === campus.id);
+  const bntu = places.find(place => place.id === campus.id);
+  function originPlace(school) {
+    if (school === schools[0]) return bntu;
+    const {code,name,address,coordinates,source} = school;
+    return {id:code,title:code+' · '+name,points:[{coordinates,source}],note:{category:'校园',address}};
+  }
+  let campusPlace = originPlace(activeSchool);
+  places[0] = campusPlace;
   const mapElement = document.querySelector('#places-map');
   let map;
   let markers, campusMarker;
@@ -183,7 +190,7 @@
   }
 
   function campusRoute(mode, destination, isCurrent) {
-    const key = mode + ':' + destination.join(',');
+    const key = activeSchool.code + ':' + mode + ':' + destination.join(',');
     const request = routeQueue.then(async () => {
       if (!isCurrent()) return null;
       if (routeCache.has(key)) return routeCache.get(key);
@@ -223,9 +230,9 @@
     const panel = document.createElement('section');
     panel.className = 'campus-route';
     const title = document.createElement('strong');
-    title.textContent = place.id === campus.id ? 'BNTU 主楼 · 路线起点' : '从 BNTU 主楼出发';
+    title.textContent = place === campusPlace ? '路线起点' : '从 ' + activeSchool.code + ' 出发';
     panel.append(title);
-    if (place.id === campus.id) return panel;
+    if (place === campusPlace) return panel;
 
     const metrics = document.createElement('p');
     metrics.className = 'route-metrics';
@@ -243,7 +250,7 @@
     modes.setAttribute('aria-label', '出行方式');
     const links = document.createElement('div');
     links.className = 'route-links';
-    const directions = externalLink('从 BNTU 导航 ↗', 'https://www.google.com/maps/dir/');
+    const directions = externalLink('从 ' + activeSchool.code + ' 导航 ↗', 'https://www.google.com/maps/dir/');
     links.append(directions, externalLink('路线数据：FOSSGIS', 'https://routing.openstreetmap.de/about.html'));
     let selected = 0;
     for (const [mode, travel] of Object.entries(travelModes)) {
@@ -290,7 +297,9 @@
     }
     popup.append(routePreview(place, point, () => marker.isPopupOpen()));
     const actions = document.createElement('div');
-    actions.append(button('看详情', () => openNote(place.note)));
+    if (place === campusPlace && place !== bntu) {
+      actions.append(externalLink('学校导航 ↗','https://www.google.com/maps/dir/?api=1&destination='+point.coordinates.join(',')));
+    } else actions.append(button('看详情', () => openNote(place.note)));
     if (point.source) actions.append(externalLink('点位来源 ↗', point.source));
     popup.append(actions);
     return popup;
@@ -303,14 +312,14 @@
     firstMarkerByPlaceId.clear();
     for (const place of visiblePlaces()) {
       for (const point of place.points) {
-        const isCampus = place.id === campus.id;
+        const isCampus = place === campusPlace;
         const type = markerType(place);
         const title = point.label || place.title;
         const icon = L.divIcon({
           className: isCampus ? 'map-pin map-pin-campus' : 'map-pin map-type-' + type,
-          html: isCampus ? 'BNTU' : markerSymbol(type),
-          iconSize: isCampus ? [60, 31] : [27, 27],
-          iconAnchor: isCampus ? [30, 35] : [13, 13],
+          html: isCampus ? activeSchool.code : markerSymbol(type),
+          iconSize: isCampus ? [70, 31] : [27, 27],
+          iconAnchor: isCampus ? [35, 35] : [13, 13],
           popupAnchor: [0, isCampus ? -34 : -13]
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
@@ -322,6 +331,15 @@
   }
 
   document.addEventListener('minsk-show-map-place', event => {
+    if (event.detail === bntu.id && campusPlace !== bntu) {
+      showMap();
+      if(map) {
+        map.setView(bntu.points[0].coordinates,16);
+        L.popup().setLatLng(bntu.points[0].coordinates).setContent(bntu.title).openOn(map);
+        mapElement.scrollIntoView({block:'center'});
+      }
+      return;
+    }
     const place = places.find(entry => entry.id === event.detail);
     if (!place?.points.length) return;
     if(onlyOpen.checked&&!matchesOpen(place.id,localMinutes(new Date()))){onlyOpen.checked=false;onlyOpen.onchange()}
@@ -347,7 +365,30 @@
     else fitPlaces();
   }
 
-  document.querySelector('#map-campus').addEventListener('click', () => {
+  const centerButton = document.querySelector('#map-campus');
+  const schoolChoice = document.querySelector('#school-choice');
+  for (const school of schools) {
+    schoolChoice.add(new Option(school.code+' · '+school.name,school.code));
+  }
+  function updateSchoolLabel() {
+    centerButton.textContent = activeSchool.code+' 居中';
+    centerButton.title = '以'+activeSchool.name+'为中心';
+    schoolChoice.value = activeSchool.code;
+  }
+  updateSchoolLabel();
+  schoolChoice.parentElement.hidden = schools.length < 2;
+  schoolChoice.onchange = () => {
+    const school = schools.find(s => s.code === schoolChoice.value);
+    if (!school) return;
+    activeSchool = school;
+    try { localStorage.setItem('mlSchool',school.code); } catch {}
+    campusPlace = places[0] = originPlace(school);
+    updateSchoolLabel();
+    render();
+    if (map) { map.closePopup(); renderMap(); } else showMap();
+    showCampus();
+  };
+  centerButton.addEventListener('click', () => {
     showMap();
     showCampus();
   });

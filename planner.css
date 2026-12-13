@@ -146,3 +146,15 @@ html:has(#full-map[open]) { overflow:hidden; }
 #full-map .leaflet-bottom { bottom:env(safe-area-inset-bottom); }
 #full-map .map-popup button { border:1px solid var(--rule); background:var(--paper); color:var(--accent); padding:6px 9px; border-radius:5px; }
 #full-map .route-modes button[aria-pressed=true] { background:var(--wash); border-color:var(--accent); }
+.school-switch:not([hidden]) {
+  position:relative;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--rule);border-radius:8px;min-height:40px;padding:5px 9px;
+  font:600 .79rem/1.4 system-ui;color:var(--accent);background:var(--wash)
+}
+.school-switch select {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.school-switch:focus-within {outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){
+  #map-panel .map-toolbar{display:grid;grid-template-columns:1.28fr 1fr 1.19fr 1fr;gap:4px}
+  #map-panel .map-toolbar>*{padding:4px 0;font-size:clamp(11px,3.25vw,13px);white-space:nowrap}
+}
+@media(max-width:350px){#map-panel .map-toolbar{grid-template-columns:1fr 1fr}}

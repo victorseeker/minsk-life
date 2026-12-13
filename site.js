@@ -1,6 +1,12 @@
 const placeCategories = ['景点公园','游乐体验','购物','亚洲食品','咖啡与烘焙','中餐厅','餐厅','酒吧与夜店','运动体验','演出博物馆','按摩与放松','聚会娱乐','理发','生活服务'];
 const notes = window.minskNotes;
 const mapData = window.minskMapPlaces;
+const schools = [{code:'BNTU',name:'白俄罗斯国立技术大学'},...(window.minskCampuses||[])];
+let activeSchool = schools[0];
+try {
+  const saved = localStorage.getItem('mlSchool');
+  activeSchool = schools.find(s => s.code === saved) || schools[0];
+} catch {}
 const notesByTitle = new Map([...notes, mapData.campus.note].map(note => [note.title, note]));
 const placesByTitle = new Map(mapData.entries.map(place => [place.title, place]));
 const notesByPlaceId = new Map(mapData.entries.map(place => [place.id, notesByTitle.get(place.title)]));
@@ -418,17 +424,19 @@ function makeCard(note,index) {
   drawStatus(card.querySelector('.business'),place?.id||'',localMinutes(new Date()));
   card.querySelector('.card').dataset.id=place.id;
   metrics(card.querySelector('.metrics'),note,place.id);
-  const { walkFromCampus, taxiFromCampus, taxiNearby } = place ?? {};
+  const { taxiNearby } = place;
+  const [walkFromCampus,taxiFromCampus] = activeSchool.times
+    ? activeSchool.times[place.id] || [] : [place.walkFromCampus,place.taxiFromCampus];
   const travel = card.querySelector('.card-travel');
   const walk = travel.querySelector('.card-walk');
   const taxi = travel.querySelector('.card-taxi');
   travel.hidden = !walkFromCampus && !taxiFromCampus;
   walk.hidden = !walkFromCampus;
   taxi.hidden = !taxiFromCampus;
-  if (walkFromCampus) walk.textContent = '从 BNTU 步行约 ' + formatTravelTime(walkFromCampus);
+  if (walkFromCampus) walk.textContent = '从 ' + activeSchool.code + ' 步行约 ' + formatTravelTime(walkFromCampus);
   if (taxiFromCampus) {
     const label = taxiNearby ? '打车到附近约 ' : '打车约 ';
-    taxi.textContent = (walkFromCampus ? '' : '从 BNTU ') + label + formatTravelTime(taxiFromCampus);
+    taxi.textContent = (walkFromCampus ? '' : '从 ' + activeSchool.code + ' ') + label + formatTravelTime(taxiFromCampus);
     if (taxiNearby) taxi.title = '按附近可通车道路估算，不含等车和下车后的步行时间';
   }
   if (!walk.hidden) addIcon(walk, 'walk');
