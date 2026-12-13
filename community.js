@@ -142,12 +142,14 @@ function chatControls(row,item,side){
 function render(item){
  const row=document.createElement('article');
  row.entry=item;
+ row.id=(chat?'message-':'report-')+item.id;
  let stack=row;
  if(chat){
   const mine=token?item.isAdmin===1:!!(item.registered&&!item.isAdmin&&memberName&&item.nickname===memberName);
   row.classList.toggle('mine',mine);
   const avatar=add(row,'span',Array.from(item.nickname||'?')[0].toUpperCase());
   avatar.className='chat-avatar';avatar.setAttribute('aria-hidden','true');
+  MLProfiles.avatar(avatar,item.avatar);
   stack=add(row,'section','');stack.className='chat-stack';
  }
  const head=add(stack,'header','');
@@ -238,6 +240,7 @@ async function load(more=false){
    cursor=data.items.at(-1)?.id||0;
    $('#more').hidden=!data.more;
   }
+  document.dispatchEvent(new Event('ml-loaded'));
   if(notice.dataset.offline){notice.textContent='';delete notice.dataset.offline}
  }catch(e){
   if(!list.childElementCount)list.textContent='暂时无法加载';
@@ -245,6 +248,25 @@ async function load(more=false){
  }
 }
 if(list){
+ let target='';
+ async function revealNotice(){
+  const hash=location.hash.slice(1);
+  if(!/^(message|report)-[0-9]+$/.test(hash)||hash===target||!list.childElementCount)return;
+  target=hash;
+  const id=Number(hash.split('-')[1]);
+  while(!document.getElementById(hash)){
+   const edge=chat?chat.querySelector('article')?.entry.id:cursor;
+   if(!edge||edge<id||(chat?older:$('#more')).hidden)break;
+   if(chat)await previous();else await load(true);
+   if((chat?chat.querySelector('article')?.entry.id:cursor)===edge)break;
+  }
+  const row=document.getElementById(hash);
+  if(row){row.scrollIntoView({block:'center'});row.classList.add('notified');setTimeout(()=>row.classList.remove('notified'),2400)}
+  else notice.textContent='这条内容已不在列表中';
+ }
+ document.addEventListener('notice-target',()=>{target='';revealNotice()});
+ window.addEventListener('hashchange',revealNotice);
+ document.addEventListener('ml-loaded',revealNotice);
  if(chat){
 
   if('showPopover' in chat)chat.addEventListener('scroll',()=>chat.querySelector('.bubble-menu:popover-open')?.hidePopover());
@@ -362,17 +384,42 @@ const commentForm=$('#comment-form');
 if(commentForm){
  const area=$('#comments'), feed=$('#comment-list'), msg=$('#comment-status');
  const more=$('#more-comments'), note=$('#note-detail'), jump=$('#see-comments');
- const submit=commentForm.querySelector('button');
+ const submit=commentForm.querySelector('[type=submit]');
+ const picker=$('#comment-photo'),preview=$('#comment-preview');
+ let photo='',upload=0;
+ function resetPhoto(){
+  ++upload;photo='';picker.value='';preview.hidden=true;preview.querySelector('img').removeAttribute('src');
+ }
+ commentForm.addEventListener('reset',resetPhoto);
+ preview.querySelector('button').onclick=resetPhoto;
+ picker.onchange=async()=>{
+  const file=picker.files[0];if(!file)return;
+  resetPhoto();
+  const version=upload;
+  submit.disabled=true;msg.textContent='正在处理图片…';
+  try{
+   const result=await MLProfiles.compress(file);
+   if(version!==upload)return;
+   photo=result;preview.hidden=false;preview.querySelector('img').src='data:image/jpeg;base64,'+photo;
+   msg.textContent='';
+  }catch(e){if(version===upload)msg.textContent=explain(e)}
+  finally{if(version===upload)submit.disabled=false}
+ };
  let place='', before=0, generation=0;
  const url=()=>'/comments?place='+encodeURIComponent(place);
  jump.onclick=()=>{area.scrollIntoView({block:'start'});commentForm.elements.message.focus({preventScroll:true})};
  function commentRow(item){
   const row=document.createElement('article');
   const header=add(row,'header','');
-  add(header,'strong',item.nickname+(item.registered?'':' · 游客'));
+  MLProfiles.avatar(add(header,'strong',item.nickname+(item.registered?'':' · 游客')),item.avatar);
   if(item.stars)add(header,'b','★'.repeat(item.stars));
   add(header,'time',new Date(item.created).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',dateStyle:'short',timeStyle:'short'})+' · 明斯克');
   add(row,'p',item.message);
+  if(item.photo){
+   const link=add(row,'a','');link.target='_blank';link.rel='noopener';
+   link.href=api+'/comment-photo?id='+item.id;
+   const img=add(link,'img','');img.alt='查看评论配图';img.loading='lazy';img.src=link.href;
+  }
   if(token){
    const remove=add(row,'button','删除评论');
    remove.type='button';
@@ -427,6 +474,7 @@ if(commentForm){
   if(submit.disabled||!place)return;
   const body=Object.fromEntries(new FormData(commentForm));
   body.stars=Number(body.stars)||null;
+  if(photo)body.picture=photo;
   if(!body.message.trim()){msg.textContent='请填写评论';return}
   const version=++generation;
   submit.disabled=true;
@@ -446,6 +494,7 @@ if(commentForm){
   }
  };
  document.addEventListener('place-open',openComments);
+ document.addEventListener('profile-change',()=>{if(note.open&&place)readComments()});
  document.addEventListener('ml-session',()=>{if(note.open&&place)readComments()});
  note.addEventListener('close',()=>{generation++;place=''});
  if(note.open)openComments();
@@ -467,6 +516,7 @@ async function showAdmin(){
  document.dispatchEvent(new Event('identity'));
  await load();
 }
+document.addEventListener('profile-change',()=>{chatRole=null;if(chat)load()});
 window.ML={loginOwner,logoutOwner,request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
 async function start(){
  // Move an existing tab session only after the server confirms it.

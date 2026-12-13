@@ -94,6 +94,7 @@ function account(){
  d.onclose=()=>d.remove();
  let register=false,renaming=false;
  const rename=d.querySelector('.rename-btn');
+ const photo=ML.name?MLProfiles.settings(d,title):null;
  rename.onclick=()=>{
   renaming=true;
   form.reset();
@@ -102,6 +103,7 @@ function account(){
  };
  const refresh=()=>{
   error.textContent='';
+  if(photo)photo.hidden=renaming;
   rename.hidden=!ML.name||renaming;
   form.elements.name.placeholder=renaming?'新用户名':'用户名';
   form.elements.password.placeholder=renaming?'当前密码':'密码';
@@ -159,6 +161,7 @@ function account(){
 }
 all('.account-btn,.auth-gate').forEach(el=>el.onclick=account);
 document.addEventListener('identity',identity);
+document.addEventListener('profile-change',()=>{if($('#listings'))readBoard()});
 const sig=$('#suggest-form');
 if(sig)sig.onsubmit=async e=>{
  e.preventDefault();
@@ -180,7 +183,7 @@ async function readBoard(append=false){
    const row=add(feed,'article','');
    const meta=add(row,'header','');
    add(meta,'span',section);
-   add(meta,'strong',item.nickname);
+   MLProfiles.avatar(add(meta,'strong',item.nickname),item.avatar);
    add(meta,'time',new Date(item.created).toLocaleDateString('zh-CN',{month:'numeric',day:'numeric',year:'numeric'}));
    add(row,'h3',item.title);
    add(row,'div',item.details);
@@ -498,6 +501,7 @@ function openDashboard(){
   try{await ML.logoutOwner()}catch{}
  };
  panel.showModal();
+ MLProfiles.settings(panel,panel.querySelector('header'));
  trafficPanel(panel);
  updates();
  const f=$('#pin-form');

@@ -1717,9 +1717,9 @@ window.minskNotes = [
   },
   {
     "category": "游乐体验",
-    "title": "高尔基公园摩天轮",
-    "summary": "从园内售票亭买项目票，再按入口类型排队。原帖以摩天轮为例，附有售票亭和指示牌照片。",
-    "place": "高尔基公园",
+    "title": "高尔基中央儿童公园摩天轮",
+    "summary": "在市中心沿河散步，坐一圈摩天轮，从高处看公园树冠和斯维斯洛奇河。",
+    "place": "ул. Фрунзе, 2",
     "tip": "开放项目随季节和天气调整。",
     "originalTitle": "Minsk📍高尔基公园购买指南🎡 4.5卢",
     "image": "./media/place-7.webp",
@@ -1768,8 +1768,8 @@ window.minskNotes = [
   {
     "category": "游乐体验",
     "title": "The Cat Museum 猫咪博物馆",
-    "summary": "在粉色建筑三层，原帖介绍与猫互动和画画的空间，也提醒尊重猫咪的距离感。",
-    "place": "Internatsionalnaya 街 23 号",
+    "summary": "国际街上的互动小馆，可以观察猫咪、画画，适合和朋友安排一段室内行程。",
+    "place": "ул. Интернациональная, 23",
     "tip": "开放时间和学生票以店方为准。",
     "originalTitle": "明斯克 116 猫咖🐱🐱",
     "image": "./media/place-32.webp",
@@ -1821,8 +1821,8 @@ window.minskNotes = [
   },
   {
     "category": "演出博物馆",
-    "title": "卫国战争国家博物馆",
-    "summary": "以照片和历史叙事为主的参观笔记，提到馆内展览、顶层和学生票。作者的参观用时约一至两小时。",
+    "title": "白俄罗斯卫国战争历史博物馆",
+    "summary": "胜利公园旁的历史博物馆，以档案、实物和大型场景讲述白俄罗斯的二战历史。",
     "place": "Pieramozhcaw Avenue, 8",
     "tip": "学生优惠和开放时段请以馆方为准。",
     "originalTitle": "明斯克｜卫国战争博物馆",
@@ -1875,8 +1875,8 @@ window.minskNotes = [
   },
   {
     "category": "酒吧与夜店",
-    "title": "Bardot XXI 高空酒吧",
-    "summary": "在明斯克希尔顿酒店 21 层，主打落地窗视野和鸡尾酒。作者建议想坐窗边先预约。",
+    "title": "BAR:DOT XXI 高空酒吧",
+    "summary": "希尔顿逸林酒店 21 层的酒吧餐厅，靠窗可以看河岸和老城从黄昏到入夜的景色。",
     "place": "Bardot XXI · DoubleTree by Hilton",
     "tip": "菜单、价格和现场活动以店方为准。",
     "originalTitle": "🍹白俄探店｜明斯克希尔顿21楼高空酒吧🍸",
@@ -1886,6 +1886,10 @@ window.minskNotes = [
     "address": "DoubleTree by Hilton Minsk 21 层，просп. Победителей, 9",
     "destination": "BAR:DOT XX1 DoubleTree by Hilton Minsk",
     "sources": [
+      [
+        "希尔顿 · 餐厅介绍",
+        "https://www.hilton.com/ru/hotels/msqdtdi-doubletree-minsk/dining/"
+      ],
       [
         "餐厅官网及菜单",
         "https://bardot.by/"
@@ -1930,12 +1934,12 @@ window.minskNotes = [
   {
     "category": "购物",
     "title": "Outleto 折扣商场",
-    "summary": "作者逛了服饰折扣店和商场里的手拉手超市，原帖配图有实拍商品和价签。地址来自作者在评论区的回复。",
+    "summary": "茹科夫大街上的折扣购物中心，服装、鞋履和家用品可以一次逛完。",
     "place": "Zhukava Avenue, 44",
     "tip": "折扣和库存会变化。",
     "originalTitle": "震惊！发现白俄版奥特莱斯？？！",
     "image": "./media/place-26.webp",
-    "activities": "可逛服装、鞋和生活用品，想买特定款式可先查店铺楼层。作者拍到的商品和价签只反映当次购物。",
+    "activities": "先查品牌所在楼层，热门尺码不一定齐全。结账前核对折后价格和退换条件。",
     "price": "进商场无需门票，商品按当日价签和店铺活动计价。",
     "address": "ТЦ Outleto，просп. Жукова, 44，明斯克",
     "destination": "Outleto проспект Жукова 44 Минск",
@@ -1973,14 +1977,14 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "阳光谷滑雪与秋日滑草",
-    "summary": "同一片城区坡地，冬季是市区练滑雪的去处，秋季也有滑草体验记录。",
-    "place": "Karzhaniewskaga Street, 45",
+    "title": "Солнечная долина 阳光谷滑雪中心",
+    "summary": "市区里的滑雪场，初学者可以从教学坡开始，适合留出半天练习。",
+    "place": "Солнечная долина, ул. Корженевского, 45",
     "tip": "雪道开放情况和租赁要求出发前确认。",
     "originalTitle": "明斯克滑雪｜市区内初学者的天堂⛷",
     "image": "./media/place-8.webp",
-    "activities": "初学者可以从教学坡开始，现场确认雪具尺码、雪票和储物柜是否分开收费。另一个收藏记录同一片场地的秋日滑草，雪季与无雪季的项目要分别确认。",
-    "price": "Yandex 访客记录 2026 年 2 月两小时雪具、雪票和储物合计 67 BYN。现价及滑草票未核实。",
+    "activities": "先到租赁处确认雪具尺码，再按计划练习的时长选雪票。雪具、储物和教练费用要分别确认。",
+    "price": "2026 年 2 月有访客两小时雪具、雪票和储物合计花费 67 BYN，仅作预算参考。",
     "address": "Солнечная долина，ул. Корженевского, 45，明斯克",
     "destination": "Солнечная долина Корженевского 45 Минск",
     "sources": [
@@ -2022,9 +2026,9 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "森林越野 ATV · Katay.by",
-    "summary": "朋友结伴的林地越野体验，雨后泥泞是原帖的主要印象。建议先向场地确认预约、装备和证件要求。",
-    "place": "Горная вуліца, 7",
+    "title": "Katay.by 林地越野车体验中心",
+    "summary": "从 Горная 街的集合点出发，按车型和时长选择林地越野路线。",
+    "place": "Горная ул., 7",
     "tip": "",
     "originalTitle": "明斯克周末游玩| 山地越野ATV🏎",
     "image": "./media/place-4.webp",
@@ -2061,8 +2065,8 @@ window.minskNotes = [
   {
     "category": "景点公园",
     "title": "明斯克动物园",
-    "summary": "原帖记下了在动物园逛展区、看海豚表演和体验投喂的周末路线。",
-    "place": "明斯克动物园",
+    "summary": "动物园里既有户外展区，也有水族和爬行动物展馆。恐龙园、海豚表演可按兴趣另行安排。",
+    "place": "ул. Ташкентская, 40",
     "tip": "演出、展区开放情况和互动规则以园方为准。",
     "originalTitle": "周末明斯克好去处",
     "image": "./media/note-5.webp",
@@ -2114,20 +2118,20 @@ window.minskNotes = [
   },
   {
     "category": "按摩与放松",
-    "title": "Misuli 中式按摩馆",
-    "summary": "原帖探访了一家提供推拿和精油按摩的沙龙，提到有双人房，入口和二楼路线见原帖地图。",
-    "place": "Misuli",
-    "tip": "到店前可核实项目和预约情况。",
+    "title": "Misuli 按摩馆",
+    "summary": "捷尔任斯基大街 24 号二层的按摩沙龙。两人同行可以先问能否同时预约。",
+    "place": "просп. Дзержинского, 24, 2 этаж",
+    "tip": "到店后上二楼，按 Misuli 招牌找店。",
     "originalTitle": "明斯克｜终于找到华人中式按摩馆✨",
     "image": "./media/place-6.webp",
-    "activities": "原帖记录了推拿、精油按摩和双人房。两个人同行时，可先向店家确认可否同一时段安排及实际服务时长。",
+    "activities": "预约时说明想做的部位和时长。想安排推拿、精油按摩或双人房，先向店里确认当天能提供哪些项目。",
     "price": "未查到店方公开价目。",
-    "address": "明斯克 Misuli。独立目录有同名条目，到店前请对照原帖路线确认入口。",
-    "destination": "Misuli Минск",
+    "address": "明斯克，просп. Дзержинского, 24, 2 этаж",
+    "destination": "Misuli, просп. Дзержинского, 24, 2 этаж, Минск, Беларусь",
     "sources": [
       [
-        "明斯克商家目录",
-        "https://by.spravbiz.ru/minsk/company-misuli/"
+        "Yandex · 楼内商家及楼层",
+        "https://yandex.by/maps/157/minsk/house/Zk4YcwZnSUIAQFtpfXR5eX5rZg%3D%3D/inside/"
       ]
     ],
     "yandex": "",
@@ -2148,25 +2152,29 @@ window.minskNotes = [
         "source": "https://www.xiaohongshu.com/explore/6a91210b0000000026036a21"
       }
     ],
-    "russianAddress": "Misuli, Минск",
+    "russianAddress": "просп. Дзержинского, 24, 2 этаж, Минск",
     "localNameOnly": true
   },
   {
     "category": "演出博物馆",
-    "title": "到大剧院看《胡桃夹子》",
-    "summary": "圣诞芭蕾的观演笔记。原帖分享线下购票、节目册和存衣室望远镜租借，并提醒热门节日场提前看票。",
+    "title": "白俄罗斯国家大剧院（Большой театр Беларуси）",
+    "summary": "在巴黎公社广场看歌剧和芭蕾。冬季想看《胡桃夹子》，建议提前查看节日场次和选座图。",
     "place": "площадь Парижской Коммуны, 1",
     "tip": "剧目和场次以剧院排期为准。",
     "originalTitle": "𝐌𝐢𝐧𝐬𝐤｜梦中的圣诞芭蕾🩰终于看到了！",
     "image": "./media/note-9.webp",
-    "activities": "在白俄罗斯大剧院看芭蕾。热门节日场先核对日期和座区，想买节目册或租望远镜可在入场时向工作人员询问。",
+    "activities": "先在剧院节目单里按日期挑选歌剧或芭蕾，再对照座区票价选座。演出前可以到剧院前的广场散步，预留入场和寄存外套的时间。",
     "price": "按场次和座区计价，购票页查看当场余票。",
     "address": "пл. Парижской Коммуны, 1，明斯克",
     "destination": "Bolshoi Theatre of Belarus Minsk",
     "sources": [
       [
-        "《胡桃夹子》演出与选座",
-        "https://hubl.by/minsk/teatr/schelkunchik-1"
+        "剧院与演出场地",
+        "https://yandex.by/maps/org/velykyi_teatr_bilorusi/1090167548/"
+      ],
+      [
+        "剧院介绍",
+        "https://hellominsk.by/attraction/bolshoi-theatre"
       ]
     ],
     "yandex": "https://yandex.by/maps/org/velykyi_teatr_bilorusi/1090167548/",
@@ -2195,45 +2203,50 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "森林骑马初体验",
-    "summary": "预约后由工作人员分配马匹、提供头盔，带队在林间慢走。原帖记录的是零基础入门体验。",
-    "place": "明斯克周边马场",
-    "tip": "场地与预约方式见原帖。",
-    "originalTitle": "Minsk｜骑马体验",
-    "image": "./media/place-10.webp",
-    "activities": "原帖是林地领骑体验，可向马场预约适合初学者的慢步路线，提前确认头盔、领骑和路线时长是否包含在内。",
-    "price": "原帖当次 50 BYN/人。未核实原场地现价。",
-    "address": "原帖未公开可确认的马场名称或门牌。",
-    "destination": "",
+    "title": "Мустанг 马术俱乐部（Раубичи）",
+    "summary": "在明斯克东北郊的松林里骑马。第一次骑马可预约林间慢行，想系统学习也有室内训练场。",
+    "place": "д. Раубичи, Минский район",
+    "tip": "预约电话 +375 29 130 22 22。提前说明骑乘经验，确认时长、头盔和集合时间。返程叫车建议提前安排。",
+    "originalTitle": "",
+    "image": "./media/guide-active-3.webp",
+    "activities": "初次到访可以预约「Прогулка на лошадях по лесу」。工作人员先讲解骑乘要领，再进入林间路线。想练习骑姿和控马，可以另外询问室内马术课。",
+    "price": "俱乐部官网列林间骑行 50 BYN / 人，双人合计 100 BYN。带摄影的套餐另计。",
+    "address": "明斯克区 Раубичи 村，Конный клуб «Мустанг»，导航定位至俱乐部。",
+    "destination": "54.043694,27.778601",
     "sources": [
       [
-        "白俄罗斯马场与骑行路线参考",
-        "https://bestbelarus.by/info/blog/konnye-kluby-belarusi-progulki-na-loshadyakh-shou-master-klassy-i-ekskursii/"
+        "Мустанг 官网 · 价格、位置与图片",
+        "https://mustang-club.by/"
       ]
     ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
-    ],
+    "yandex": "https://yandex.by/maps/?pt=27.778601,54.043694&z=17",
+    "originals": [],
     "gallery": [
       {
-        "image": "./media/gallery/20-note-10-0.webp",
-        "description": "林间骑行的雪地路段",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
+        "image": "./media/guide-active-5.webp",
+        "description": "户外马术训练场",
+        "credit": "Конный клуб Мустанг",
+        "source": "https://mustang-club.by/"
       },
       {
-        "image": "./media/gallery/20-note-10-3.webp",
-        "description": "马场的马匹与围栏",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/69b7d178000000001a024776"
+        "image": "./media/guide-active-4.webp",
+        "description": "冬季骑乘",
+        "credit": "Конный клуб Мустанг",
+        "source": "https://mustang-club.by/"
       }
+    ],
+    "russianAddress": "Конный клуб Мустанг, д. Раубичи, Острошицко-Городокский сельсовет, Минский район",
+    "phones": [
+      [
+        "电话预约",
+        "+375291302222"
+      ]
     ]
   },
   {
     "category": "演出博物馆",
     "title": "斯大林防线历史博物馆",
-    "summary": "原帖探访明斯克附近的历史展区，介绍旧址、露天陈列和历史纪念活动。",
+    "summary": "洛沙内一带的露天历史博物馆，参观路线经过历史遗址和户外展区。",
     "place": "斯大林防线博物馆",
     "tip": "仅整理博物馆参观内容。",
     "originalTitle": "🇧🇾军事迷必打卡！沉浸式体验二战防线+空降",
@@ -2275,60 +2288,43 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "Nemiga 滑冰场",
-    "summary": "市中心的 F1katok 冰场。原帖介绍按场次入场、租冰鞋和储物流程，也提到学生时段。",
-    "place": "Pieramozhcaw Avenue, 4А/1",
-    "tip": "建议先核对当日场次与租鞋证件。",
-    "originalTitle": "明斯克滑冰｜红丝带对面冰场滑冰⛸️附攻略",
-    "image": "./media/place-13.webp",
-    "activities": "在体育宫旁滑冰，可以按场次入场和租鞋。到达后先看场中是否安排整冰，有学生证可以问晚场优惠。",
-    "price": "当地旅游平台列 45 分钟成人场次平日 10 BYN、周末与假日 12 BYN，冰鞋 8 BYN/小时。学生优惠请询问冰场。",
-    "address": "просп. Победителей, 4А/1，体育宫旁，明斯克",
-    "destination": "F1katok Nemiga Pobediteley 4A Minsk",
+    "title": "明斯克州冰上运动宫（Ледовый дворец спорта）",
+    "summary": "普里季茨基街的室内冰场，公众滑冰多安排在晚间或周末，按场次入场。",
+    "place": "ул. Притыцкого, 27",
+    "tip": "售票处营业时间和可上冰时间不同。先确认当天场次和租鞋尺码。",
+    "originalTitle": "",
+    "image": "./media/guide-active-ice.webp",
+    "activities": "查看本周「Массовое катание」公众滑冰时间表。第一次上冰可以先选 45 分钟场，想多练一会儿也有更长的场次。",
+    "price": "2026–27 雪季参考成人票为 45 分钟 7 BYN、60 分钟 9 BYN、75 分钟 11 BYN。租冰鞋另计。",
+    "address": "明斯克，ул. Притыцкого, 27",
+    "destination": "53.90751,27.486462",
     "sources": [
       [
-        "场地目录",
-        "https://katok-by.relax.by/"
+        "Best Belarus · 冰场照片与介绍",
+        "https://bestbelarus.by/services/all/ledovyy-katok-ledovyy-dvorets-sporta/"
       ],
       [
-        "当地旅游平台冰场信息",
-        "https://bestbelarus.by/events/news/katok-na-nemige-u-dvortsa-sporta-otkrylsya-tseny-i-vremya-raboty/"
+        "2026–27 滑冰票价",
+        "https://bestbelarus.by/info/blog/katki-minska-2026-2027-vse-mesta-dlya-kataniya-na-konkakh-raspisanie-i-stoimost/"
       ]
     ],
-    "yandex": "",
-    "originals": [
-      "https://www.xiaohongshu.com/explore/6939c9f6000000001e01000c"
-    ],
-    "gallery": [
-      {
-        "image": "./media/gallery/23-commons-0.webp",
-        "description": "Nemiga 体育宫和前方广场",
-        "credit": "摄影：No machine-readable author provided. Mikkalai assumed (based on copyright claims).",
-        "source": "https://commons.wikimedia.org/wiki/File:Minsk_palace_of_sports_02.jpg",
-        "license": "Public domain",
-        "licenseUrl": ""
-      },
-      {
-        "image": "./media/gallery/23-note-alt13-2.webp",
-        "description": "Nemiga 冰场内的冰面与灯光",
-        "credit": "小红书原帖照片",
-        "source": "https://www.xiaohongshu.com/explore/6939c9f6000000001e01000c"
-      }
-    ],
-    "russianAddress": "просп. Победителей, 4А/1, Минск"
+    "yandex": "https://yandex.by/maps/?pt=27.486462,53.90751&z=17",
+    "originals": [],
+    "gallery": [],
+    "russianAddress": "ул. Притыцкого, 27, Минск"
   },
   {
     "category": "运动体验",
-    "title": "Falcon Club 壁球与休闲",
-    "summary": "原帖以四人体验壁球为例，介绍场地和球拍租赁，也记录了俱乐部的泳池、桑拿和其他项目。",
-    "place": "Falcon Club",
-    "tip": "不同项目是否包含在套餐内，以俱乐部说明为准。",
+    "title": "Falcon Club 网球与壁球学院",
+    "summary": "可以按小时约场，和朋友打壁球或网球。第一次来可先预约教练。",
+    "place": "просп. Победителей, 20",
+    "tip": "导航搜索 Falcon Club Tennis & Squash Academy，避免走到演出场馆入口。",
     "originalTitle": "明斯克高性价比放松超详细攻略（附价格）",
     "image": "./media/place-14.webp",
-    "activities": "可以订壁球场，球、球拍和教练一般分别询价。俱乐部另有网球，原帖提到的泳池与桑拿属于不同项目。",
-    "price": "原帖记录工作日部分时段场地 60 BYN/小时、球拍 10 BYN/把、球 5 BYN/个。当前以场馆报价为准。",
-    "address": "Falcon Club Tennis & Squash Academy，胜利者大街，明斯克",
-    "destination": "Falcon Club Tennis Squash Academy Minsk",
+    "activities": "两个人可以合订一片壁球场。预约时说明人数和是否自带球拍，想上课则另约教练。",
+    "price": "按球场和时段计价，球拍、球及教练费用请另行确认。",
+    "address": "明斯克，просп. Победителей, 20",
+    "destination": "Falcon Club Tennis & Squash Academy, просп. Победителей, 20, Минск, Беларусь",
     "sources": [
       [
         "体育旅游场馆目录",
@@ -2359,12 +2355,12 @@ window.minskNotes = [
         "https://yandex.by/maps/org/falcon_club_tennis_squash_academy/228076433296/gallery/"
       ]
     ],
-    "russianAddress": "Falcon Club Tennis & Squash Academy, просп. Победителей, Минск"
+    "russianAddress": "просп. Победителей, 20, Минск"
   },
   {
     "category": "运动体验",
-    "title": "西里奇雪场半日游",
-    "summary": "作者从明斯克包车去 Silichi，记录了雪具租赁、缆车和雪场日落。",
+    "title": "Силичи 西里奇滑雪中心",
+    "summary": "洛戈伊斯克附近的滑雪中心，适合安排半天或一天滑雪，现场可租雪具。",
     "place": "Силичи · 洛戈伊斯克附近",
     "tip": "租赁证件和雪道开放情况以雪场公告为准。",
     "originalTitle": "白俄明斯克西里奇雪场滑雪⛷️",
@@ -2497,24 +2493,24 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "SKYKART 卡丁车",
-    "summary": "在 Nemiga 一带的停车楼四层。原帖记录到场登记、短时场次及赛后计时排名。",
-    "place": "SKYKART · 217 地铁站附近",
-    "tip": "营业时间及天气影响以场馆为准。",
+    "title": "SKYKART 室内卡丁车场",
+    "summary": "Galleria Minsk 商场停车楼四层的室内赛道，单场 10 分钟，可以和朋友比较圈速。",
+    "place": "просп. Победителей, 9, паркинг, 4 этаж",
+    "tip": "从停车楼前往四层。基础车型要求身高至少 150 厘米。",
     "originalTitle": "明斯克室内赛车",
     "image": "./media/note-17.webp",
     "activities": "室内赛道可以按短场次体验；结束后可看圈速和排名。预约时先问车辆种类和参加者的年龄、身高限制。",
-    "price": "赛道目录列平日 25 BYN、周末和节假日 30 BYN，原帖当次 10 分钟 25 BYN。以赛道当日报价为准。",
-    "address": "SKYKART，Nemiga 一带停车楼四层，明斯克",
-    "destination": "SKYKART Minsk Nemiga",
+    "price": "官网列基础车型每场 10 分钟 30 BYN，工作日和周末同价。",
+    "address": "明斯克，просп. Победителей, 9, паркинг, 4 этаж",
+    "destination": "SKYKART, просп. Победителей, 9, паркинг, 4 этаж, Минск, Беларусь",
     "sources": [
       [
-        "场馆价目",
-        "https://skykart.by/%D0%A6%D0%B5%D0%BD%D1%8B/"
+        "赛道官网与票价",
+        "https://www.skykart.by/"
       ],
       [
-        "赛道目录",
-        "https://www.kart-map.com/en/circuits/skykart"
+        "停车楼与楼层",
+        "https://www.skykart.by/Контакты/"
       ]
     ],
     "yandex": "",
@@ -2527,7 +2523,7 @@ window.minskNotes = [
         "https://yandex.by/maps/org/skykart/9371083330/gallery/"
       ]
     ],
-    "russianAddress": "SKYKART, Немига, Минск",
+    "russianAddress": "просп. Победителей, 9, паркинг, 4 этаж, Минск",
     "localNameOnly": true
   },
   {
@@ -2694,7 +2690,7 @@ window.minskNotes = [
     "category": "酒吧与夜店",
     "title": "Lollipop 成人演出俱乐部（18+）",
     "summary": "米亚斯尼科瓦街 25 号五层的夜间演出场地。",
-    "place": "ул. Мясникова, 25，5 层",
+    "place": "ул. Мясникова, 25",
     "tip": "",
     "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
     "image": "./media/nightlife-lollipop.webp",
@@ -2726,7 +2722,7 @@ window.minskNotes = [
     "category": "酒吧与夜店",
     "title": "Zodiac Bar 星座酒吧",
     "summary": "Zybitskaya 街 6 号的鸡尾酒吧，有吧台、舞池和 DJ 活动。",
-    "place": "ул. Зыбицкая, 6，1 层 21 号",
+    "place": "ул. Зыбицкая, 6",
     "tip": "",
     "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
     "image": "./media/nightlife-zodiac.webp",
@@ -2766,7 +2762,7 @@ window.minskNotes = [
     "category": "酒吧与夜店",
     "title": "Bla Bla Bar 酒吧",
     "summary": "Zybitskaya 街 2 号的酒吧，有鸡尾酒、餐点和夜间节目。",
-    "place": "ул. Зыбицкая, 2，1 层",
+    "place": "ул. Зыбицкая, 2",
     "tip": "",
     "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
     "image": "./media/nightlife-bla-bla.webp",
@@ -2796,23 +2792,27 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "市区皮划艇看傍晚水景",
-    "summary": "这篇记录了教练带队、分段划行的体验，路线到 Minsk Marriott 一带。原帖附集合信息和预约图。",
-    "place": "проспект Победителей, 114",
-    "tip": "水上活动场次和线路随天气和运营方安排。",
+    "title": "Veslo.by 斯维斯洛奇河皮划艇",
+    "summary": "从德罗兹德水库附近出发，跟随教练沿斯维斯洛奇河划行，适合暖季的傍晚。",
+    "place": "водохранилище Дрозды · Ржавец",
+    "tip": "这是季节性预约路线，出发前请核实当季是否开团及天气取消规则。",
     "originalTitle": "终于来玩皮划艇啦！🚣‍♀️",
     "image": "./media/place-20.webp",
-    "activities": "原帖是教练带队路线，在胜利者大街一带集合，顺水划到 Marriott 酒店附近。预约时确认是否有接驳及风雨取消规则。",
-    "price": "原帖当次 35 BYN/人。没有核实同一运营方的现价。",
-    "address": "原帖集合点 просп. Победителей, 114，明斯克。请向当期运营方确认。",
-    "destination": "проспект Победителей 114 Минск",
+    "activities": "报名后按通知到岸边集合，先听教练讲解，再穿好救生衣、领取船桨和防水袋，随队下水。带上水、替换衣物和方便活动的鞋。",
+    "price": "按季节和报名人数向 Veslo.by 询价，预约前确认装备和返程接驳是否包含。",
+    "address": "明斯克胜利者大街 Ржавец 公交站附近，德罗兹德水库一侧。地图指向集合区域，具体下水点由领队确认。",
+    "destination": "остановка Ржавец, просп. Победителей, Минск",
     "sources": [
       [
-        "明斯克中央区户外租赁参考",
-        "https://minsk-centralnyj-rajon.navinar.by/p/prokat.html"
+        "Veslo.by · 路线与集合说明",
+        "https://daroo.by/minsk/splav-na-baydarkah"
+      ],
+      [
+        "Ржавец 公交站",
+        "https://yandex.by/maps/157/minsk/stops/stop__10046341/"
       ]
     ],
-    "yandex": "",
+    "yandex": "https://yandex.by/maps/157/minsk/stops/stop__10046341/",
     "originals": [
       "https://www.xiaohongshu.com/explore/686efd550000000012020498"
     ],
@@ -2830,20 +2830,20 @@ window.minskNotes = [
         "source": "https://www.xiaohongshu.com/explore/686efd550000000012020498"
       }
     ],
-    "russianAddress": "просп. Победителей, 114, Минск"
+    "russianAddress": "остановка Ржавец, просп. Победителей, Минск"
   },
   {
     "category": "演出博物馆",
-    "title": "白俄罗斯国家马戏团",
-    "summary": "在独立大街看一场马戏。把两篇收藏里的购票、选座和观演经验放在一起。",
-    "place": "Белгосцирк · 独立大道 32",
+    "title": "白俄罗斯国家马戏团（Белгосцирк）",
+    "summary": "独立大道上的圆顶剧场，节目按演出季轮换，适合周末和朋友一起看场演出。",
+    "place": "просп. Независимости, 32",
     "tip": "演出节目和票价随场次变动。",
     "originalTitle": "明斯克—皇家马戏团🎪非常推荐👍",
     "image": "./media/place-21.webp",
-    "activities": "两篇收藏分别记了观演和购票。先按节目选场次和座区，网售结束后还可向售票处查询当场余座。官网提示线上售票在开演前 4 小时结束。",
+    "activities": "先看当前演出阵容和时长，再按座区选票。临近开场时如果网上已停止售票，可以向现场售票处询问余座。",
     "price": "按节目及座位报价。2026 年一档已结束的节目曾为 25–150 BYN，当前请看官网排期。",
-    "address": "官方场馆资料列 просп. Независимости, 32，明斯克",
-    "destination": "Belarusian State Circus Minsk",
+    "address": "明斯克，просп. Независимости, 32",
+    "destination": "Белгосцирк, просп. Независимости, 32, Минск, Беларусь",
     "sources": [
       [
         "马戏团官网与购票",
@@ -2889,23 +2889,27 @@ window.minskNotes = [
   },
   {
     "category": "演出博物馆",
-    "title": "当代白俄罗斯国家博物馆",
-    "summary": "原帖提到馆内有国际外交礼物等展品，参观涉及登记、证件查验和馆方陪同。",
-    "place": "卡尔·马克思街 38 号附近",
-    "tip": "请先确认当前接待与预约规则。",
+    "title": "白俄罗斯现代国家历史博物馆",
+    "summary": "通过外交礼品、历史文件和国家机构相关展品了解当代白俄罗斯。",
+    "place": "ул. Кирова, 43",
+    "tip": "导航采用 Yandex 标注的基洛夫街 43 号，预约后请以馆方指定入口为准。",
     "originalTitle": "误闯天家之探秘白俄罗斯非常庄严的博物馆…",
     "image": "./media/note-24.webp",
-    "activities": "展品与现代国家机构、外交礼品和公共生活有关。原帖参观时由工作人员带领，前往前先确认接待、证件和预约要求。",
-    "price": "原帖学生票历史价 8 BYN，当前馆方票价未确认。",
-    "address": "外部目录标为 ул. К. Маркса, 38。原帖写 Кирова, 43，实际访客入口请向馆方确认。",
-    "destination": "Музей современной белорусской государственности Минск",
+    "activities": "参观重点是现代国家发展、外交往来和公共生活。计划到访前请先联系馆方，确认能否个人参观、讲解语言和证件要求。",
+    "price": "学生票及讲解费用请在预约时向馆方确认。",
+    "address": "明斯克，ул. Кирова, 43",
+    "destination": "ул. Кирова, 43, Минск, Беларусь",
     "sources": [
+      [
+        "Yandex · 访客位置",
+        "https://yandex.com/maps/org/muzey_sovremennoy_belorusskoy_gosudarstvennosti/1203482669/"
+      ],
       [
         "明斯克场馆目录",
         "https://minsk-city.by/companies/muz-belor-gosudarstv"
       ]
     ],
-    "yandex": "",
+    "yandex": "https://yandex.com/maps/org/muzey_sovremennoy_belorusskoy_gosudarstvennosti/1203482669/",
     "originals": [
       "https://www.xiaohongshu.com/explore/69089af60000000007039279"
     ],
@@ -2915,19 +2919,19 @@ window.minskNotes = [
         "https://histmuseum.relax.by/"
       ]
     ],
-    "russianAddress": "Музей современной белорусской государственности, Минск",
+    "russianAddress": "ул. Кирова, 43, Минск",
     "localNameOnly": true
   },
   {
     "category": "运动体验",
-    "title": "迪纳摩室内攀岩",
-    "summary": "体验笔记介绍新手如何和教练一起上手，费用曾包含鞋、镁粉和保护装备。",
-    "place": "Kirava Street, 8к4",
+    "title": "Динамо 室内攀岩馆",
+    "summary": "基洛夫街的室内攀岩馆，第一次可以预约教练带练，熟悉基本动作后再挑路线。",
+    "place": "спорткомплекс «Динамо», ул. Кирова, 8к4",
     "tip": "可以先确认课程语言及装备是否另收费。",
     "originalTitle": "明斯克攀岩🧗初体验💗",
     "image": "./media/place-25.webp",
     "activities": "第一次可以约教练，先在适合新手的岩壁练习，然后试更高路线。预约时确认课程语言和装备是否包含。",
-    "price": "原帖当次 52.50 BYN，包括鞋、镁粉、保护装备和教练。未查到同套餐现价。",
+    "price": "单次入场、入门课和装备租赁报价不同，预约时可按人数询问含教练及装备的总价。",
     "address": "спорткомплекс «Динамо»，ул. Кирова, 8к4，明斯克",
     "destination": "Скалодром Динамо Кирова 8к4 Минск",
     "sources": [
@@ -2959,7 +2963,7 @@ window.minskNotes = [
   {
     "category": "运动体验",
     "title": "Bowling Haus 保龄球",
-    "summary": "位于商场地下一层，原帖附入口、鞋租赁和球道体验，适合几位朋友分摊球道。",
+    "summary": "Корона 商场地下一层的保龄球馆。按球道计时，几位朋友可以轮流上场。",
     "place": "Bowling Haus · 121/122 地铁站之间",
     "tip": "团体订位与优惠建议到店前核查。",
     "originalTitle": "白俄罗斯明斯克平价保龄球",
@@ -2992,10 +2996,10 @@ window.minskNotes = [
   },
   {
     "category": "演出博物馆",
-    "title": "航空技术博物馆",
-    "summary": "作者找到位于城郊的新馆址，记录了户外飞机陈列、纪念馆及入口附近的加加林餐厅。",
-    "place": "Lipkawskaja Street, 12А",
-    "tip": "原帖称公共交通不能直达，建议先确认路线。",
+    "title": "明斯克航空技术博物馆",
+    "summary": "利普科夫斯卡娅街的航空展馆，可以近距离看不同机型和户外飞机陈列。",
+    "place": "ул. Липковская, 12А",
+    "tip": "场馆在市区东侧，出发前先核对展区开放时间和返程交通。",
     "originalTitle": "重生之我在白俄开苏27！航空博物馆攻略在此",
     "image": "./media/place-31.webp",
     "activities": "可以看城郊户外飞机陈列和室内展品。部分区域受季节和场馆安排影响，想参观特定飞机或展室先问馆方。",
@@ -3034,13 +3038,13 @@ window.minskNotes = [
   },
   {
     "category": "景点公园",
-    "title": "明斯克海的极光记录",
-    "summary": "一次寒潮中拍到极光的个人记录，照片展现了湖畔夜空颜色的变化。",
+    "title": "明斯克海（扎斯拉夫尔水库）",
+    "summary": "明斯克西北的大片水域，适合去公共沙滩、沿岸散步，或在傍晚看日落。",
     "place": "明斯克海",
-    "tip": "极光罕见且受天气影响。观景请留在安全区域。",
+    "tip": "水库岸线很长，地图只标示大致区域。叫车前先选好具体沙滩和返程上车点。",
     "originalTitle": "北极光在明斯克海| Minsk Northern lights",
     "image": "./media/note-33.webp",
-    "activities": "明斯克海是扎斯拉夫尔水库。日常可以沿岸散步、看日落或去公开沙滩，原帖拍到极光属于罕见天气条件下的记录。",
+    "activities": "可以挑一段开放的湖岸步道慢慢走，也可以带上野餐垫，留出时间看傍晚的天色。夏季有不同的沙滩和休闲设施可选。",
     "price": "公共岸线散步一般不收门票，停车、租赁和度假设施各自计价。",
     "address": "Заславское водохранилище，明斯克西北。导航指向水库区域。",
     "destination": "Заславское водохранилище Минское море Беларусь",
@@ -3088,9 +3092,9 @@ window.minskNotes = [
   },
   {
     "category": "运动体验",
-    "title": "奥林匹克泳池和桑拿",
-    "summary": "原帖介绍了 50 米泳池、桑拿及学生时段，位置靠近地铁 119 站。",
-    "place": "Surganava Street, 2А",
+    "title": "Олимпийский 奥林匹克体育中心游泳馆",
+    "summary": "苏尔加诺夫街的游泳馆，适合按场次练习游泳，部分项目可搭配桑拿。",
+    "place": "ул. Сурганова, 2А",
     "tip": "优惠的时段、计时和场馆规则可能变化。",
     "originalTitle": "明斯克|12卢布解锁50米泳池+桑拿🏊",
     "image": "./media/place-35.webp",
@@ -3136,8 +3140,8 @@ window.minskNotes = [
   },
   {
     "category": "游乐体验",
-    "title": "Lebyazhiy 水上乐园",
-    "summary": "原帖图解入口、手环和寄存柜，介绍室内与室外滑道，并建议为游玩留出半天。",
+    "title": "Лебяжий 水上乐园",
+    "summary": "胜利者大街上的大型水上乐园，有室内滑道、漂流河和造浪池，天气不好也能玩。",
     "place": "Lebyazhiy Aquapark",
     "tip": "室外设施的开放依季节和天气而定。",
     "originalTitle": "白俄明斯克水上乐园 Lebyazhiy🥽🩱🌊",
@@ -3171,8 +3175,8 @@ window.minskNotes = [
   {
     "category": "游乐体验",
     "title": "Legendarium 奇幻互动博物馆",
-    "summary": "原帖篇幅很短，提到二楼的魔法主题角色互动和场馆装修，附了参观照片。",
-    "place": "Легендарий · 国际街 3 号",
+    "summary": "国际街上的沉浸式展馆，以传说生物、场景布置和角色互动串起参观路线。",
+    "place": "Легендарий, ул. Интернациональная, 3",
     "tip": "节目和角色互动随场次变化。",
     "originalTitle": "明斯克小众的博物馆",
     "image": "./media/note-40.webp",

@@ -133,7 +133,7 @@
       if(panel.open){ panel.close(); return; }
       placeholder.style.height = mapElement.offsetHeight + 'px';
       home.insertBefore(placeholder,mapElement);
-      panel.append(mapElement);
+      panel.append(legend,mapElement);
       expand.textContent='退出全屏';
       panel.showModal();
       map.invalidateSize({animate:false});
@@ -146,7 +146,7 @@
     control.onAdd=()=>expand;
     control.addTo(map);
     panel.addEventListener('close',()=>{
-      placeholder.replaceWith(mapElement);
+      placeholder.replaceWith(legend,mapElement);
       expand.textContent='全屏';
       map.invalidateSize({animate:false});
       expand.focus({preventScroll:true});

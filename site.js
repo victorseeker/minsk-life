@@ -43,7 +43,9 @@ function placeLink(placeId, base = location.href) {
   const url = new URL(base);
   url.search = '';
   url.hash = '';
-  url.searchParams.set('place', placeId);
+  url.pathname='/';
+  if(placeId==='bntu'||placeId.startsWith('rec-'))url.searchParams.set('place',placeId);
+  else url.pathname='/place-'+placeId+'.html';
   return url;
 }
 
@@ -216,13 +218,19 @@ viewer.addEventListener('close', () => {
 });
 detail.addEventListener('close', () => { if (viewer.open) viewer.close(); });
 
+function currentPlace(){
+ return location.pathname.match(/\/place-([a-z0-9-]+)\.html$/)?.[1]||new URLSearchParams(location.search).get('place');
+}
 function openNote(note) {
   const place = placesByTitle.get(note.title);
-  const url = new URL(location.href);
-  if (place && url.searchParams.get('place') !== place.id) {
-    url.searchParams.set('place', place.id);
-    history.pushState({ minskNote: place.id }, '', url);
+  if(place && currentPlace()!==place.id){
+    const replace=detail.open;
+    const state=replace&&!history.state?.minskNote?{}:{minskNote:place.id};
+    history[replace?'replaceState':'pushState'](state,'',placeLink(place.id));
   }
+  document.title=note.title+' · Minsk Life';
+  document.querySelector('link[rel=canonical]')?.setAttribute('href',placeLink(place.id).href);
+  document.getElementById('static-place')?.remove();
   detail.dataset.placeId = place?.id ?? '';
   metrics(detail.querySelector('.metrics'),note,detail.dataset.placeId);
   copyButton.hidden = !place;
@@ -432,7 +440,8 @@ function makeCard(note,index) {
   const photoCountText = button.querySelector('.card-photo-count');
   photoCountText.hidden = !photoLabel;
   photoCountText.textContent = ' · ' + photoLabel;
-  button.addEventListener('click', () => openNote(note));
+  button.href=placeLink(place.id);
+  button.addEventListener('click', e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();openNote(note)}});
   return card;
 }
 
@@ -457,6 +466,7 @@ function render() {
   coverLoader?.disconnect();
   cards.replaceChildren(...shown.map(makeCard));
   count.textContent = results.length + ' 个地点';
+  document.getElementById('surprise').disabled=!results.length;
   empty.hidden = results.length !== 0;
   empty.textContent=onlyOpen.checked?'暂无符合条件的营业中地点，可关闭筛选查看时间待核实的地点。':'没有匹配结果，试试标题里的关键词。';
 }
@@ -489,7 +499,12 @@ query.addEventListener('input', render);
 render();
 
 function openNoteFromUrl() {
-  const placeId = new URL(location.href).searchParams.get('place');
+  let placeId = currentPlace();
+  const replacement = new Map([['horse-riding','mustang-raubichi'],['nemiga-ice','ice-palace']]).get(placeId);
+  if (replacement) {
+    placeId = replacement;
+    history.replaceState(null, '', placeLink(placeId));
+  }
   const note = notesByPlaceId.get(placeId);
   if (note) openNote(note);
   else {
@@ -502,7 +517,9 @@ window.addEventListener('popstate', openNoteFromUrl);
 detail.addEventListener('close', () => {
   if (detail.open) return;
   const url = new URL(location.href);
-  const placeId = url.searchParams.get('place');
+  const placeId = currentPlace();
+  document.title='Minsk Life';
+  document.querySelector('link[rel=canonical]')?.setAttribute('href','https://victorr.cv/');
   if (!placeId) {
     revealPendingMapPlace();
     return;
@@ -511,7 +528,7 @@ detail.addEventListener('close', () => {
     history.back();
     return;
   }
-  url.searchParams.delete('place');
+  url.pathname='/';url.searchParams.delete('place');
   history.replaceState(history.state, '', url);
   revealPendingMapPlace();
 });

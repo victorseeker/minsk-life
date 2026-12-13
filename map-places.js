@@ -722,7 +722,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "ferris-wheel",
-      "title": "高尔基公园摩天轮",
+      "title": "高尔基中央儿童公园摩天轮",
       "points": [
         {
           "coordinates": [
@@ -753,7 +753,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "war-museum",
-      "title": "卫国战争国家博物馆",
+      "title": "白俄罗斯卫国战争历史博物馆",
       "points": [
         {
           "coordinates": [
@@ -769,7 +769,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "bardot",
-      "title": "Bardot XXI 高空酒吧",
+      "title": "BAR:DOT XXI 高空酒吧",
       "points": [
         {
           "coordinates": [
@@ -799,7 +799,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "sunny-valley",
-      "title": "阳光谷滑雪与秋日滑草",
+      "title": "Солнечная долина 阳光谷滑雪中心",
       "points": [
         {
           "coordinates": [
@@ -815,7 +815,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "katay",
-      "title": "森林越野 ATV · Katay.by",
+      "title": "Katay.by 林地越野车体验中心",
       "points": [
         {
           "coordinates": [
@@ -845,7 +845,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "misuli",
-      "title": "Misuli 中式按摩馆",
+      "title": "Misuli 按摩馆",
       "points": [
         {
           "coordinates": [
@@ -862,7 +862,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "bolshoi",
-      "title": "到大剧院看《胡桃夹子》",
+      "title": "白俄罗斯国家大剧院（Большой театр Беларуси）",
       "points": [
         {
           "coordinates": [
@@ -876,9 +876,19 @@ window.minskMapPlaces = {
       "taxiFromCampus": 337
     },
     {
-      "id": "horse-riding",
-      "title": "森林骑马初体验",
-      "points": []
+      "id": "mustang-raubichi",
+      "title": "Мустанг 马术俱乐部（Раубичи）",
+      "points": [
+        {
+          "coordinates": [
+            54.043694,
+            27.778601
+          ],
+          "source": "https://mustang-club.by/"
+        }
+      ],
+      "walkFromCampus": 17963,
+      "taxiFromCampus": 1628
     },
     {
       "id": "stalin-line",
@@ -896,23 +906,23 @@ window.minskMapPlaces = {
       "taxiFromCampus": 2059
     },
     {
-      "id": "nemiga-ice",
-      "title": "Nemiga 滑冰场",
+      "id": "ice-palace",
+      "title": "明斯克州冰上运动宫（Ледовый дворец спорта）",
       "points": [
         {
           "coordinates": [
-            53.910557,
-            27.551572
+            53.90751,
+            27.486462
           ],
-          "source": "https://yandex.com/maps/org/1370199110/"
+          "source": "https://yandex.com/maps/157/minsk/house/Zk4Ycg9mTUMFQFtpfXVxdnljbQ%3D%3D/"
         }
       ],
-      "walkFromCampus": 3177,
-      "taxiFromCampus": 524
+      "walkFromCampus": 6708,
+      "taxiFromCampus": 778
     },
     {
       "id": "falcon",
-      "title": "Falcon Club 壁球与休闲",
+      "title": "Falcon Club 网球与壁球学院",
       "points": [
         {
           "coordinates": [
@@ -927,7 +937,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "silichy",
-      "title": "西里奇雪场半日游",
+      "title": "Силичи 西里奇滑雪中心",
       "points": [
         {
           "coordinates": [
@@ -973,7 +983,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "skykart",
-      "title": "SKYKART 卡丁车",
+      "title": "SKYKART 室内卡丁车场",
       "points": [
         {
           "coordinates": [
@@ -1094,7 +1104,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "kayak",
-      "title": "市区皮划艇看傍晚水景",
+      "title": "Veslo.by 斯维斯洛奇河皮划艇",
       "points": [
         {
           "coordinates": [
@@ -1110,7 +1120,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "circus",
-      "title": "白俄罗斯国家马戏团",
+      "title": "白俄罗斯国家马戏团（Белгосцирк）",
       "points": [
         {
           "coordinates": [
@@ -1125,7 +1135,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "statehood-museum",
-      "title": "当代白俄罗斯国家博物馆",
+      "title": "白俄罗斯现代国家历史博物馆",
       "points": [
         {
           "coordinates": [
@@ -1142,7 +1152,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "dinamo",
-      "title": "迪纳摩室内攀岩",
+      "title": "Динамо 室内攀岩馆",
       "points": [
         {
           "coordinates": [
@@ -1172,7 +1182,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "aviation-museum",
-      "title": "航空技术博物馆",
+      "title": "明斯克航空技术博物馆",
       "points": [
         {
           "coordinates": [
@@ -1187,7 +1197,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "minsk-sea",
-      "title": "明斯克海的极光记录",
+      "title": "明斯克海（扎斯拉夫尔水库）",
       "points": [
         {
           "coordinates": [
@@ -1202,7 +1212,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "olympic-pool",
-      "title": "奥林匹克泳池和桑拿",
+      "title": "Олимпийский 奥林匹克体育中心游泳馆",
       "points": [
         {
           "coordinates": [
@@ -1217,7 +1227,7 @@ window.minskMapPlaces = {
     },
     {
       "id": "aquapark",
-      "title": "Lebyazhiy 水上乐园",
+      "title": "Лебяжий 水上乐园",
       "points": [
         {
           "coordinates": [
