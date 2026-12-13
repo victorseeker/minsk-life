@@ -46,9 +46,10 @@
    const dist=meters>=1000?(meters/1000).toFixed(1)+' 公里':Math.max(10,Math.round(meters/10)*10)+' 米';
    add(metro,'p','从地铁站步行约 '+dist+' · '+formatTravelTime(duration)+(meters>2500?'，建议换乘公交或打车':''));
    const nav=add(metro,'a','地铁站到这里 ↗');
-   nav.href='https://www.google.com/maps/dir/?'+new URLSearchParams({api:1,origin:coords.join(','),destination:dest.join(','),travelmode:'walking'});
+   const route='https://yandex.by/maps/?mode=routes&rtext=';
+   nav.href=route+coords.join(',')+'~'+dest.join(',')+'&rtt=pd';
    const transit=add(metro,'a','公共交通导航 ↗');
-   transit.href='https://www.google.com/maps/dir/?api=1&destination='+dest.join(',')+'&travelmode=transit';
+   transit.href=route+'~'+dest.join(',')+'&rtt=mt';
    for(const link of [nav,transit]){link.target='_blank';link.rel='noopener'}
    const credit=add(metro,'small','站点至地点的步行估算 · ');
    credit.append(externalLink('OSRM','https://routing.openstreetmap.de/'), ' · ', externalLink('© OpenStreetMap','https://www.openstreetmap.org/copyright'));
