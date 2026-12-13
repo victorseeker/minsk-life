@@ -57,4 +57,4 @@ dialog button[aria-label="关闭"]:focus{outline:none;box-shadow:none}
 #map-panel .map-popup .route-metrics{margin-block:4px}
 #map-panel .leaflet-popup-content-wrapper{max-height:calc(max(40dvh,310px) - 28px);overflow:auto;overscroll-behavior:contain}
 @media(max-width:700px){#map-panel #places-map{min-height:310px}}
-#places-map:has(.map-popup) .leaflet-control-container{position:relative;z-index:500}
+@media(max-width:700px){#places-map:has(.map-popup) :is(.leaflet-control-zoom,.map-expand){visibility:hidden}}
