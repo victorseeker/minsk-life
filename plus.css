@@ -47,3 +47,8 @@
 @media(max-width:418px){.directory-tools{display:grid!important;grid-template-columns:auto 1fr auto auto;align-items:center}.directory-tools .search{grid-column:1/-1}.directory-tools .count{font-size:11px;white-space:nowrap}.directory-tools .open-switch{font-size:12px}.directory-tools #ranking-button,.directory-tools #surprise{font-size:12px;padding:8px 5px}}
 @media(max-width:355px){.directory-tools{grid-template-columns:1fr 1fr}.directory-tools .count{justify-self:end}}
 #metro small{display:block;color:var(--muted);font-size:11px;margin-top:5px}#metro small a{font-weight:400;margin-right:0;padding:0;color:inherit}
+
+dialog button[aria-label="关闭"]{border-radius:50%;-webkit-tap-highlight-color:transparent}
+dialog button[aria-label="关闭"]:focus{outline:none;box-shadow:none}
+.keyboard-nav dialog button[aria-label="关闭"]:focus-visible{outline:2px solid var(--muted);outline-offset:1px}
+.ml-modal form button[aria-label="关闭"]{display:grid;place-items:center;width:36px;height:36px;margin:-4px -6px 0 0;padding:0;line-height:1}
