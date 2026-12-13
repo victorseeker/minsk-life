@@ -32,7 +32,7 @@ async function request(path,body){
  const headers={};
  const sentOwner=token;
  if(path==='/admin') headers.Authorization='Bearer '+token;
- else if(body&&path!=='/login'&&path!=='/signin'&&path!=='/register'){
+ else if((body||path.startsWith('/comments?'))&&path!=='/login'&&path!=='/signin'&&path!=='/register'){
   const key=token||localStorage.getItem('mlUser');
   if(key)headers['X-Member']=key;
  }
@@ -155,6 +155,7 @@ function render(item){
  const head=add(stack,'header','');
  if(chat){
   const author=add(head,'strong',item.nickname+(item.registered?'':' · 游客'));
+  if(item.school)add(author,'span',item.school).className='school-tag';
   if(item.isAdmin===1)add(author,'span','管理员').className='chat-admin-badge';
  }
  else add(head,'b',item.resolved?'已处理':'待处理').className=item.resolved?'done':'';
@@ -408,17 +409,52 @@ if(commentForm){
  let place='', before=0, generation=0;
  const url=()=>'/comments?place='+encodeURIComponent(place);
  jump.onclick=()=>{area.scrollIntoView({block:'start'});commentForm.elements.message.focus({preventScroll:true})};
+ let replying=null;
+ const replyBar=document.createElement('div');
+ replyBar.className='reply-note';
+ const quote=add(replyBar,'span',''),cancel=add(replyBar,'button','取消回复');
+ cancel.type='button';
+ commentForm.prepend(replyBar);
+ function setReply(item){
+  replying=item;
+  replyBar.hidden=!item;
+  quote.textContent=item?'回复 '+item.nickname+' · '+item.message.slice(0,38):'';
+  const stars=commentForm.querySelector('fieldset');
+  stars.disabled=stars.hidden=!!item;
+  submit.textContent=item?'发布回复':'发布评论';
+ }
+ cancel.onclick=()=>setReply(null);
+ commentForm.addEventListener('reset',()=>setReply(null));
  function commentRow(item){
   const row=document.createElement('article');
   const header=add(row,'header','');
   MLProfiles.avatar(add(header,'strong',item.nickname+(item.registered?'':' · 游客')),item.avatar);
   if(item.stars)add(header,'b','★'.repeat(item.stars));
   add(header,'time',new Date(item.created).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',dateStyle:'short',timeStyle:'short'})+' · 明斯克');
+  row.id='comment-'+item.id;
+  if(item.parentName)add(row,'blockquote',item.parentName+' · '+item.parentText);
   add(row,'p',item.message);
+  const tools=add(row,'div','');tools.className='review-actions';
+  const like=add(tools,'button',''),respond=add(tools,'button','回复');
+  function showLikes(state){
+   like.setAttribute('aria-pressed',String(!!state.liked));
+   like.textContent=(state.liked?'♥ 已赞':'♡ 赞')+(state.likes?' '+state.likes:'');
+  }
+  showLikes(item);
+  like.onclick=async()=>{
+   if(!ML.name)return $('.account-btn').click();
+   like.disabled=true;
+   try{showLikes(await request('/like',{id:item.id,liked:like.getAttribute('aria-pressed')!=='true'}))}
+   catch(e){msg.textContent=explain(e)}finally{like.disabled=false}
+  };
+  respond.onclick=()=>{
+   if(!ML.name)return $('.account-btn').click();
+   setReply(item);jump.onclick();
+  };
   if(item.photo){
    const link=add(row,'a','');link.target='_blank';link.rel='noopener';
    link.href=api+'/comment-photo?id='+item.id;
-   const img=add(link,'img','');img.alt='查看评论配图';img.loading='lazy';img.src=link.href;
+   const img=add(link,'img','');row.append(tools);img.alt='查看评论配图';img.loading='lazy';img.src=link.href;
   }
   if(token){
    const remove=add(row,'button','删除评论');
@@ -443,6 +479,10 @@ if(commentForm){
    if(!append)feed.replaceChildren();
    feed.append(...data.items.map(commentRow));
    before=data.items.at(-1)?.id||0;
+   if(location.hash.startsWith('#comment-')){
+    const target=document.getElementById(location.hash.slice(1));
+    if(target){target.scrollIntoView({block:'center'});target.classList.add('highlight-review')}
+   }
    more.hidden=!data.more;
    more.textContent='查看更多评论';
    msg.textContent=feed.childElementCount?'':'还没有评论，欢迎分享你的体验。';
@@ -473,6 +513,7 @@ if(commentForm){
   event.preventDefault();
   if(submit.disabled||!place)return;
   const body=Object.fromEntries(new FormData(commentForm));
+  if(replying)body.reply=replying.id;
   body.stars=Number(body.stars)||null;
   if(photo)body.picture=photo;
   if(!body.message.trim()){msg.textContent='请填写评论';return}
@@ -493,6 +534,7 @@ if(commentForm){
    if(version===generation){msg.textContent=explain(e);submit.disabled=more.disabled=false}
   }
  };
+ document.addEventListener('identity',()=>{if(note.open&&place)readComments()});
  document.addEventListener('place-open',openComments);
  document.addEventListener('profile-change',()=>{if(note.open&&place)readComments()});
  document.addEventListener('ml-session',()=>{if(note.open&&place)readComments()});

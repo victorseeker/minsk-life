@@ -5,6 +5,8 @@
   more:'M5 12h.1m6.9 0h.1m6.9 0h.1',
   copy:'M9 9h12v12H9ZM15 6V3H3v12h3',
   send:'M3 3 21 12 3 21l3-9Zm3 9h15',
+  help:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M9 9a3 3 0 1 1 5 2c-2 1-2 2-2 3m0 3h.01',
+  events:'M4 5h16v16H4ZM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4',
   market:'M3 7h18v14H3ZM8 10V6a4 4 0 0 1 8 0v4',
   rent:'M2 11 12 3l10 8M5 9v12h5v-7h4v7h5V9',
   rides:'M3 17v-6l3-6h12l3 6v6ZM3 11h18M6 14h1m10 0h1M5 17v3m14-3v3'
@@ -38,7 +40,7 @@
   });
  }
  window.socialUI={icon,button,confirmRemoval};
- document.querySelectorAll('#sections button').forEach((b,i)=>icon(b,['market','rent','rides'][i]));
+ document.querySelectorAll('#sections button').forEach((b,i)=>icon(b,['market','rent','rides','help','events'][i]));
  const send=document.querySelector('.chat-page .compose button');
  if(send)icon(send,'send');
  const forms=document.querySelectorAll('details[name="feedback"]');

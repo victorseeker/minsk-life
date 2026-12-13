@@ -2143,6 +2143,982 @@ window.minskMapPlaces = {
       ],
       "walkFromCampus": 3184,
       "taxiFromCampus": 590
+    },
+    {
+      "id": "city-1363332288",
+      "title": "Сезоны 四季中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.892002,
+            27.579032
+          ],
+          "source": "https://yandex.by/maps/org/sezony/1363332288/"
+        }
+      ],
+      "walkFromCampus": 3491,
+      "taxiFromCampus": 516,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-196270908955",
+      "title": "Маленькая кухня 小厨房",
+      "points": [
+        {
+          "coordinates": [
+            53.893385,
+            27.549968
+          ],
+          "source": "https://yandex.by/maps/org/malenkaya_kukhnya/196270908955/"
+        }
+      ],
+      "walkFromCampus": 3525,
+      "taxiFromCampus": 457,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-16618276728",
+      "title": "Сиань 西安餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.921385,
+            27.579535
+          ],
+          "source": "https://yandex.by/maps/org/sian/16618276728/"
+        }
+      ],
+      "walkFromCampus": 958,
+      "taxiFromCampus": 285,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-59647883498",
+      "title": "Zanjia 中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.912441,
+            27.601375
+          ],
+          "source": "https://yandex.by/maps/org/zanjia/59647883498/"
+        }
+      ],
+      "walkFromCampus": 971,
+      "taxiFromCampus": 218,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-122197599779",
+      "title": "Вэйсюань 中式快餐",
+      "points": [
+        {
+          "coordinates": [
+            53.884226,
+            27.541867
+          ],
+          "source": "https://yandex.by/maps/org/veysyuan_flesh_fud_kofe/122197599779/"
+        }
+      ],
+      "walkFromCampus": 4694,
+      "taxiFromCampus": 646,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-198288798667",
+      "title": "Юань юань юань 中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.907411,
+            27.576514
+          ],
+          "source": "https://yandex.by/maps/org/yuan_yuan_yuan/198288798667/"
+        }
+      ],
+      "walkFromCampus": 1674,
+      "taxiFromCampus": 269,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-183328310654",
+      "title": "Барашек, беги! 羊肉火锅",
+      "points": [
+        {
+          "coordinates": [
+            53.896829,
+            27.552416
+          ],
+          "source": "https://yandex.by/maps/org/barashek_begi_/183328310654/"
+        }
+      ],
+      "walkFromCampus": 3145,
+      "taxiFromCampus": 458,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-68963745249",
+      "title": "Тан Чао 唐朝中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.891754,
+            27.57214
+          ],
+          "source": "https://yandex.by/maps/org/tan_chao/68963745249/"
+        }
+      ],
+      "walkFromCampus": 3550,
+      "taxiFromCampus": 541,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-77686931142",
+      "title": "Бамбук 竹子中餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.906692,
+            27.541592
+          ],
+          "source": "https://yandex.by/maps/org/bambuk/77686931142/"
+        }
+      ],
+      "walkFromCampus": 3598,
+      "taxiFromCampus": 590,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-233529844300",
+      "title": "Личи 荔枝餐厅",
+      "points": [
+        {
+          "coordinates": [
+            53.905274,
+            27.552207
+          ],
+          "source": "https://yandex.by/maps/org/lichi/233529844300/"
+        }
+      ],
+      "walkFromCampus": 2914,
+      "taxiFromCampus": 451,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-4793879020",
+      "title": "旧维尔纽斯路 93 号食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.933757,
+            27.539318
+          ],
+          "source": "https://yandex.by/maps/org/stolovaya/4793879020/"
+        }
+      ],
+      "walkFromCampus": 3506,
+      "taxiFromCampus": 518,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-37761499811",
+      "title": "游击队大道 101 号食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.871148,
+            27.644125
+          ],
+          "source": "https://yandex.by/maps/org/yidalnia/37761499811/"
+        }
+      ],
+      "walkFromCampus": 5901,
+      "taxiFromCampus": 805,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-244430870938",
+      "title": "Поварёнок 小厨师食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.928227,
+            27.611105
+          ],
+          "source": "https://yandex.by/maps/org/povaryonok/244430870938/"
+        }
+      ],
+      "walkFromCampus": 1531,
+      "taxiFromCampus": 259,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-214118019243",
+      "title": "马克思街 22 号食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.898279,
+            27.558974
+          ],
+          "source": "https://yandex.by/maps/org/stolovaya/214118019243/"
+        }
+      ],
+      "walkFromCampus": 2878,
+      "taxiFromCampus": 518,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1379536494",
+      "title": "莫斯科街 17 号食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.886553,
+            27.538685
+          ],
+          "source": "https://yandex.by/maps/org/stolovaya/1379536494/"
+        }
+      ],
+      "walkFromCampus": 4405,
+      "taxiFromCampus": 602,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1156329034",
+      "title": "Папараць кветка 简餐",
+      "points": [
+        {
+          "coordinates": [
+            53.926731,
+            27.516932
+          ],
+          "source": "https://yandex.by/maps/org/paparats_kvetka/1156329034/"
+        }
+      ],
+      "walkFromCampus": 4929,
+      "taxiFromCampus": 643,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-30453066830",
+      "title": "Виток 午餐食堂",
+      "points": [
+        {
+          "coordinates": [
+            53.903426,
+            27.514621
+          ],
+          "source": "https://yandex.by/maps/org/vitok/30453066830/"
+        }
+      ],
+      "walkFromCampus": 5230,
+      "taxiFromCampus": 623,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-66908803633",
+      "title": "Блинная 俄式煎饼",
+      "points": [
+        {
+          "coordinates": [
+            53.926716,
+            27.517771
+          ],
+          "source": "https://yandex.by/maps/org/blinnaya/66908803633/"
+        }
+      ],
+      "walkFromCampus": 4832,
+      "taxiFromCampus": 665,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-46135804052",
+      "title": "Ешь-ка 自选简餐",
+      "points": [
+        {
+          "coordinates": [
+            53.867314,
+            27.508758
+          ],
+          "source": "https://yandex.by/maps/org/yesh_ka/46135804052/"
+        }
+      ],
+      "walkFromCampus": 7099,
+      "taxiFromCampus": 847,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-23536752975",
+      "title": "Doner Guro 烤肉卷",
+      "points": [
+        {
+          "coordinates": [
+            53.846108,
+            27.534315
+          ],
+          "source": "https://yandex.by/maps/org/doner_guro/23536752975/"
+        }
+      ],
+      "walkFromCampus": 8263,
+      "taxiFromCampus": 957,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-152489059262",
+      "title": "Lotus 珍珠奶茶",
+      "points": [
+        {
+          "coordinates": [
+            53.861948,
+            27.48053
+          ],
+          "source": "https://yandex.by/maps/org/lotus/152489059262/"
+        }
+      ],
+      "walkFromCampus": 8352,
+      "taxiFromCampus": 982,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-98429170928",
+      "title": "Met Tea 奶茶",
+      "points": [
+        {
+          "coordinates": [
+            53.9069,
+            27.573649
+          ],
+          "source": "https://yandex.by/maps/org/met_ti/98429170928/"
+        }
+      ],
+      "walkFromCampus": 1717,
+      "taxiFromCampus": 279,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-19244277749",
+      "title": "Odi 甜品店",
+      "points": [
+        {
+          "coordinates": [
+            53.897157,
+            27.552668
+          ],
+          "source": "https://yandex.by/maps/org/odi/19244277749/"
+        }
+      ],
+      "walkFromCampus": 3099,
+      "taxiFromCampus": 454,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-48172471585",
+      "title": "Goodies 甜品工坊",
+      "points": [
+        {
+          "coordinates": [
+            53.91576,
+            27.443707
+          ],
+          "source": "https://yandex.by/maps/org/poleznyye_deserty_goodies/48172471585/"
+        }
+      ],
+      "walkFromCampus": 9174,
+      "taxiFromCampus": 1031,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-28035892472",
+      "title": "Eclair Delicious 闪电泡芙",
+      "points": [
+        {
+          "coordinates": [
+            53.902266,
+            27.555712
+          ],
+          "source": "https://yandex.by/maps/org/eclair_delicious/28035892472/"
+        }
+      ],
+      "walkFromCampus": 2801,
+      "taxiFromCampus": 432,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-125274173776",
+      "title": "Napoleon.by 拿破仑蛋糕",
+      "points": [
+        {
+          "coordinates": [
+            53.84459,
+            27.474129
+          ],
+          "source": "https://yandex.by/maps/org/napoleon_by/125274173776/"
+        }
+      ],
+      "walkFromCampus": 9914,
+      "taxiFromCampus": 1259,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-242214325233",
+      "title": "Amour 早午餐与甜点",
+      "points": [
+        {
+          "coordinates": [
+            53.909655,
+            27.580486
+          ],
+          "source": "https://yandex.by/maps/org/moulin/242214325233/"
+        }
+      ],
+      "walkFromCampus": 1432,
+      "taxiFromCampus": 312,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-232831117486",
+      "title": "Pâte 甜品店",
+      "points": [
+        {
+          "coordinates": [
+            53.933469,
+            27.651283
+          ],
+          "source": "https://yandex.by/maps/org/p_te/232831117486/"
+        }
+      ],
+      "walkFromCampus": 3462,
+      "taxiFromCampus": 539,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-193504335549",
+      "title": "Roll N’ice 炒冰卷",
+      "points": [
+        {
+          "coordinates": [
+            53.862001,
+            27.480412
+          ],
+          "source": "https://yandex.by/maps/org/roll_n_ice/193504335549/"
+        }
+      ],
+      "walkFromCampus": 8395,
+      "taxiFromCampus": 982,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-88447608499",
+      "title": "Sashka Milka 甜品店",
+      "points": [
+        {
+          "coordinates": [
+            53.859302,
+            27.673531
+          ],
+          "source": "https://yandex.by/maps/org/sashka_milka/88447608499/"
+        }
+      ],
+      "walkFromCampus": 7929,
+      "taxiFromCampus": 1019,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-83718602419",
+      "title": "Кальварийская 亚洲食品店",
+      "points": [
+        {
+          "coordinates": [
+            53.906541,
+            27.529545
+          ],
+          "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
+        }
+      ],
+      "walkFromCampus": 4197,
+      "taxiFromCampus": 543,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-9565932467",
+      "title": "科马罗夫斯基市场 · 欧亚食品摊",
+      "points": [
+        {
+          "coordinates": [
+            53.920295,
+            27.577496
+          ],
+          "source": "https://yandex.by/maps/org/produkty_iz_yevropy_i_azii/9565932467/"
+        }
+      ],
+      "walkFromCampus": 1163,
+      "taxiFromCampus": 267,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-46162462287",
+      "title": "Puer Club 普洱茶馆",
+      "points": [
+        {
+          "coordinates": [
+            53.909918,
+            27.529876
+          ],
+          "source": "https://yandex.by/maps/org/puer_club/46162462287/"
+        }
+      ],
+      "walkFromCampus": 4097,
+      "taxiFromCampus": 537,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-199094083894",
+      "title": "Чайная Почта 茶叶店 · Левада",
+      "points": [
+        {
+          "coordinates": [
+            53.93605,
+            27.532108
+          ],
+          "source": "https://yandex.by/maps/org/chaynaya_pochta_levada/199094083894/"
+        }
+      ],
+      "walkFromCampus": 4083,
+      "taxiFromCampus": 643,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-202594683049",
+      "title": "Чаючай 茶叶店 · Замок",
+      "points": [
+        {
+          "coordinates": [
+            53.925854,
+            27.517738
+          ],
+          "source": "https://yandex.by/maps/org/chayuchay/202594683049/"
+        }
+      ],
+      "walkFromCampus": 4880,
+      "taxiFromCampus": 635,
+      "taxiNearby": true
+    },
+    {
+      "id": "city-69349673611",
+      "title": "Billia 台球俱乐部",
+      "points": [
+        {
+          "coordinates": [
+            53.921413,
+            27.437107
+          ],
+          "source": "https://yandex.by/maps/org/billia/69349673611/"
+        }
+      ],
+      "walkFromCampus": 9623,
+      "taxiFromCampus": 1126,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1032143805",
+      "title": "Классик 台球厅",
+      "points": [
+        {
+          "coordinates": [
+            53.917016,
+            27.594684
+          ],
+          "source": "https://yandex.by/maps/org/klassik/1032143805/"
+        }
+      ],
+      "walkFromCampus": 510,
+      "taxiFromCampus": 194,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-115560028548",
+      "title": "Топ 台球厅",
+      "points": [
+        {
+          "coordinates": [
+            53.904406,
+            27.457683
+          ],
+          "source": "https://yandex.by/maps/org/top/115560028548/"
+        }
+      ],
+      "walkFromCampus": 8243,
+      "taxiFromCampus": 910,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-174158942491",
+      "title": "Opera Lounge 卡拉 OK",
+      "points": [
+        {
+          "coordinates": [
+            53.914753,
+            27.569898
+          ],
+          "source": "https://yandex.by/maps/org/opera_lounge/174158942491/"
+        }
+      ],
+      "walkFromCampus": 1682,
+      "taxiFromCampus": 276,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-82432449642",
+      "title": "Radio Killers 卡拉 OK",
+      "points": [
+        {
+          "coordinates": [
+            53.917163,
+            27.532905
+          ],
+          "source": "https://yandex.by/maps/org/radio_killers/82432449642/"
+        }
+      ],
+      "walkFromCampus": 3775,
+      "taxiFromCampus": 504,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-87457195472",
+      "title": "Main 理发店",
+      "points": [
+        {
+          "coordinates": [
+            53.907347,
+            27.47485
+          ],
+          "source": "https://yandex.by/maps/org/main/87457195472/"
+        }
+      ],
+      "walkFromCampus": 7204,
+      "taxiFromCampus": 848,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-156858577810",
+      "title": "Black Barrel 男士理发",
+      "points": [
+        {
+          "coordinates": [
+            53.927377,
+            27.68319
+          ],
+          "source": "https://yandex.by/maps/org/black_barrel/156858577810/"
+        }
+      ],
+      "walkFromCampus": 5451,
+      "taxiFromCampus": 793,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-214630505750",
+      "title": "True Hair Studio 发型工作室",
+      "points": [
+        {
+          "coordinates": [
+            53.861393,
+            27.549144
+          ],
+          "source": "https://yandex.by/maps/org/true_hair_studio/214630505750/"
+        }
+      ],
+      "walkFromCampus": 6871,
+      "taxiFromCampus": 886,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-215669901909",
+      "title": "Gents 男士理发",
+      "points": [
+        {
+          "coordinates": [
+            53.883236,
+            27.568737
+          ],
+          "source": "https://yandex.by/maps/org/gents/215669901909/"
+        }
+      ],
+      "walkFromCampus": 4558,
+      "taxiFromCampus": 645,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-142486932907",
+      "title": "Retro Art 男士理发",
+      "points": [
+        {
+          "coordinates": [
+            53.906463,
+            27.430384
+          ],
+          "source": "https://yandex.by/maps/org/retro_art_men_s_salon/142486932907/"
+        }
+      ],
+      "walkFromCampus": 9544,
+      "taxiFromCampus": 1134,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1212612455",
+      "title": "5 Элемент 家电数码店",
+      "points": [
+        {
+          "coordinates": [
+            53.930563,
+            27.635133
+          ],
+          "source": "https://yandex.by/maps/org/5_element/1212612455/"
+        }
+      ],
+      "walkFromCampus": 2526,
+      "taxiFromCampus": 537,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-126488632510",
+      "title": "I-Store 数码店",
+      "points": [
+        {
+          "coordinates": [
+            53.90127,
+            27.558668
+          ],
+          "source": "https://yandex.by/maps/org/i_store/126488632510/"
+        }
+      ],
+      "walkFromCampus": 2651,
+      "taxiFromCampus": 407,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-125776548220",
+      "title": "Электросила 电器店",
+      "points": [
+        {
+          "coordinates": [
+            53.91428,
+            27.580608
+          ],
+          "source": "https://yandex.by/maps/org/elektrosila/125776548220/"
+        }
+      ],
+      "walkFromCampus": 942,
+      "taxiFromCampus": 180,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-168800590756",
+      "title": "TechOutlet 数码店",
+      "points": [
+        {
+          "coordinates": [
+            53.923696,
+            27.562601
+          ],
+          "source": "https://yandex.by/maps/org/techoutlet/168800590756/"
+        }
+      ],
+      "walkFromCampus": 2123,
+      "taxiFromCampus": 486,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-238221847350",
+      "title": "E2.by 电脑外设店",
+      "points": [
+        {
+          "coordinates": [
+            53.914437,
+            27.554344
+          ],
+          "source": "https://yandex.by/maps/org/e2_by/238221847350/"
+        }
+      ],
+      "walkFromCampus": 2589,
+      "taxiFromCampus": 401,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-112853648034",
+      "title": "Mooon 影院 · Dana Mall",
+      "points": [
+        {
+          "coordinates": [
+            53.934086,
+            27.654311
+          ],
+          "source": "https://yandex.by/maps/org/mooon/112853648034/"
+        }
+      ],
+      "walkFromCampus": 3660,
+      "taxiFromCampus": 549,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-241177549614",
+      "title": "Mooon 影院 · 托尔斯泰街",
+      "points": [
+        {
+          "coordinates": [
+            53.889652,
+            27.545031
+          ],
+          "source": "https://yandex.by/maps/org/mooon/241177549614/"
+        }
+      ],
+      "walkFromCampus": 4186,
+      "taxiFromCampus": 614,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-226620865150",
+      "title": "Silver Screen 影院 · 胜利者大道",
+      "points": [
+        {
+          "coordinates": [
+            53.937868,
+            27.487364
+          ],
+          "source": "https://yandex.by/maps/org/silver_screen/226620865150/"
+        }
+      ],
+      "walkFromCampus": 6256,
+      "taxiFromCampus": 724,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-5783398530",
+      "title": "乌戈·查韦斯公园",
+      "points": [
+        {
+          "coordinates": [
+            53.91902,
+            27.431409
+          ],
+          "source": "https://yandex.by/maps/org/park_imeni_ugo_chavesa/5783398530/"
+        }
+      ],
+      "walkFromCampus": 10006,
+      "taxiFromCampus": 1164,
+      "taxiNearby": true
+    },
+    {
+      "id": "city-14863508822",
+      "title": "Lakeside 湖畔公园",
+      "points": [
+        {
+          "coordinates": [
+            53.962075,
+            27.570994
+          ],
+          "source": "https://yandex.by/maps/org/leyksayd_park/14863508822/"
+        }
+      ],
+      "walkFromCampus": 5328,
+      "taxiFromCampus": 993,
+      "taxiNearby": true
+    },
+    {
+      "id": "city-1001087293",
+      "title": "Беларусбанк 列宁街兑换点",
+      "points": [
+        {
+          "coordinates": [
+            53.901788,
+            27.557983
+          ],
+          "source": "https://yandex.by/maps/org/belarusbank/1001087293/"
+        }
+      ],
+      "walkFromCampus": 2705,
+      "taxiFromCampus": 415,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-146530012400",
+      "title": "РРБ 银行 · Замок",
+      "points": [
+        {
+          "coordinates": [
+            53.925715,
+            27.517871
+          ],
+          "source": "https://yandex.by/maps/org/bank_rrb/146530012400/"
+        }
+      ],
+      "walkFromCampus": 4880,
+      "taxiFromCampus": 634,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1316464950",
+      "title": "Белинвестбанк 切乔特街网点",
+      "points": [
+        {
+          "coordinates": [
+            53.849399,
+            27.480533
+          ],
+          "source": "https://yandex.by/maps/org/belinvestbank/1316464950/"
+        }
+      ],
+      "walkFromCampus": 9580,
+      "taxiFromCampus": 1073,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-218262056089",
+      "title": "Технобанк 托尔斯泰街兑换点",
+      "points": [
+        {
+          "coordinates": [
+            53.889643,
+            27.54457
+          ],
+          "source": "https://yandex.by/maps/org/tekhnobank/218262056089/"
+        }
+      ],
+      "walkFromCampus": 4194,
+      "taxiFromCampus": 590,
+      "taxiNearby": false
+    },
+    {
+      "id": "city-1797548820",
+      "title": "Беларусбанк 火车站兑换点",
+      "points": [
+        {
+          "coordinates": [
+            53.890522,
+            27.550978
+          ],
+          "source": "https://yandex.by/maps/org/belarusbank/1797548820/"
+        }
+      ],
+      "walkFromCampus": 3980,
+      "taxiFromCampus": 524,
+      "taxiNearby": true
+    },
+    {
+      "id": "city-1279124388",
+      "title": "Технобанк ЦУМ 兑换点",
+      "points": [
+        {
+          "coordinates": [
+            53.916079,
+            27.585557
+          ],
+          "source": "https://yandex.by/maps/org/tekhnobank/1279124388/"
+        }
+      ],
+      "walkFromCampus": 724,
+      "taxiFromCampus": 333,
+      "taxiNearby": false
     }
   ],
   "archived": [

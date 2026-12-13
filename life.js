@@ -221,7 +221,7 @@ async function readBoard(append=false){
   status.textContent='';
   $('#board-empty').hidden=!!feed.childElementCount;
   $('#board-empty strong').textContent='还没有'+section+'信息';
-  $('#board-empty p').textContent=({'二手交易':'有闲置的教材、家具或电器？在这里给它们找个新主人。','租房':'找室友或转租时，记得写上地段、月租和入住日期。','拼车':'准备一起出发？写上路线、时间和剩余座位。'})[section];
+  $('#board-empty p').textContent=({'二手交易':'有闲置的教材、家具或电器？在这里给它们找个新主人。','租房':'找室友或转租时，记得写上地段、月租和入住日期。','求助':'写清具体问题和需要帮助的时间，不要公开敏感信息。','活动':'写明活动时间、集合地点、费用和报名方式。','拼车':'准备一起出发？写上路线、时间和剩余座位。'})[section];
  }catch(err){status.textContent=explain(err)}
 }
 if($('#listings')){
@@ -268,14 +268,14 @@ if($('#listings')){
   section=buttons[index].textContent;
   buttons.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
   $('#publish summary').textContent='＋ 发布'+section;
-  f.elements.details.placeholder=['物品状况、价格和取货区域','区域、租金、起租时间和租期','日期、出发地、目的地和人数'][index];
-  history.replaceState(null,'','#'+['market','rent','rides'][index]);
+  f.elements.details.placeholder=['物品状况、价格和取货区域','区域、租金、起租时间和租期','日期、出发地、目的地和人数','需要什么帮助、区域和截止时间','活动内容、日期、地点、费用和人数'][index];
+  history.replaceState(null,'','#'+['market','rent','rides','help','events'][index]);
   $('#board-empty').hidden=true;
   $('#listings').replaceChildren();
   readBoard();
  }
  buttons.forEach((el,i)=>el.onclick=()=>{if(![f.elements.title,f.elements.details,f.elements.contact,picker].some(el=>el.value)||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
- change(Math.max(0,['#market','#rent','#rides'].indexOf(location.hash)));
+ change(Math.max(0,['#market','#rent','#rides','#help','#events'].indexOf(location.hash)));
  $('#board-more').onclick=()=>readBoard(true);
  let publishKey='',previous='';
  f.addEventListener('reset',()=>{publishKey=previous=''});

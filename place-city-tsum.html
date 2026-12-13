@@ -2,6 +2,8 @@
 <html lang="zh-CN" prefix="og: http://ogp.me/ns#">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="Qb0-CmENANxk8lkWotmuhqCUY_dpc3PrfRIJhaobY-o" />
+<meta name="msvalidate.01" content="2D3E35013E003F4E37E98191553802DE" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="从学校沿独立大道走到科拉斯广场，顺路补齐宿舍用品。 просп. Независимости, 54，明斯克 免费入场，商品按柜台标价购买。">
@@ -20,22 +22,28 @@
 <link rel="stylesheet" href="./site.css?v=24">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=19">
-<script src="./notes.js?v=28" defer></script>
-<script src="./map-places.js?v=20" defer></script>
-<script defer src="./hours.js?v=3"></script>
-<script defer src="./visit.js?v=2"></script>
-<script src="./thumbs.js?v=3" defer></script>
-<script src="./campuses.js?v=1" defer></script>
-<script src="./site.js?v=30" defer></script>
+<script src="./notes.js?v=29" defer></script>
+<script src="./map-places.js?v=21" defer></script>
+<script defer src="./hours.js?v=4"></script>
+<script defer src="./visit.js?v=3"></script>
+<script src="./thumbs.js?v=4" defer></script>
+<script src="./campuses.js?v=2" defer></script>
+<script src="./site.js?v=31" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=27" defer></script>
-<script defer src="./community.js?v=14"></script>
+<script src="./planner.js?v=28" defer></script>
+<script defer src="./community.js?v=15"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
 <link rel="stylesheet" href="./life.css?v=12">
 <link rel="stylesheet" href="./enhancements.css?v=1">
-<script defer src="./profiles.js?v=1"></script>
-<script defer src="./life.js?v=19"></script>
+<script defer src="./profiles.js?v=2"></script>
+<script defer src="./life.js?v=20"></script>
 <script defer src="./discover.js?v=2"></script>
+<link rel="manifest" href="/app.webmanifest">
+<link rel="apple-touch-icon" href="/app-192.png">
+<link rel="stylesheet" href="./plus.css?v=1">
+<script defer src="./install.js?v=1"></script>
+<script defer src="./rail.js?v=1"></script>
+<script defer src="./extras.js?v=1"></script>
 </head>
 <body><article id="static-place" class="note-body"><a href="./">Minsk Life</a><h1>ЦУМ 中央百货（雅库布·科拉斯广场）</h1><img width="540" style="max-width:100%" src="https://victorr.cv/media/city-tsum-1.webp" alt="ЦУМ 中央百货（雅库布·科拉斯广场）"><p>从学校沿独立大道走到科拉斯广场，顺路补齐宿舍用品。</p><p>просп. Независимости, 54，明斯克</p><p>免费入场，商品按柜台标价购买。</p><p>想买毛巾、床品和餐具，先找家居用品区。准备带回国的小礼物，可以看看白俄罗斯产的亚麻织品。逛完沿广场走到吉卡洛街，还能顺路打印材料。</p><p>ЦУМ 和市中心的 ГУМ 是两家百货。约朋友见面时，发定位比只说“百货大楼”更准。</p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%A6%D0%A3%D0%9C%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF.%20%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C%2054%2C%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C">Google Maps 导航</a></article>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
@@ -59,6 +67,7 @@
   </section>
   <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>反馈</a><a href="./board.html"><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM7 9h10M7 14h6"/></svg>信息板</a><button hidden id="daily-claim" type="button" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg><span>签到 +1 金币</span></button><span class="account-group"><button class="account-btn">登录 / 注册</button><span class="coin-count" aria-live="polite" hidden></span></span></nav>
   <p id="claim-notice" role="status"></p>
+  <aside id="install-bar" hidden><img src="/app-192.png" width="29" height="29" alt=""><button type="button">把 Minsk Life 添加到桌面 ↗</button><button type="button" aria-label="不再提示安装">×</button></aside>
   <aside class="pin" hidden></aside>
   <section class="location-map" id="map-panel" aria-label="明斯克互动地图">
     <p class="map-filter-label" id="map-filter-label">点选类别筛选地图</p>
@@ -77,6 +86,7 @@
     <div class="directory-tools">
       <label class="open-switch"><input type="checkbox" id="only-open">仅营业中</label>
       <p class="count" id="count" role="status"></p>
+      <button type="button" id="ranking-button" aria-haspopup="dialog">评分榜</button>
       <button type="button" id="surprise"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h3c5 0 6 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 3-2 4-4m4-6c1-2 2-2 4-2h3m-4-4 4 4-4 4"/></svg>随机去哪儿</button>
       <label class="search">
         <span class="search-icon" aria-hidden="true"></span>
@@ -93,6 +103,7 @@
 <footer class="shell footer">
   <p>Made with love by Victor</p>
 </footer>
+<dialog class="ml-modal" id="rankings" aria-label="地点评分榜"><form method="dialog"><button aria-label="关闭">×</button></form><h2>地点评分榜</h2><select aria-label="排行榜分类"><option value="">全部分类</option></select><p></p><ol></ol></dialog>
 <dialog class="note-dialog" id="note-detail" aria-labelledby="note-title">
   <form method="dialog" class="note-dismiss">
     <button type="submit" aria-label="关闭详情" autofocus>×</button>
@@ -127,7 +138,7 @@
         </div>
         <div>
           <h3><svg class="line-icon" aria-hidden="true"><use href="#i-pin"/></svg>地点</h3>
-          <p id="note-address"></p>
+          <p id="note-address"></p><div id="metro" hidden></div>
           <p id="note-entrance" class="note-entrance" hidden></p>
           <div class="map-links" id="note-place-tools">
             <button type="button" id="note-show-map" hidden>在地图上查看</button>
@@ -139,7 +150,7 @@
         </div>
         <div class="note-cost">
           <h3><svg class="line-icon" aria-hidden="true"><use href="#i-price"/></svg><span id="note-price-title">价格</span></h3>
-          <p id="note-price"></p>
+          <p id="note-price"></p><div id="reference-cny" hidden></div>
         </div>
         <p id="note-checked" class="note-checked" hidden></p>
       </div>

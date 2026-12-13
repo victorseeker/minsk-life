@@ -153,6 +153,7 @@ function photoDeck(container, start, large) {
     button.append(image);
     button.onclick = () => {
       if (!large) return enlargePhoto(i);
+      button.style.removeProperty('--scale');
       const zoom = button.classList.toggle('zoomed');
       button.setAttribute('aria-pressed', String(zoom));
       track.classList.toggle('panning', zoom);
@@ -161,11 +162,13 @@ function photoDeck(container, start, large) {
         button.scrollTop = (button.scrollHeight - button.clientHeight) / 2;
       }
     };
+    if(large)window.bindZoom?.(button,image,track);
     track.append(button);
   }
   const reset = () => {
     track.classList.remove('panning');
     for (const slide of track.querySelectorAll('.zoomed')) {
+      slide.style.removeProperty('--scale');
       slide.classList.remove('zoomed');
       slide.setAttribute('aria-pressed','false');
     }
@@ -347,9 +350,9 @@ function updateCounts(){
 }
 function metrics(el,note,id){
  const score=scores.get(id);
- const budget=budgets[id];
+ const budget=budgets[id]||note.budget;
  const text=[];
- if(score)text.push('★ '+Number(score.avg).toFixed(1)+' · '+score.n+' 人次');
+ if(score)text.push('★ '+Number(score.avg).toFixed(1)+' · '+score.n+' 人');
  if(budget)text.push(budget+' BYN');
  else if(['中餐厅','餐厅'].includes(note.category))text.push('人均待核实');
  el.textContent=text.join('　');
@@ -384,6 +387,7 @@ function applyCommunity(data){
   if(requested?.startsWith('rec-')&&!detail.open)openNoteFromUrl();
  }
  for(const row of cards.children)metrics(row.querySelector('.metrics'),notesByPlaceId.get(row.dataset.id),row.dataset.id);
+ document.dispatchEvent(new Event("scores-ready"));
  if(detail.open)metrics(detail.querySelector('.metrics'),notesByPlaceId.get(detail.dataset.placeId),detail.dataset.placeId);
 }
 onlyOpen.onchange=()=>{render();document.dispatchEvent(new Event('minsk-category-change'))};
@@ -410,7 +414,8 @@ function makeCard(note,index) {
     const img=card.querySelector('img');
     const thumb=window.cardThumbs?.[note.image];
     if(thumb)img.parentElement.style.backgroundImage='url(data:image/webp;base64,'+thumb+')';
-    img.onload=()=>{img.parentElement.style.backgroundImage='none'};
+    img.parentElement.classList.add('loading-cover');
+    img.onload=()=>{img.parentElement.style.backgroundImage='none';img.parentElement.classList.remove('loading-cover')};
     img.onerror=()=>{img.onerror=null;img.src=note.image};
     if(index<3)img.loading='eager';
     else coverLoader?.observe(img);

@@ -5791,5 +5791,1673 @@ window.minskNotes = [
       }
     ],
     "russianAddress": "просп. Победителей, 9, 6 этаж, Минск"
+  },
+  {
+    "title": "Сезоны 四季中餐厅",
+    "category": "中餐厅",
+    "place": "Красноармейская улица, 36",
+    "originalTitle": "",
+    "image": "./media/city-1363332288.webp",
+    "summary": "红军街上的中餐厅，午晚餐分两段营业。",
+    "activities": "约晚饭选 17:30 以后，下午两点半到五点半是休息时间。",
+    "tip": "在地图里搜索「Сезоны」，请核对Красноармейская улица, 36。",
+    "price": "参考人均约 40–60 BYN，以到店时为准。",
+    "address": "Красноармейская улица, 36 · этаж 1，明斯克",
+    "russianAddress": "Красноармейская улица, 36 · этаж 1, Минск",
+    "destination": "Сезоны, Красноармейская улица, 36, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/sezony/1363332288/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/sezony/1363332288/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/sezony/1363332288/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "40–60"
+  },
+  {
+    "title": "Маленькая кухня 小厨房",
+    "category": "中餐厅",
+    "place": "Ленинградская улица, 3",
+    "originalTitle": "",
+    "image": "./media/city-196270908955.webp",
+    "summary": "从火车站往列宁格勒街走，想吃中餐可以把这家当作落脚点。",
+    "activities": "带大件行李的话先确认店里有没有位置，赶车可以打包。",
+    "tip": "在地图里搜索「Маленькая кухня」，请核对Ленинградская улица, 3。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "Ленинградская улица, 3，明斯克",
+    "russianAddress": "Ленинградская улица, 3, Минск",
+    "destination": "Маленькая кухня, Ленинградская улица, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/malenkaya_kukhnya/196270908955/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/malenkaya_kukhnya/196270908955/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/malenkaya_kukhnya/196270908955/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Сиань 西安餐厅",
+    "category": "中餐厅",
+    "place": "улица Кульман, 9",
+    "originalTitle": "",
+    "image": "./media/city-16618276728.webp",
+    "summary": "在库尔曼街逛市场后，来这里吃一份鸡蛋炒面。",
+    "activities": "点面时问清辣椒能否单放，同行的人也方便分着尝。",
+    "tip": "在地图里搜索「Сиань」，请核对улица Кульман, 9。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Кульман, 9，明斯克",
+    "russianAddress": "улица Кульман, 9, Минск",
+    "destination": "Сиань, улица Кульман, 9, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/sian/16618276728/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/sian/16618276728/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/sian/16618276728/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Zanjia 中餐厅",
+    "category": "中餐厅",
+    "place": "улица Петруся Бровки, 22",
+    "originalTitle": "",
+    "image": "./media/city-59647883498.webp",
+    "summary": "彼得鲁夏·布罗夫基街一楼的中餐馆，适合下课后几个人一起点菜。",
+    "activities": "先问当天有没有商务套餐，再决定单点还是拼菜。",
+    "tip": "在地图里搜索「Zanjia」，请核对улица Петруся Бровки, 22。",
+    "price": "参考人均约 15–60 BYN，以到店时为准。",
+    "address": "улица Петруся Бровки, 22 · этаж 1，明斯克",
+    "russianAddress": "улица Петруся Бровки, 22 · этаж 1, Минск",
+    "destination": "Zanjia, улица Петруся Бровки, 22, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/zanjia/59647883498/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/zanjia/59647883498/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/zanjia/59647883498/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "15–60"
+  },
+  {
+    "title": "Вэйсюань 中式快餐",
+    "category": "中餐厅",
+    "place": "Могилёвская улица, 4В",
+    "originalTitle": "",
+    "image": "./media/city-122197599779.webp",
+    "summary": "莫吉廖夫街上的中式快餐，想吃炸猪肉又赶时间可以打包。",
+    "activities": "地址是 4В，导航时保留最后一个西里尔字母。",
+    "tip": "在地图里搜索「Вэйсюань Флэш-фуд&Кофе」，请核对Могилёвская улица, 4В。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "Могилёвская улица, 4В，明斯克",
+    "russianAddress": "Могилёвская улица, 4В, Минск",
+    "destination": "Вэйсюань Флэш-фуд&Кофе, Могилёвская улица, 4В, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/veysyuan_flesh_fud_kofe/122197599779/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/veysyuan_flesh_fud_kofe/122197599779/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/veysyuan_flesh_fud_kofe/122197599779/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Юань юань юань 中餐厅",
+    "category": "中餐厅",
+    "place": "улица Захарова, 24",
+    "originalTitle": "",
+    "image": "./media/city-198288798667.webp",
+    "summary": "扎哈罗娃街上的中餐馆，适合顺路打包一份晚饭。",
+    "activities": "打包前问清主菜是否配米饭，避免多点一份。",
+    "tip": "在地图里搜索「Юань юань юань」，请核对улица Захарова, 24。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Захарова, 24，明斯克",
+    "russianAddress": "улица Захарова, 24, Минск",
+    "destination": "Юань юань юань, улица Захарова, 24, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/yuan_yuan_yuan/198288798667/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/yuan_yuan_yuan/198288798667/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/yuan_yuan_yuan/198288798667/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Барашек, беги! 羊肉火锅",
+    "category": "中餐厅",
+    "place": "улица Володарского, 13",
+    "originalTitle": "",
+    "image": "./media/city-183328310654.webp",
+    "summary": "沃洛达尔斯基街上适合约朋友围桌涮羊肉的地方。",
+    "activities": "先看锅底和蘸料怎么收费，再按人数加肉和蔬菜。",
+    "tip": "在地图里搜索「Барашек, беги!」，请核对улица Володарского, 13。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Володарского, 13，明斯克",
+    "russianAddress": "улица Володарского, 13, Минск",
+    "destination": "Барашек, беги!, улица Володарского, 13, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/barashek_begi_/183328310654/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/barashek_begi_/183328310654/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/barashek_begi_/183328310654/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Тан Чао 唐朝中餐厅",
+    "category": "中餐厅",
+    "place": "Октябрьская улица, 19А",
+    "originalTitle": "",
+    "image": "./media/city-68963745249.webp",
+    "summary": "逛十月街想吃包子，可以找 19А 的半地下入口。",
+    "activities": "先问包子按个还是按份卖，再搭一份热菜。",
+    "tip": "在地图里搜索「Тан Чао」，请核对Октябрьская улица, 19А。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "Октябрьская улица, 19А · этаж цокольный，明斯克",
+    "russianAddress": "Октябрьская улица, 19А · этаж цокольный, Минск",
+    "destination": "Тан Чао, Октябрьская улица, 19А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tan_chao/68963745249/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/tan_chao/68963745249/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/tan_chao/68963745249/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Бамбук 竹子中餐厅",
+    "category": "中餐厅",
+    "place": "улица Мельникайте, 3",
+    "originalTitle": "",
+    "image": "./media/city-77686931142.webp",
+    "summary": "梅利尼凯特街的中餐馆，适合两三个人约饭。",
+    "activities": "可以先点一道荤菜和一道素菜，看分量再补主食。",
+    "tip": "在地图里搜索「Бамбук」，请核对улица Мельникайте, 3。",
+    "price": "参考人均约 35–40 BYN，以到店时为准。",
+    "address": "улица Мельникайте, 3，明斯克",
+    "russianAddress": "улица Мельникайте, 3, Минск",
+    "destination": "Бамбук, улица Мельникайте, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/bambuk/77686931142/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/bambuk/77686931142/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/bambuk/77686931142/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "35–40"
+  },
+  {
+    "title": "Личи 荔枝餐厅",
+    "category": "中餐厅",
+    "place": "проспект Победителей, 1",
+    "originalTitle": "",
+    "image": "./media/city-233529844300.webp",
+    "summary": "胜利者大道起点附近，菜单里有饺子和豆沙包。",
+    "activities": "想吃甜口可以把豆沙包留到最后，周一下午才开门。",
+    "tip": "在地图里搜索「Личи」，请核对проспект Победителей, 1。",
+    "price": "参考人均约 40–60 BYN，以到店时为准。",
+    "address": "проспект Победителей, 1，明斯克",
+    "russianAddress": "проспект Победителей, 1, Минск",
+    "destination": "Личи, проспект Победителей, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/lichi/233529844300/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/lichi/233529844300/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/lichi/233529844300/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "40–60"
+  },
+  {
+    "title": "旧维尔纽斯路 93 号食堂",
+    "category": "餐厅",
+    "place": "Старовиленский тракт, 93",
+    "originalTitle": "",
+    "image": "./media/city-4793879020.webp",
+    "summary": "一楼的平价午餐点，适合在附近办事时吃顿热饭。",
+    "activities": "午后收档较早，专程过去先问访客能否入内。",
+    "tip": "在地图里搜索「Столовая」，请核对Старовиленский тракт, 93。",
+    "price": "参考人均约 4–6 BYN，以到店时为准。",
+    "address": "Старовиленский тракт, 93 · этаж 1，明斯克",
+    "russianAddress": "Старовиленский тракт, 93 · этаж 1, Минск",
+    "destination": "Столовая, Старовиленский тракт, 93, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/stolovaya/4793879020/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/stolovaya/4793879020/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/stolovaya/4793879020/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "4–6"
+  },
+  {
+    "title": "游击队大道 101 号食堂",
+    "category": "餐厅",
+    "place": "Партизанский проспект, 101",
+    "originalTitle": "",
+    "image": "./media/city-37761499811.webp",
+    "summary": "午餐时段很短的平价食堂，中午十二点开餐。",
+    "activities": "尽量一点前到，进楼前确认是否对外开放。",
+    "tip": "在地图里搜索「Столовая」，请核对Партизанский проспект, 101。",
+    "price": "参考人均约 5–7 BYN，以到店时为准。",
+    "address": "Партизанский проспект, 101，明斯克",
+    "russianAddress": "Партизанский проспект, 101, Минск",
+    "destination": "Столовая, Партизанский проспект, 101, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/yidalnia/37761499811/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/yidalnia/37761499811/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/yidalnia/37761499811/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "5–7"
+  },
+  {
+    "title": "Поварёнок 小厨师食堂",
+    "category": "餐厅",
+    "place": "Инструментальный переулок, 19",
+    "originalTitle": "",
+    "image": "./media/city-244430870938.webp",
+    "summary": "工具巷里的工作日午餐点，下午错峰吃饭也方便。",
+    "activities": "先看柜台的汤和热菜，再确认配菜是否单独计费。",
+    "tip": "在地图里搜索「Поварёнок」，请核对Инструментальный переулок, 19。",
+    "price": "参考人均约 7–9 BYN，以到店时为准。",
+    "address": "Инструментальный переулок, 19，明斯克",
+    "russianAddress": "Инструментальный переулок, 19, Минск",
+    "destination": "Поварёнок, Инструментальный переулок, 19, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/povaryonok/244430870938/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/povaryonok/244430870938/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/povaryonok/244430870938/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "7–9"
+  },
+  {
+    "title": "马克思街 22 号食堂",
+    "category": "餐厅",
+    "place": "улица Карла Маркса, 22",
+    "originalTitle": "",
+    "image": "./media/city-214118019243.webp",
+    "summary": "市中心散步途中可以顺路去的一楼食堂。",
+    "activities": "午餐高峰前抵达，若有门禁先询问散客能否用餐。",
+    "tip": "在地图里搜索「Столовая」，请核对улица Карла Маркса, 22。",
+    "price": "参考人均约 4–7 BYN，以到店时为准。",
+    "address": "улица Карла Маркса, 22 · этаж 1，明斯克",
+    "russianAddress": "улица Карла Маркса, 22 · этаж 1, Минск",
+    "destination": "Столовая, улица Карла Маркса, 22, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/stolovaya/214118019243/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/stolovaya/214118019243/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/stolovaya/214118019243/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "4–7"
+  },
+  {
+    "title": "莫斯科街 17 号食堂",
+    "category": "餐厅",
+    "place": "Московская улица, 17",
+    "originalTitle": "",
+    "image": "./media/city-1379536494.webp",
+    "summary": "莫斯科街上的平价餐点，比只做中午的食堂收档晚。",
+    "activities": "下午过去可以先问还有哪些热菜，别按晚餐时间安排。",
+    "tip": "在地图里搜索「Столовая」，请核对Московская улица, 17。",
+    "price": "参考人均约 5–6 BYN，以到店时为准。",
+    "address": "Московская улица, 17 · этаж 1，明斯克",
+    "russianAddress": "Московская улица, 17 · этаж 1, Минск",
+    "destination": "Столовая, Московская улица, 17, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/stolovaya/1379536494/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/stolovaya/1379536494/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/stolovaya/1379536494/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "5–6"
+  },
+  {
+    "title": "Папараць кветка 简餐",
+    "category": "餐厅",
+    "place": "проспект Победителей, 65",
+    "originalTitle": "",
+    "image": "./media/city-1156329034.webp",
+    "summary": "Замок 商场四楼的简餐选择，逛完商场不用再到街上找饭。",
+    "activities": "同楼层还有煎饼店，同行的人可以分头选餐。",
+    "tip": "在地图里搜索「Папараць кветка」，请核对проспект Победителей, 65。",
+    "price": "参考人均约 10–15 BYN，以到店时为准。",
+    "address": "проспект Победителей, 65 · ТЦ Замок, этаж 4，明斯克",
+    "russianAddress": "проспект Победителей, 65 · ТЦ Замок, этаж 4, Минск",
+    "destination": "Папараць кветка, проспект Победителей, 65, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/paparats_kvetka/1156329034/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/paparats_kvetka/1156329034/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/paparats_kvetka/1156329034/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "10–15"
+  },
+  {
+    "title": "Виток 午餐食堂",
+    "category": "餐厅",
+    "place": "улица Гусовского, 20",
+    "originalTitle": "",
+    "image": "./media/city-30453066830.webp",
+    "summary": "古索夫斯基街 20 号二楼，午餐窗口从十一点半开始。",
+    "activities": "留出上楼和排队时间，别等两点半才到。",
+    "tip": "在地图里搜索「Виток」，请核对улица Гусовского, 20。",
+    "price": "参考人均约 4–6 BYN，以到店时为准。",
+    "address": "улица Гусовского, 20 · этаж 2，明斯克",
+    "russianAddress": "улица Гусовского, 20 · этаж 2, Минск",
+    "destination": "Виток, улица Гусовского, 20, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/vitok/30453066830/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/vitok/30453066830/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/vitok/30453066830/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "4–6"
+  },
+  {
+    "title": "Блинная 俄式煎饼",
+    "category": "餐厅",
+    "place": "проспект Победителей, 65",
+    "originalTitle": "",
+    "image": "./media/city-66908803633.webp",
+    "summary": "在 Замок 四楼想吃点简单的，可以看看这家薄煎饼店。",
+    "activities": "点单时先挑甜馅或咸馅，再问酱料是否另算。",
+    "tip": "在地图里搜索「Блинная」，请核对проспект Победителей, 65。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "проспект Победителей, 65 · этаж 4，明斯克",
+    "russianAddress": "проспект Победителей, 65 · этаж 4, Минск",
+    "destination": "Блинная, проспект Победителей, 65, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/blinnaya/66908803633/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/blinnaya/66908803633/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/blinnaya/66908803633/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Ешь-ка 自选简餐",
+    "category": "餐厅",
+    "place": "переулок Софьи Ковалевской, 60",
+    "originalTitle": "",
+    "image": "./media/city-46135804052.webp",
+    "summary": "索菲娅·科瓦列夫斯卡娅巷的简餐店，进楼找 108 室。",
+    "activities": "单点和搭配一整餐的价差较大，记得看每道菜的计价单位。",
+    "tip": "在地图里搜索「Ешь-ка」，请核对переулок Софьи Ковалевской, 60。",
+    "price": "参考人均约 3–15 BYN，以到店时为准。",
+    "address": "переулок Софьи Ковалевской, 60 · помещение 108，明斯克",
+    "russianAddress": "переулок Софьи Ковалевской, 60 · помещение 108, Минск",
+    "destination": "Ешь-ка, переулок Софьи Ковалевской, 60, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/yesh_ka/46135804052/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/yesh_ka/46135804052/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/yesh_ka/46135804052/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "3–15"
+  },
+  {
+    "title": "Doner Guro 烤肉卷",
+    "category": "餐厅",
+    "place": "улица Лейтенанта Кижеватова, 72к1",
+    "originalTitle": "",
+    "image": "./media/city-23536752975.webp",
+    "summary": "基热瓦托夫街的烤肉卷店，适合赶路时带走吃。",
+    "activities": "第一次点可以先问卷饼克重，再决定要不要加肉。",
+    "tip": "在地图里搜索「Doner Guro」，请核对улица Лейтенанта Кижеватова, 72к1。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Лейтенанта Кижеватова, 72к1，明斯克",
+    "russianAddress": "улица Лейтенанта Кижеватова, 72к1, Минск",
+    "destination": "Doner Guro, улица Лейтенанта Кижеватова, 72к1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/doner_guro/23536752975/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/doner_guro/23536752975/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/doner_guro/23536752975/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Lotus 珍珠奶茶",
+    "category": "咖啡与烘焙",
+    "place": "проспект Дзержинского, 104",
+    "originalTitle": "",
+    "image": "./media/city-152489059262.webp",
+    "summary": "捷尔任斯基大道 104 号的奶茶店，逛街时可以顺手带一杯。",
+    "activities": "附近的炒冰店在 104Б，约人碰面要分清楼号。",
+    "tip": "在地图里搜索「Lotus」，请核对проспект Дзержинского, 104。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "проспект Дзержинского, 104，明斯克",
+    "russianAddress": "проспект Дзержинского, 104, Минск",
+    "destination": "Lotus, проспект Дзержинского, 104, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/lotus/152489059262/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/lotus/152489059262/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/lotus/152489059262/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Met Tea 奶茶",
+    "category": "咖啡与烘焙",
+    "place": "проспект Независимости, 34",
+    "originalTitle": "",
+    "image": "./media/city-98429170928.webp",
+    "summary": "独立大道 34 号，想在市中心喝珍珠奶茶可以来这里。",
+    "activities": "先看基础奶茶是否已经含珍珠，再选糖度和额外小料。",
+    "tip": "在地图里搜索「Met Tea」，请核对проспект Независимости, 34。",
+    "price": "参考人均约 11–18 BYN，以到店时为准。",
+    "address": "проспект Независимости, 34，明斯克",
+    "russianAddress": "проспект Независимости, 34, Минск",
+    "destination": "Met Tea, проспект Независимости, 34, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/met_ti/98429170928/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/met_ti/98429170928/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/met_ti/98429170928/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "11–18"
+  },
+  {
+    "title": "Odi 甜品店",
+    "category": "咖啡与烘焙",
+    "place": "проспект Независимости, 12",
+    "originalTitle": "",
+    "image": "./media/city-19244277749.webp",
+    "summary": "独立大道靠近广场的一端，适合买份小甜品边走边吃。",
+    "activities": "从 12 号找起，想买整份蛋糕建议先问当天库存。",
+    "tip": "在地图里搜索「Odi」，请核对проспект Независимости, 12。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "проспект Независимости, 12，明斯克",
+    "russianAddress": "проспект Независимости, 12, Минск",
+    "destination": "Odi, проспект Независимости, 12, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/odi/19244277749/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/odi/19244277749/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/odi/19244277749/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Goodies 甜品工坊",
+    "category": "咖啡与烘焙",
+    "place": "улица Матусевича, 59А",
+    "originalTitle": "",
+    "image": "./media/city-48172471585.webp",
+    "summary": "马图谢维奇街上主打健康甜品的小店。",
+    "activities": "正在控制糖分或对坚果过敏的话，先看具体配料表。",
+    "tip": "在地图里搜索「Полезные десерты Goodies」，请核对улица Матусевича, 59А。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Матусевича, 59А，明斯克",
+    "russianAddress": "улица Матусевича, 59А, Минск",
+    "destination": "Полезные десерты Goodies, улица Матусевича, 59А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/poleznyye_deserty_goodies/48172471585/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/poleznyye_deserty_goodies/48172471585/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/poleznyye_deserty_goodies/48172471585/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Eclair Delicious 闪电泡芙",
+    "category": "咖啡与烘焙",
+    "place": "Интернациональная улица, 26",
+    "originalTitle": "",
+    "image": "./media/city-28035892472.webp",
+    "summary": "国际街上专门吃闪电泡芙的地方，早上也能来。",
+    "activities": "两人可以各选一种夹心交换着尝，外带注意别压到糖霜。",
+    "tip": "在地图里搜索「Eclair Delicious」，请核对Интернациональная улица, 26。",
+    "price": "参考人均约 15–20 BYN，以到店时为准。",
+    "address": "Интернациональная улица, 26，明斯克",
+    "russianAddress": "Интернациональная улица, 26, Минск",
+    "destination": "Eclair Delicious, Интернациональная улица, 26, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/eclair_delicious/28035892472/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/eclair_delicious/28035892472/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/eclair_delicious/28035892472/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "15–20"
+  },
+  {
+    "title": "Napoleon.by 拿破仑蛋糕",
+    "category": "咖啡与烘焙",
+    "place": "проспект Дзержинского, 131",
+    "originalTitle": "",
+    "image": "./media/city-125274173776.webp",
+    "summary": "想买千层酥皮的拿破仑蛋糕，到 131 号找第六单元。",
+    "activities": "聚会订整块时提前问尺寸、取货时段和冷藏要求。",
+    "tip": "在地图里搜索「Napoleon.by」，请核对проспект Дзержинского, 131。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "проспект Дзержинского, 131 · подъезд 6，明斯克",
+    "russianAddress": "проспект Дзержинского, 131 · подъезд 6, Минск",
+    "destination": "Napoleon.by, проспект Дзержинского, 131, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/napoleon_by/125274173776/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/napoleon_by/125274173776/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/napoleon_by/125274173776/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Amour 早午餐与甜点",
+    "category": "咖啡与烘焙",
+    "place": "улица Козлова, 5",
+    "originalTitle": "",
+    "image": "./media/city-242214325233.webp",
+    "summary": "科兹洛夫街的早午餐选择，也可以只来吃块松饼。",
+    "activities": "想吃早午餐先问厨房供应到几点，别只看闭店时间。",
+    "tip": "在地图里搜索「Amour」，请核对улица Козлова, 5。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Козлова, 5，明斯克",
+    "russianAddress": "улица Козлова, 5, Минск",
+    "destination": "Amour, улица Козлова, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/moulin/242214325233/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/moulin/242214325233/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/moulin/242214325233/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Pâte 甜品店",
+    "category": "咖啡与烘焙",
+    "place": "улица Петра Мстиславца, 11",
+    "originalTitle": "",
+    "image": "./media/city-232831117486.webp",
+    "summary": "Dana Mall 一楼，适合约在看电影前买点甜品。",
+    "activities": "同座商场的影院在三楼，开场前多留几分钟上楼。",
+    "tip": "在地图里搜索「Pâte」，请核对улица Петра Мстиславца, 11。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "улица Петра Мстиславца, 11 · Dana Mall, этаж 1，明斯克",
+    "russianAddress": "улица Петра Мстиславца, 11 · Dana Mall, этаж 1, Минск",
+    "destination": "Pâte, улица Петра Мстиславца, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/p_te/232831117486/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/p_te/232831117486/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/p_te/232831117486/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Roll N’ice 炒冰卷",
+    "category": "咖啡与烘焙",
+    "place": "проспект Дзержинского, 104Б",
+    "originalTitle": "",
+    "image": "./media/city-193504335549.webp",
+    "summary": "捷尔任斯基大道 104Б 三楼，把冰淇淋刮成小卷装杯。",
+    "activities": "看清基础份量和配料价，想试不同口味可以和朋友分着点。",
+    "tip": "在地图里搜索「Roll N'ice」，请核对проспект Дзержинского, 104Б。",
+    "price": "参考人均约 2.5–6.5 BYN，以到店时为准。",
+    "address": "проспект Дзержинского, 104Б · этаж 3，明斯克",
+    "russianAddress": "проспект Дзержинского, 104Б · этаж 3, Минск",
+    "destination": "Roll N'ice, проспект Дзержинского, 104Б, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/roll_n_ice/193504335549/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/roll_n_ice/193504335549/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/roll_n_ice/193504335549/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "budget": "2.5–6.5"
+  },
+  {
+    "title": "Sashka Milka 甜品店",
+    "category": "咖啡与烘焙",
+    "place": "Партизанский проспект, 150А",
+    "originalTitle": "",
+    "image": "./media/city-88447608499.webp",
+    "summary": "游击队大道 150А 一楼，适合在城东逛街时歇脚。",
+    "activities": "认准楼号后面的 А，外带奶制甜点记得尽快冷藏。",
+    "tip": "在地图里搜索「Sashka Milka」，请核对Партизанский проспект, 150А。",
+    "price": "按所点餐品计价，价格以当日菜单为准。",
+    "address": "Партизанский проспект, 150А · этаж 1，明斯克",
+    "russianAddress": "Партизанский проспект, 150А · этаж 1, Минск",
+    "destination": "Sashka Milka, Партизанский проспект, 150А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/sashka_milka/88447608499/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/sashka_milka/88447608499/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/sashka_milka/88447608499/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Кальварийская 亚洲食品店",
+    "category": "亚洲食品",
+    "place": "Кальварийская улица, 20",
+    "originalTitle": "",
+    "image": "./media/city-83718602419.webp",
+    "summary": "卡利瓦里街 20 号，适合补亚洲食材和零食。",
+    "activities": "下午一点才开门，找特定品牌时带上包装照片更好沟通。",
+    "tip": "在地图里搜索「Магазин азиатских продуктов」，请核对Кальварийская улица, 20。",
+    "price": "按品种和包装规格计价。",
+    "address": "Кальварийская улица, 20，明斯克",
+    "russianAddress": "Кальварийская улица, 20, Минск",
+    "destination": "Магазин азиатских продуктов, Кальварийская улица, 20, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "科马罗夫斯基市场 · 欧亚食品摊",
+    "category": "亚洲食品",
+    "place": "улица Веры Хоружей, 8",
+    "originalTitle": "",
+    "image": "./media/city-9565932467.webp",
+    "summary": "买菜时可以顺路看看进口食品，封面是市场入口。",
+    "activities": "进一楼后找第 4 区、第 16 排、3.2 号摊位，周一休息。",
+    "tip": "在地图里搜索「Продукты из Европы и Азии」，请核对улица Веры Хоружей, 8。",
+    "price": "按品种和包装规格计价。",
+    "address": "улица Веры Хоружей, 8 · сектор 4 ряд 16, место 3.2, этаж 1，明斯克",
+    "russianAddress": "улица Веры Хоружей, 8 · сектор 4 ряд 16, место 3.2, этаж 1, Минск",
+    "destination": "Продукты из Европы и Азии, улица Веры Хоружей, 8, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/produkty_iz_yevropy_i_azii/9565932467/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/produkty_iz_yevropy_i_azii/9565932467/"
+      ]
+    ],
+    "originals": [],
+    "gallery": [],
+    "photoLinks": [
+      [
+        "市场入口 · 摄影：Herbert wie",
+        "https://commons.wikimedia.org/wiki/File:Entrance_Kamaro%C5%ADski_Rynak_Market_vulica_Viery_Charu%C5%BEa_Minsk.JPG"
+      ],
+      [
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ]
+  },
+  {
+    "title": "Puer Club 普洱茶馆",
+    "category": "亚洲食品",
+    "place": "Амураторская улица, 4Б",
+    "originalTitle": "",
+    "image": "./media/city-46162462287.webp",
+    "summary": "阿穆拉托尔街 4Б 半地下层，想了解普洱茶可以从这里开始。",
+    "activities": "问清散茶按多少克报价，想坐下喝茶先确认茶席费用。",
+    "tip": "在地图里搜索「Puer Club」，请核对Амураторская улица, 4Б。",
+    "price": "按品种和包装规格计价。",
+    "address": "Амураторская улица, 4Б · этаж цокольный，明斯克",
+    "russianAddress": "Амураторская улица, 4Б · этаж цокольный, Минск",
+    "destination": "Puer Club, Амураторская улица, 4Б, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/puer_club/46162462287/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/puer_club/46162462287/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/puer_club/46162462287/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Чайная Почта 茶叶店 · Левада",
+    "category": "购物",
+    "place": "Нововиленская улица, 49",
+    "originalTitle": "",
+    "image": "./media/city-199094083894.webp",
+    "summary": "新维尔纽斯街的选茶点，买自用茶或礼物都可以来逛。",
+    "activities": "比较不同茶时把包装重量换成相同克数再看价格。",
+    "tip": "在地图里搜索「Чайная Почта Левада」，请核对Нововиленская улица, 49。",
+    "price": "参考消费约 25–100 BYN，以到店时为准。",
+    "address": "Нововиленская улица, 49，明斯克",
+    "russianAddress": "Нововиленская улица, 49, Минск",
+    "destination": "Чайная Почта Левада, Нововиленская улица, 49, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/chaynaya_pochta_levada/199094083894/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/chaynaya_pochta_levada/199094083894/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/chaynaya_pochta_levada/199094083894/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Чаючай 茶叶店 · Замок",
+    "category": "购物",
+    "place": "проспект Победителей, 65",
+    "originalTitle": "",
+    "image": "./media/city-202594683049.webp",
+    "summary": "在 Замок 一楼买茶，找 Корона 超市第 19、20 号收银台对面。",
+    "activities": "买茶前可以把自己的茶具容量告诉店员，方便挑分装量。",
+    "tip": "在地图里搜索「Чаючай」，请核对проспект Победителей, 65。",
+    "price": "按品种和包装规格计价。",
+    "address": "проспект Победителей, 65 · напротив касс Короны 19-20, этаж 1，明斯克",
+    "russianAddress": "проспект Победителей, 65 · напротив касс Короны 19-20, этаж 1, Минск",
+    "destination": "Чаючай, проспект Победителей, 65, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/chayuchay/202594683049/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/chayuchay/202594683049/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/chayuchay/202594683049/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Billia 台球俱乐部",
+    "category": "聚会娱乐",
+    "place": "улица Колесникова, 15",
+    "originalTitle": "",
+    "image": "./media/city-69349673611.webp",
+    "summary": "科列斯尼科夫街二楼，适合相约打几局夜场台球。",
+    "activities": "预约时说清打美式还是俄式，确认夜间球台小时价。",
+    "tip": "在地图里搜索「Billia」，请核对улица Колесникова, 15。",
+    "price": "球台按时段和台型计价，订台前确认小时价。",
+    "address": "улица Колесникова, 15 · этаж 2，明斯克",
+    "russianAddress": "улица Колесникова, 15 · этаж 2, Минск",
+    "destination": "Billia, улица Колесникова, 15, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/billia/69349673611/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/billia/69349673611/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/billia/69349673611/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Классик 台球厅",
+    "category": "聚会娱乐",
+    "place": "улица Петруся Бровки, 8А",
+    "originalTitle": "",
+    "image": "./media/city-1032143805.webp",
+    "summary": "彼得鲁夏·布罗夫基街 8А 二楼，晚课结束后也能来打球。",
+    "activities": "多人约球可以先订相邻球台，问清跨时段如何计费。",
+    "tip": "在地图里搜索「Классик」，请核对улица Петруся Бровки, 8А。",
+    "price": "球台按时段和台型计价，订台前确认小时价。",
+    "address": "улица Петруся Бровки, 8А · этаж 2，明斯克",
+    "russianAddress": "улица Петруся Бровки, 8А · этаж 2, Минск",
+    "destination": "Классик, улица Петруся Бровки, 8А, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/klassik/1032143805/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/klassik/1032143805/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/klassik/1032143805/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Топ 台球厅",
+    "category": "聚会娱乐",
+    "place": "улица Бурдейного, 6В",
+    "originalTitle": "",
+    "image": "./media/city-115560028548.webp",
+    "summary": "布尔杰伊内街 6В 二楼，从中午营业到深夜。",
+    "activities": "周末晚上先问空台，核对订台是否需要预付。",
+    "tip": "在地图里搜索「Топ」，请核对улица Бурдейного, 6В。",
+    "price": "球台按时段和台型计价，订台前确认小时价。",
+    "address": "улица Бурдейного, 6В · этаж 2，明斯克",
+    "russianAddress": "улица Бурдейного, 6В · этаж 2, Минск",
+    "destination": "Топ, улица Бурдейного, 6В, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/top/115560028548/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/top/115560028548/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/top/115560028548/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Opera Lounge 卡拉 OK",
+    "category": "聚会娱乐",
+    "place": "улица Куйбышева, 45",
+    "originalTitle": "",
+    "image": "./media/city-174158942491.webp",
+    "summary": "古比雪夫街的夜间聚会点，适合吃完晚饭继续唱歌。",
+    "activities": "订位前问清是大厅轮唱还是独立包间，以及有没有低消。",
+    "tip": "在地图里搜索「Opera Lounge」，请核对улица Куйбышева, 45。",
+    "price": "订位前向店家确认当晚的入场费和低消。",
+    "address": "улица Куйбышева, 45，明斯克",
+    "russianAddress": "улица Куйбышева, 45, Минск",
+    "destination": "Opera Lounge, улица Куйбышева, 45, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/opera_lounge/174158942491/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/opera_lounge/174158942491/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/opera_lounge/174158942491/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Radio Killers 卡拉 OK",
+    "category": "聚会娱乐",
+    "place": "проспект Победителей, 49",
+    "originalTitle": "",
+    "image": "./media/city-82432449642.webp",
+    "summary": "胜利者大道的深夜唱歌去处，适合提前组好一桌朋友。",
+    "activities": "先确认当天是否营业、入场要求和最低消费，人均消费不等于门票。",
+    "tip": "在地图里搜索「Radio Killers」，请核对проспект Победителей, 49。",
+    "price": "参考人均约 100 BYN 起，以到店时为准。",
+    "address": "проспект Победителей, 49，明斯克",
+    "russianAddress": "проспект Победителей, 49, Минск",
+    "destination": "Radio Killers, проспект Победителей, 49, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/radio_killers/82432449642/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/radio_killers/82432449642/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/radio_killers/82432449642/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Main 理发店",
+    "category": "理发",
+    "place": "улица Евфросиньи Полоцкой, 3",
+    "originalTitle": "",
+    "image": "./media/city-87457195472.webp",
+    "summary": "叶夫弗罗西尼娅·波洛茨卡娅街 3 号，适合预约日常修剪。",
+    "activities": "带上正面和侧面参考图，剪之前确认保留多长。",
+    "tip": "在地图里搜索「Main」，请核对улица Евфросиньи Полоцкой, 3。",
+    "price": "按理发师和项目报价，预约时确认。",
+    "address": "улица Евфросиньи Полоцкой, 3，明斯克",
+    "russianAddress": "улица Евфросиньи Полоцкой, 3, Минск",
+    "destination": "Main, улица Евфросиньи Полоцкой, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/main/87457195472/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/main/87457195472/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/main/87457195472/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Black Barrel 男士理发",
+    "category": "理发",
+    "place": "улица Академика Купревича, 3",
+    "originalTitle": "",
+    "image": "./media/city-156858577810.webp",
+    "summary": "库普列维奇院士街一楼，想修短发或整理鬓角可以预约。",
+    "activities": "预约时区分单剪和含修须的套餐。",
+    "tip": "在地图里搜索「Black Barrel」，请核对улица Академика Купревича, 3。",
+    "price": "按理发师和项目报价，预约时确认。",
+    "address": "улица Академика Купревича, 3 · этаж 1，明斯克",
+    "russianAddress": "улица Академика Купревича, 3 · этаж 1, Минск",
+    "destination": "Black Barrel, улица Академика Купревича, 3, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/black_barrel/156858577810/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/black_barrel/156858577810/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/black_barrel/156858577810/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "True Hair Studio 发型工作室",
+    "category": "理发",
+    "place": "улица Жореса Алфёрова, 14",
+    "originalTitle": "",
+    "image": "./media/city-214630505750.webp",
+    "summary": "若列斯·阿尔费罗夫街的发型工作室，适合提前沟通造型。",
+    "activities": "做染发前发一张自然光下的发色照，询问材料费和耗时。",
+    "tip": "在地图里搜索「True Hair Studio」，请核对улица Жореса Алфёрова, 14。",
+    "price": "按理发师和项目报价，预约时确认。",
+    "address": "улица Жореса Алфёрова, 14 · true hair studio，明斯克",
+    "russianAddress": "улица Жореса Алфёрова, 14 · true hair studio, Минск",
+    "destination": "True Hair Studio, улица Жореса Алфёрова, 14, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/true_hair_studio/214630505750/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/true_hair_studio/214630505750/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/true_hair_studio/214630505750/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Gents 男士理发",
+    "category": "理发",
+    "place": "улица Маяковского, 11",
+    "originalTitle": "",
+    "image": "./media/city-215669901909.webp",
+    "summary": "马雅可夫斯基街 11 号，入口在楼的端头，找 198 室。",
+    "activities": "想做渐变可以先确定两侧最短的毫米数。",
+    "tip": "在地图里搜索「Gents」，请核对улица Маяковского, 11。",
+    "price": "按理发师和项目报价，预约时确认。",
+    "address": "улица Маяковского, 11 · отдельный вход в торце здания, помещение 198，明斯克",
+    "russianAddress": "улица Маяковского, 11 · отдельный вход в торце здания, помещение 198, Минск",
+    "destination": "Gents, улица Маяковского, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/gents/215669901909/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/gents/215669901909/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/gents/215669901909/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Retro Art 男士理发",
+    "category": "理发",
+    "place": "улица Притыцкого, 105",
+    "originalTitle": "",
+    "image": "./media/city-142486932907.webp",
+    "summary": "普里季茨基街 105 号的男士沙龙，适合下课后约剪发。",
+    "activities": "预约时选好理发师，再确认洗剪和造型是否一起计价。",
+    "tip": "在地图里搜索「Retro Art Men's Salon」，请核对улица Притыцкого, 105。",
+    "price": "按理发师和项目报价，预约时确认。",
+    "address": "улица Притыцкого, 105，明斯克",
+    "russianAddress": "улица Притыцкого, 105, Минск",
+    "destination": "Retro Art Men's Salon, улица Притыцкого, 105, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/retro_art_men_s_salon/142486932907/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/retro_art_men_s_salon/142486932907/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/retro_art_men_s_salon/142486932907/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "5 Элемент 家电数码店",
+    "category": "购物",
+    "place": "проспект Независимости, 117",
+    "originalTitle": "",
+    "image": "./media/city-1212612455.webp",
+    "summary": "独立大道 117 号，宿舍添置小家电时可以来比较实物。",
+    "activities": "买电器前量好桌面空间，并核对宿舍对用电功率的要求。",
+    "tip": "在地图里搜索「5 Элемент」，请核对проспект Независимости, 117。",
+    "price": "按型号和配置定价，以下单时为准。",
+    "address": "проспект Независимости, 117，明斯克",
+    "russianAddress": "проспект Независимости, 117, Минск",
+    "destination": "5 Элемент, проспект Независимости, 117, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/5_element/1212612455/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/5_element/1212612455/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/5_element/1212612455/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "I-Store 数码店",
+    "category": "购物",
+    "place": "улица Ленина, 5",
+    "originalTitle": "",
+    "image": "./media/city-126488632510.webp",
+    "summary": "列宁街 5 号的数码门店，适合看设备与配件。",
+    "activities": "选充电器时带上设备型号，核对接口、功率和保修范围。",
+    "tip": "在地图里搜索「I-Store」，请核对улица Ленина, 5。",
+    "price": "按型号和配置定价，以下单时为准。",
+    "address": "улица Ленина, 5，明斯克",
+    "russianAddress": "улица Ленина, 5, Минск",
+    "destination": "I-Store, улица Ленина, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/i_store/126488632510/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/i_store/126488632510/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/i_store/126488632510/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Электросила 电器店",
+    "category": "购物",
+    "place": "Красная улица, 22",
+    "originalTitle": "",
+    "image": "./media/city-125776548220.webp",
+    "summary": "红街 22 号 На Росстанях 内，可顺路比较家用电器。",
+    "activities": "购买大件前先把配送、上楼和安装费用分开问清。",
+    "tip": "在地图里搜索「Электросила」，请核对Красная улица, 22。",
+    "price": "按型号和配置定价，以下单时为准。",
+    "address": "Красная улица, 22 · На Росстанях，明斯克",
+    "russianAddress": "Красная улица, 22 · На Росстанях, Минск",
+    "destination": "Электросила, Красная улица, 22, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/elektrosila/125776548220/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/elektrosila/125776548220/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/elektrosila/125776548220/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "TechOutlet 数码店",
+    "category": "购物",
+    "place": "улица Веры Хоружей, 32А, корп. 4",
+    "originalTitle": "",
+    "image": "./media/city-168800590756.webp",
+    "summary": "薇拉·霍鲁热街 32А 第四栋，进一楼找 12 号办公室。",
+    "activities": "下午两点到三点午休，出发前确认机器成色和保修。",
+    "tip": "在地图里搜索「TechOutlet」，请核对улица Веры Хоружей, 32А, корп. 4。",
+    "price": "按型号和配置定价，以下单时为准。",
+    "address": "улица Веры Хоружей, 32А, корп. 4 · этаж 1, офис 12，明斯克",
+    "russianAddress": "улица Веры Хоружей, 32А, корп. 4 · этаж 1, офис 12, Минск",
+    "destination": "TechOutlet, улица Веры Хоружей, 32А, корп. 4, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/techoutlet/168800590756/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/techoutlet/168800590756/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/techoutlet/168800590756/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "E2.by 电脑外设店",
+    "category": "购物",
+    "place": "Сторожовская улица, 8",
+    "originalTitle": "",
+    "image": "./media/city-238221847350.webp",
+    "summary": "斯托罗若夫街 8 号，适合找键盘等电脑配件。",
+    "activities": "买键盘时确认键帽上的语言布局、连接方式和系统兼容性。",
+    "tip": "在地图里搜索「E2.by」，请核对Сторожовская улица, 8。",
+    "price": "按型号和配置定价，以下单时为准。",
+    "address": "Сторожовская улица, 8，明斯克",
+    "russianAddress": "Сторожовская улица, 8, Минск",
+    "destination": "E2.by, Сторожовская улица, 8, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/e2_by/238221847350/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/e2_by/238221847350/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/e2_by/238221847350/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Mooon 影院 · Dana Mall",
+    "category": "演出博物馆",
+    "place": "улица Петра Мстиславца, 11",
+    "originalTitle": "",
+    "image": "./media/city-112853648034.webp",
+    "summary": "逛完 Dana Mall 可直接上三楼看电影。",
+    "activities": "买票时看清场次语言和字幕，商场一楼有甜品店。",
+    "tip": "在地图里搜索「Mooon」，请核对улица Петра Мстиславца, 11。",
+    "price": "按影片、场次和座位区计价。",
+    "address": "улица Петра Мстиславца, 11 · этаж 3，明斯克",
+    "russianAddress": "улица Петра Мстиславца, 11 · этаж 3, Минск",
+    "destination": "Mooon, улица Петра Мстиславца, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mooon/112853648034/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/mooon/112853648034/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/mooon/112853648034/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Mooon 影院 · 托尔斯泰街",
+    "category": "演出博物馆",
+    "place": "улица Льва Толстого, 1",
+    "originalTitle": "",
+    "image": "./media/city-241177549614.webp",
+    "summary": "列夫·托尔斯泰街 1 号三楼的影院，适合在火车站一带约电影。",
+    "activities": "两家 Mooon 容易选错，下单前核对街道和放映厅。",
+    "tip": "在地图里搜索「Mooon」，请核对улица Льва Толстого, 1。",
+    "price": "按影片、场次和座位区计价。",
+    "address": "улица Льва Толстого, 1 · этаж 3，明斯克",
+    "russianAddress": "улица Льва Толстого, 1 · этаж 3, Минск",
+    "destination": "Mooon, улица Льва Толстого, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/mooon/241177549614/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/mooon/241177549614/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/mooon/241177549614/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Silver Screen 影院 · 胜利者大道",
+    "category": "演出博物馆",
+    "place": "проспект Победителей, 84",
+    "originalTitle": "",
+    "image": "./media/city-226620865150.webp",
+    "summary": "胜利者大道 84 号二楼，可以安排在附近逛街之后看场电影。",
+    "activities": "比较场次时顺便看座位分区和影厅，票价会有区别。",
+    "tip": "在地图里搜索「Silver Screen」，请核对проспект Победителей, 84。",
+    "price": "按影片、场次和座位区计价。",
+    "address": "проспект Победителей, 84 · этаж 2，明斯克",
+    "russianAddress": "проспект Победителей, 84 · этаж 2, Минск",
+    "destination": "Silver Screen, проспект Победителей, 84, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/silver_screen/226620865150/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/silver_screen/226620865150/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/silver_screen/226620865150/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "乌戈·查韦斯公园",
+    "category": "景点公园",
+    "place": "парк имени Уго Чавеса",
+    "originalTitle": "",
+    "image": "./media/city-5783398530.webp",
+    "summary": "想换条散步路线，可以到这座以查韦斯命名的公园走走。",
+    "activities": "和同学约好地图上的具体碰头点，冬天尽量赶在日落前散步。",
+    "tip": "在地图里搜索「Парк имени Уго Чавеса」，请核对парк имени Уго Чавеса。",
+    "price": "园内收费项目以现场标示为准。",
+    "address": "парк имени Уго Чавеса，明斯克",
+    "russianAddress": "парк имени Уго Чавеса, Минск",
+    "destination": "Парк имени Уго Чавеса, парк имени Уго Чавеса, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/park_imeni_ugo_chavesa/5783398530/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/park_imeni_ugo_chavesa/5783398530/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/park_imeni_ugo_chavesa/5783398530/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Lakeside 湖畔公园",
+    "category": "景点公园",
+    "place": "Советский район",
+    "originalTitle": "",
+    "image": "./media/city-14863508822.webp",
+    "summary": "苏维埃区的户外休闲点，有锻炼区和儿童游乐设施。",
+    "activities": "沿水边走走再去活动区，野餐前先看现场对明火的规定。",
+    "tip": "在地图里搜索「Лэйксайд Парк」，请核对Советский район。",
+    "price": "园内收费项目以现场标示为准。",
+    "address": "Советский район，明斯克",
+    "russianAddress": "Советский район, Минск",
+    "destination": "Лэйксайд Парк, Советский район, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/leyksayd_park/14863508822/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/leyksayd_park/14863508822/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/leyksayd_park/14863508822/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Беларусбанк 列宁街兑换点",
+    "category": "生活服务",
+    "place": "улица Ленина, 5",
+    "originalTitle": "",
+    "image": "./media/city-1001087293.webp",
+    "summary": "列宁街 5 号的银行网点，认准 510/132 分部。",
+    "activities": "先确认柜台是否有需要的币种，再取号排队。",
+    "tip": "在地图里搜索「Беларусбанк」，请核对улица Ленина, 5。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "улица Ленина, 5 · отдел №510/132，明斯克",
+    "russianAddress": "улица Ленина, 5 · отдел №510/132, Минск",
+    "destination": "Беларусбанк, улица Ленина, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/belarusbank/1001087293/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/belarusbank/1001087293/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/belarusbank/1001087293/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "РРБ 银行 · Замок",
+    "category": "生活服务",
+    "place": "проспект Победителей, 65",
+    "originalTitle": "",
+    "image": "./media/city-146530012400.webp",
+    "summary": "Замок 商场一楼的银行网点，购物时可以顺路咨询兑换业务。",
+    "activities": "先看柜台牌价和可用币种，别按商场关门时间安排。",
+    "tip": "在地图里搜索「Банк РРБ」，请核对проспект Победителей, 65。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "проспект Победителей, 65 · этаж 1，明斯克",
+    "russianAddress": "проспект Победителей, 65 · этаж 1, Минск",
+    "destination": "Банк РРБ, проспект Победителей, 65, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/bank_rrb/146530012400/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/bank_rrb/146530012400/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/bank_rrb/146530012400/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Белинвестбанк 切乔特街网点",
+    "category": "生活服务",
+    "place": "улица Яна Чечота, 11",
+    "originalTitle": "",
+    "image": "./media/city-1316464950.webp",
+    "summary": "扬·切乔特街 11 号一楼，适合附近居民办理日常银行业务。",
+    "activities": "专程办卡前问清该网点是否受理外国学生的业务。",
+    "tip": "在地图里搜索「Белинвестбанк」，请核对улица Яна Чечота, 11。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "улица Яна Чечота, 11 · этаж 1，明斯克",
+    "russianAddress": "улица Яна Чечота, 11 · этаж 1, Минск",
+    "destination": "Белинвестбанк, улица Яна Чечота, 11, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/belinvestbank/1316464950/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/belinvestbank/1316464950/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/belinvestbank/1316464950/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Технобанк 托尔斯泰街兑换点",
+    "category": "生活服务",
+    "place": "улица Льва Толстого, 1",
+    "originalTitle": "",
+    "image": "./media/city-218262056089.webp",
+    "summary": "托尔斯泰街 1 号一楼，适合在车站附近查询现金汇率。",
+    "activities": "一天有多次短休，出发前展开营业时间看下一段开放时段。",
+    "tip": "在地图里搜索「Технобанк」，请核对улица Льва Толстого, 1。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "улица Льва Толстого, 1 · этаж 1，明斯克",
+    "russianAddress": "улица Льва Толстого, 1 · этаж 1, Минск",
+    "destination": "Технобанк, улица Льва Толстого, 1, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tekhnobank/218262056089/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/tekhnobank/218262056089/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/tekhnobank/218262056089/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Беларусбанк 火车站兑换点",
+    "category": "生活服务",
+    "place": "Привокзальная площадь, 5",
+    "originalTitle": "",
+    "image": "./media/city-1797548820.webp",
+    "summary": "站前广场 5 号负一层，夜车抵达后可以先到这里看柜台。",
+    "activities": "地图标为全天开放，夜间仍可能有交接班或临时暂停。",
+    "tip": "在地图里搜索「Беларусбанк」，请核对Привокзальная площадь, 5。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "Привокзальная площадь, 5 · этаж -1，明斯克",
+    "russianAddress": "Привокзальная площадь, 5 · этаж -1, Минск",
+    "destination": "Беларусбанк, Привокзальная площадь, 5, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/belarusbank/1797548820/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/belarusbank/1797548820/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/belarusbank/1797548820/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
+  },
+  {
+    "title": "Технобанк ЦУМ 兑换点",
+    "category": "生活服务",
+    "place": "проспект Независимости, 54",
+    "originalTitle": "",
+    "image": "./media/city-1279124388.webp",
+    "summary": "独立大道 54 号的中央百货内，逛街时可以顺路换现金。",
+    "activities": "柜台有午休和短休，先看时段再排队。",
+    "tip": "在地图里搜索「Технобанк」，请核对проспект Независимости, 54。",
+    "price": "汇率及手续费以办理时的柜台公示为准。",
+    "address": "проспект Независимости, 54 · ЦУМ Минск，明斯克",
+    "russianAddress": "проспект Независимости, 54 · ЦУМ Минск, Минск",
+    "destination": "Технобанк, проспект Независимости, 54, Минск, Беларусь",
+    "yandex": "https://yandex.by/maps/org/tekhnobank/1279124388/",
+    "sources": [
+      [
+        "Yandex Maps · 地址与营业信息",
+        "https://yandex.by/maps/org/tekhnobank/1279124388/"
+      ],
+      [
+        "封面 · Yandex Maps 场地相册",
+        "https://yandex.by/maps/org/tekhnobank/1279124388/gallery/"
+      ]
+    ],
+    "originals": [],
+    "gallery": []
   }
 ];

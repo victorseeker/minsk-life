@@ -33,7 +33,7 @@
  bell.id='inbox-bell';bell.hidden=true;bell.type='button';
  bell.innerHTML='<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 0 0-12 0c0 6-3 6-3 8h18c0-2-3-2-3-8M10 20q2 3 4 0M12 2v1"/></svg><span hidden></span>';
  group.before(bell);
- let current=null,seq=0;
+ let current=null,seq=0,applied=false;
  function badge(n){
   bell.lastChild.textContent=n>99?'99+':n;
   bell.lastChild.hidden=!n;bell.setAttribute('aria-label','站内通知'+(n?'，'+n+' 条未读':''));
@@ -52,13 +52,14 @@
    const result=await request('/inbox',{});
    if(seq!==version)return;
    badge(result.unread);
+   if(!applied&&result.school){applied=true;applySchool(result.school)}
    if(current!==result.avatar||!$('.account-btn img'))myAvatar(result.avatar);
   }catch{}
  }
  document.addEventListener('identity',sync);
  setInterval(()=>{if(!document.hidden&&ML.name)sync()},60000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ML.name)sync()});
- const kinds={reply:'回复了你的聊天消息',report:'收到新反馈',resolved:'反馈已处理',suggestion:'有新的地点推荐',live:'推荐地点已上线',rejected:'推荐地点未收录或已撤下'};
+ const kinds={comment:'回复了你的地点评论',reply:'回复了你的聊天消息',report:'收到新反馈',resolved:'反馈已处理',suggestion:'有新的地点推荐',live:'推荐地点已上线',rejected:'推荐地点未收录或已撤下'};
  bell.onclick=async()=>{
   if(!ML.name)return;
   const d=document.createElement('dialog');d.className='notice-box';
@@ -85,12 +86,17 @@
      try{if(!item.seen)await mark({read:item.id})}catch(e){status.textContent=explain(e);return}
      d.close();
      if(item.kind==='suggestion'){document.querySelector('.account-btn').click();document.querySelector('#queue')?.previousElementSibling.scrollIntoView();return}
-     const href=item.kind==='live'?'./?place=rec-'+item.ref:item.kind==='reply'?'./chat.html#message-'+item.ref:['report','resolved'].includes(item.kind)?'./feedback.html#report-'+item.ref:null;
+     const href=item.kind==='comment'?'./?place='+encodeURIComponent(item.place)+'#comment-'+item.ref:item.kind==='live'?'./?place=rec-'+item.ref:item.kind==='reply'?'./chat.html#message-'+item.ref:['report','resolved'].includes(item.kind)?'./feedback.html#report-'+item.ref:null;
      if(href){location.href=href;document.dispatchEvent(new Event('notice-target'))}
     };
    }
   }catch(e){status.textContent=explain(e)}
  };
+ function applySchool(code){
+  if(!code)return;
+  try{localStorage.setItem('mlSchool',code)}catch{}
+  document.dispatchEvent(new CustomEvent('my-school',{detail:code}));
+ }
  function settings(panel,anchor){
   const block=document.createElement('div');block.className='profile-photo';
   block.innerHTML='<span></span><label>更换头像<input type="file" accept="image/jpeg,image/webp,image/png"></label><button type="button">移除头像</button><p role="status"></p>';
@@ -112,6 +118,23 @@
   }
   input.onchange=()=>{if(input.files[0])save(input.files[0])};
   remove.onclick=()=>save(null);
+  const school=add(block,'div','');school.className='school-settings';
+  school.innerHTML='<label>我的学校<select aria-label="我的学校"><option value="">未设置</option></select></label><label><input type="checkbox">在聊天室显示学校</label><small role="status"></small>';
+  const pick=school.querySelector('select'),show=school.querySelector('input'),note=school.querySelector('small');
+  for(const s of [{code:'BNTU',name:'白俄罗斯国立技术大学'},...window.minskCampuses])pick.add(new Option(s.code+' · '+s.name,s.code));
+  let saved='',shared=false;
+  function paint(){pick.value=saved;pick.disabled=false;show.checked=shared;show.disabled=!saved}
+  pick.disabled=show.disabled=true;
+  request('/inbox',{}).then(r=>{saved=r.school||'';shared=!!r.display;paint()}).catch(e=>note.textContent=explain(e));
+  pick.onchange=show.onchange=async()=>{
+   const code=pick.value,display=!!code&&show.checked;
+   pick.disabled=show.disabled=true;note.textContent='正在保存…';
+   try{
+    await request('/school',{school:code,display});
+    saved=code;shared=display;note.textContent='已保存';++seq;
+    applied=true;applySchool(code||'BNTU');document.dispatchEvent(new Event('profile-change'));
+   }catch(e){note.textContent=explain(e)}finally{paint()}
+  };
   return block;
  }
  window.MLProfiles={avatar,compress,settings};

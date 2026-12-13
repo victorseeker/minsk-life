@@ -288,6 +288,10 @@
     popup.className = 'map-popup';
     const title = document.createElement('strong');
     title.textContent = point.label || place.title;
+    if(place.note.image){
+      const img=new Image();img.src=place.note.image.replace('./media/','./media/cards/');
+      img.className='popup-photo';img.alt='';img.onerror=()=>img.remove();popup.append(img);
+    }
     popup.append(title);
     const description = point.hint || (point.label ? place.title : place.note.address);
     if (description) {
@@ -377,7 +381,15 @@
   }
   updateSchoolLabel();
   schoolChoice.parentElement.hidden = schools.length < 2;
-  schoolChoice.onchange = () => {
+
+  document.addEventListener('my-school',event=>{
+
+    if(!event.detail||!schools.some(s=>s.code===event.detail)||activeSchool.code===event.detail)return;
+    schoolChoice.value=event.detail;
+    changeSchool(false);
+  });
+  schoolChoice.onchange=()=>{changeSchool(true)};
+  function changeSchool(center) {
     const school = schools.find(s => s.code === schoolChoice.value);
     if (!school) return;
     activeSchool = school;
@@ -385,8 +397,8 @@
     campusPlace = places[0] = originPlace(school);
     updateSchoolLabel();
     render();
-    if (map) { map.closePopup(); renderMap(); } else showMap();
-    showCampus();
+    if (map) { map.closePopup(); renderMap(); } else if(center)showMap();
+    if(center||map)showCampus();
   };
   centerButton.addEventListener('click', () => {
     showMap();
