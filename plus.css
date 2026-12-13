@@ -58,3 +58,7 @@ dialog button[aria-label="关闭"]:focus{outline:none;box-shadow:none}
 #map-panel .leaflet-popup-content-wrapper{max-height:calc(max(40dvh,310px) - 28px);overflow:auto;overscroll-behavior:contain}
 @media(max-width:700px){#map-panel #places-map{min-height:310px}}
 @media(max-width:700px){#places-map:has(.map-popup) :is(.leaflet-control-zoom,.map-expand){visibility:hidden}}
+
+#places-map .map-expand{margin:4px 4px 0 0;min-height:32px;padding:0 7px;border-radius:6px;font-size:12px;line-height:1;display:inline-flex;align-items:center;gap:3px;box-shadow:0 1px 4px #0002}
+#places-map .map-expand::before{font-size:15px;margin:0}
+#places-map .map-expand::after{content:"";position:absolute;inset:-4px -4px -8px -4px}
