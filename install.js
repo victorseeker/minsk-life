@@ -19,7 +19,7 @@
   }
   const dialog=document.createElement('dialog');
   dialog.className='ml-modal';
-  dialog.innerHTML='<form method="dialog"><button aria-label="关闭">×</button></form><h2>把 Minsk Life 放到桌面</h2><p><b>iPhone / iPad</b><br>用 Safari 打开，依次点「共享」→「查看更多」→「添加到主屏幕」→「添加」。如果已看到「添加到主屏幕」，可直接点选。</p><p><b>Android</b><br>用 Chrome 打开，点右上角 ⋮，选择「添加到主屏幕」或「安装应用」。</p><p><b>电脑</b><br>在 Chrome 或 Edge 地址栏右侧点击安装图标，也可以在浏览器菜单中查找「安装」。</p><small>微信或小红书里看不到选项？请先用系统浏览器打开。地图和社区需要联网。</small>';
+  dialog.innerHTML='<form method="dialog"><button aria-label="关闭">×</button></form><h2>把 Minsk Life 放到桌面</h2><p><b>iPhone / iPad</b><br>用 Safari 打开，依次点「共享」→「查看更多」→「添加到主屏幕」→「添加」。如果已看到「添加到主屏幕」，可直接点选。</p><p><b>Android</b><br>用 Chrome 打开，点右上角 ⋮，选择「添加到主屏幕」或「安装应用」。</p><p><b>电脑</b><br>在 Chrome 或 Edge 地址栏右侧点击安装图标，也可以在浏览器菜单中查找「安装」。</p>';
   document.body.append(dialog);dialog.onclose=()=>dialog.remove();dialog.showModal();
  };
 })();
