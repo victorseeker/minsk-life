@@ -288,10 +288,6 @@
     popup.className = 'map-popup';
     const title = document.createElement('strong');
     title.textContent = point.label || place.title;
-    if(place.note.image){
-      const img=new Image();img.src=place.note.image.replace('./media/','./media/cards/');
-      img.className='popup-photo';img.alt='';img.onerror=()=>img.remove();popup.append(img);
-    }
     popup.append(title);
     const description = point.hint || (point.label ? place.title : place.note.address);
     if (description) {
