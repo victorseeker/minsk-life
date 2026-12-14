@@ -476,7 +476,7 @@ function trafficPanel(panel){
   refresh.disabled=true;
   status.textContent='正在读取统计…';
   try{
-   const {days,total,uvSince}=await request('/admin',{action:'traffic'});
+   const {days,total}=await request('/admin',{action:'traffic'});
    if(!panel.open||!ML.admin)return;
    const today=days[0];
    const values=[today.views,today.visitors,today.registrations,total];
@@ -491,7 +491,6 @@ function trafficPanel(panel){
     add(row,'td',fmt(item.registrations));
    }
    status.textContent='按明斯克时间统计 · '+today.day;
-   section.querySelector('.stats-note').textContent='每次打开或刷新计一次浏览，同一浏览器每天计一位访客。'+(uvSince?'从 '+uvSince+' 起统计访客并排除已登录的 Victor，首日仅从功能上线时生效。':'')+'「—」表示没有历史数据。';
   }catch(e){status.textContent=explain(e)}
   finally{refresh.disabled=false}
  }
@@ -507,13 +506,12 @@ function openDashboard(){
  <button id="admin" type="button">退出登录</button>
  <button class="panel-close" aria-label="关闭管理面板">×</button></header>
  <p id="admin-status" role="status"></p>
-<div class="admin-links"><a href="./">地点与评论</a><a href="./chat.html">聊天室</a><a href="./board.html">信息板</a><a href="./feedback.html">反馈</a></div>
+<template class="admin-links" style="display:none"></template>
 <section class="ml-stats" aria-label="网站统计">
 <div><h2>网站统计</h2><button type="button">刷新</button></div>
 <p role="status"></p>
 <dl><div><dt>今日浏览量</dt><dd>—</dd></div><div><dt>今日访客</dt><dd>—</dd></div><div><dt>今日注册</dt><dd>—</dd></div><div><dt>累计注册</dt><dd>—</dd></div></dl>
 <details><summary>近 30 天每日数据</summary>
-<p class="stats-note"></p>
 <table><thead><tr><th>日期</th><th>浏览量</th><th>访客数</th><th>注册人数</th></tr></thead><tbody></tbody></table></details>
 </section>
 <h2>用户管理</h2>
