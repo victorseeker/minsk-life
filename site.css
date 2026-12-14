@@ -76,7 +76,9 @@ button { cursor: pointer; }
 .search-icon { width: 13px; height: 13px; flex: none; border: 1.5px solid var(--muted); border-radius: 50%; position: relative; }
 .search-icon::after { position: absolute; content: ""; width: 6px; height: 1.5px; background: var(--muted); transform: rotate(45deg); right: -5px; bottom: -3px; }
 .search input { min-width: 0; width: 100%; min-height: 44px; padding: 0 4px; border: 0; color: var(--ink); background: transparent; font-size: .9rem; }
-.search input:focus { outline: none; box-shadow: inset 0 -2px var(--muted); }
+.search { border-radius: 12px; transition: border-color .16s; }
+.search:focus-within { border-color: var(--accent); }
+.search #query, .search #query:focus { appearance: none; -webkit-appearance: none; border: 0; border-radius: 0; outline: none; box-shadow: none; font-size: 16px; }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .count { margin: 17px 0 21px; color: var(--muted); font-size: .77rem; }
 
