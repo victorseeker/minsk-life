@@ -417,6 +417,7 @@ function applyCommunity(data){
 onlyOpen.onchange=()=>{render();document.dispatchEvent(new Event('minsk-category-change'))};
 let prevOpen='';
 document.addEventListener('clock-refresh',()=>{
+ refreshOutings();
  if(!onlyOpen.checked)return;
  const time=localMinutes(new Date());
  const sig=mapData.entries.filter(p=>matchesOpen(p.id,time)).map(p=>p.id).join();
@@ -493,7 +494,18 @@ const outingCategories = new Set([
   '餐厅', '中餐厅', '咖啡与烘焙', '景点公园', '演出博物馆',
   '游乐体验', '运动体验', '聚会娱乐', '酒吧与夜店'
 ]);
-let outingChoices = [];
+function refreshOutings(now=localMinutes(new Date())){
+  const term=query.value.trim().toLocaleLowerCase();
+  const pool=notes.filter(note=>outingCategories.has(note.category) &&
+    (selectedCategory==='全部'||selectedCategory===note.category) &&
+    note.title.toLocaleLowerCase().includes(term) && !/成人演出|18\s*[+＋]/.test(note.title) &&
+    businessState(window.minskHours[placesByTitle.get(note.title)?.id],now)[0]==='open');
+  const button=document.getElementById('surprise');
+  button.disabled=!pool.length;
+  button.title=pool.length?'随机选一个营业中的吃喝玩乐地点':'当前筛选下暂无营业中的吃喝玩乐地点';
+  button.setAttribute('aria-label','随机去哪儿 · '+button.title);
+  return pool;
+}
 function render() {
   const term = query.value.trim().toLocaleLowerCase();
   updateCounts();
@@ -515,11 +527,7 @@ function render() {
   coverLoader?.disconnect();
   cards.replaceChildren(...shown.map(makeCard));
   count.textContent = results.length + ' 个地点';
-  outingChoices = results.filter(note => outingCategories.has(note.category) &&
-    !/成人演出|18\s*[+＋]/.test(note.title));
-  const surprise = document.getElementById('surprise');
-  surprise.disabled = !outingChoices.length;
-  surprise.title = surprise.disabled ? '当前筛选中没有吃喝玩乐地点' : '随机选一个吃喝玩乐地点';
+  refreshOutings(localTime);
   empty.hidden = results.length !== 0;
   empty.textContent=onlyOpen.checked?'暂无符合条件的营业中地点，可关闭筛选查看时间待核实的地点。':'没有匹配结果，试试标题里的关键词。';
 }

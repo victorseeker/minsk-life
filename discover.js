@@ -2,6 +2,7 @@
  const random=document.querySelector('#surprise');
  let last;
  random.onclick=()=>{
+  const outingChoices=refreshOutings();
   if(!outingChoices.length)return;
   const pool=outingChoices.length>1?outingChoices.filter(note=>note!==last):outingChoices;
   last=pool[Math.floor(Math.random()*pool.length)];
