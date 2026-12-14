@@ -325,12 +325,12 @@ const scores=new Map();
 const curatorCount=notes.length;
 const budgets={
  'bntu-canteen':'2025 年午餐 7.56','bntu-esh-pi':'人均 7–10','bntu-vasilki':'人均约 10',
- 'chinese-tang-house':'人均 30–60','chinese-nihao':'自助参考 30','chinese-kungfu':'每位约 29 以内',
- 'chinese-yangtze':'人均 40–55','chinese-malatang':'每 100 克 6','kuhmistr':'人均 40–50','kamyanitsa':'人均 50–100',
+ 'chinese-tang-house':'人均 30–60','chinese-nihao':'自助参考 30','chinese-kungfu':'每位约 30 以内',
+ 'chinese-yangtze':'人均 40–55','kuhmistr':'人均 40–50','kamyanitsa':'人均 50–100',
  'brovar':'人均 100–150','lido':'人均 10–25','student-tempo':'人均 12–18','student-padthai':'乌冬 14',
  'student-mirage':'人均 10–25','student-mama':'薄饼 12.80','student-doner':'肉卷 10.50','student-mak':'汉堡 4.20',
  'student-dodo':'人均约 17','student-burger':'人均 5–9','more-rest117':'人均 20–50','more-fulong':'人均 20–40',
- 'more-letbe':'人均 20–30','more-ptea':'人均 9–16','more-planetspa':'背部按摩 80','more-mega':'单次 20',
+ 'more-letbe':'人均 20–30','more-ptea':'人均 9–16','more-planetspa':'背部按摩 80',
  'student-happy':'人均 6–22','student-red':'人均 10–15','student-coffeem':'人均 20 起'
 };
 function matchesOpen(id,now){
