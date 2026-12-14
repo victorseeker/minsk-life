@@ -3,7 +3,7 @@
   const places = entries.map(entry => ({ ...entry, note: notesByTitle.get(entry.title) }));
   const bntu = places.find(place => place.id === campus.id);
   function originPlace(school) {
-    if (school === schools[0]) return bntu;
+    if (school === schools[0]&&!school.custom) return bntu;
     const {code,name,address,coordinates,source} = school;
     return {id:code,title:code+' · '+name,points:[{coordinates,source}],note:{category:'校园',address}};
   }
@@ -84,7 +84,7 @@
   };
 
   function markerType(place) {
-    return venueTypes[place.id] ?? categoryTypes[place.note.category] ?? 'outdoors';
+    return (window.editedIcons?.has(place.note.category)?categoryTypes[place.note.category]:null) ?? venueTypes[place.id] ?? categoryTypes[place.note.category] ?? 'outdoors';
   }
 
   function markerSymbol(type) {
@@ -94,6 +94,9 @@
   }
 
   const legend = document.querySelector('#map-legend');
+  window.mapIcons=categoryTypes;
+  function buildLegend(){
+  legend.replaceChildren();
   for (const category of placeCategories) {
     const type = categoryTypes[category];
     const item = document.createElement('li');
@@ -111,6 +114,15 @@
     legend.append(item);
   }
 
+  }
+  buildLegend();
+  document.addEventListener('studio-map',()=>{
+    buildLegend();routeCache.clear();
+    schoolChoice.replaceChildren(...schools.map(s=>new Option(s.code+' · '+s.name,s.code)));
+    campusPlace=places[0]=originPlace(activeSchool);
+    updateSchoolLabel();updateCounts();
+    if(map){map.closePopup();renderMap()}
+  });
   function button(label, handler) {
     const element = document.createElement('button');
     element.type = 'button';

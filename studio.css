@@ -1,0 +1,17 @@
+#dashboard .studio .studio-area{padding-top:12px;min-width:0}
+#dashboard .studio .studio-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px}
+#dashboard .studio .studio-row strong{flex:1;min-width:5em}
+#dashboard .studio .studio-row select{width:auto;margin:0;max-width:8em;padding:8px}
+#dashboard .studio img{display:block;width:100%;height:128px;object-fit:contain;background:var(--wash);border-radius:10px;margin-bottom:10px}
+#dashboard .studio button{width:auto;margin:3px;background:transparent;color:var(--accent);border:1px solid var(--rule);font:600 14px/1.4 system-ui;padding:9px 12px;cursor:pointer}
+#dashboard .studio button:disabled{opacity:.35}
+#dashboard .studio .studio-save{display:block;width:100%;margin:16px 0 0;background:var(--accent);color:var(--paper);border:0;padding:12px}
+#dashboard .studio label:has(input[type=checkbox]){display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;cursor:pointer}
+#dashboard .studio input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--accent)}
+.studio [role=status]:empty{display:none}
+.studio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(148px,100%),1fr));gap:8px}
+.studio-grid article{margin:0}
+.studio-intro{color:var(--muted);line-height:1.65;max-width:38em;overflow-wrap:anywhere}
+.no-comments #comments,.no-chat a[href="./chat.html"],.no-board a[href="./board.html"],.chat-page.no-chat main>:not(nav,.page-title,.closed-area),.board-page.no-board main>:not(nav,.page-title,.closed-area){display:none!important}
+.closed-area{padding:24px;background:var(--wash);color:var(--muted);border-radius:12px;text-align:center}
+.hero-copy .studio-intro{margin:14px auto 0;text-align:center}

@@ -19,7 +19,7 @@ function showDaily(claimed=false){
  if(!dailyClaim)return;
  dailyClaim.hidden=!ML.name||ML.admin;
  dailyClaim.disabled=claimed;
- dailyClaim.querySelector('span').textContent=claimed?'今日已签到':'签到 +1 金币';
+ dailyClaim.querySelector('span').textContent=claimed?'今日已签到':'签到 +'+MLStudio.rules.daily+' 金币';
  claimNotice.textContent='';
 }
 const balance=$('.coin-count');
@@ -45,7 +45,7 @@ async function refreshWallet(claim=false){
   showDaily(info.claimed);
   if(info.earned&&claimNotice){
    clearTimeout(claimTimer);
-   claimNotice.textContent='已领取 1 金币';
+   claimNotice.textContent='已领取 '+info.entries[0].delta+' 金币';
    claimTimer=setTimeout(()=>{claimNotice.textContent=''},3000);
   }
  }catch(err){
@@ -65,8 +65,8 @@ function identity(){
  for(const el of all('.auth-gate'))el.hidden=!!name;
  if(!ML.admin)$('#dashboard')?.close();
  if($('#listings')){
-  $('#listing-form button[type=submit]').textContent=ML.admin?'免费发布':'发布 · 10 金币';
-  $('.cost-info').textContent=ML.admin?'管理员免费发布':'每条 10 金币';
+  $('#listing-form button[type=submit]').textContent=ML.admin?'免费发布':'发布 · '+MLStudio.rules.cost+' 金币';
+  $('.cost-info').textContent=ML.admin?'管理员免费发布':'每条 '+MLStudio.rules.cost+' 金币';
   readBoard();
  }
  refreshWallet();
@@ -93,6 +93,7 @@ function account(){
  d.querySelector('.close-auth').onclick=()=>d.close();
  d.onclose=()=>d.remove();
  let register=false,renaming=false;
+ if(!ML.name&&!MLStudio.flags.register)swap.hidden=true;
  const rename=d.querySelector('.rename-btn');
  const photo=ML.name?MLProfiles.settings(d,title):null;
  const redeem=add(d,'details','');redeem.className='redeem';
@@ -306,8 +307,8 @@ if($('#listings')){
  f.onsubmit=async e=>{
   e.preventDefault();
   if(send.disabled)return;
-  const payload={section,picture:photo,...Object.fromEntries(new FormData(f))};
-  if(!ML.admin&&!confirm('确认花费 10 金币发布这条信息？撤下不退还金币。'))return;
+  const payload={section,cost:MLStudio.rules.cost,picture:photo,...Object.fromEntries(new FormData(f))};
+  if(!ML.admin&&!confirm('确认花费 '+payload.cost+' 金币发布这条信息？撤下不退还金币。'))return;
   const draft=JSON.stringify(payload);
   if(draft!==previous){publishKey=crypto.randomUUID();previous=draft}
   $('#post-error').textContent='';send.disabled=picker.disabled=true;
@@ -325,6 +326,7 @@ async function updates(){
  try{
   const data=await request('/updates');
   if(seq!==publicSeq)return;
+  MLStudio.apply(data.settings);
   for(const pin of all('.pin')){
    pin.hidden=!data.pin;
    if(!data.pin){pin.replaceChildren();continue}
@@ -345,7 +347,7 @@ async function updates(){
    if(row.place.startsWith('rec-')){const r=data.recs.find(x=>'rec-'+x.id===row.place);if(r)Object.assign(r,v)}
   }
   for(const rec of data.recs)document.dispatchEvent(new CustomEvent('approved',{detail:rec}));
-  if($('#cards'))applyCommunity(data);
+  if($('#cards')){applyCommunity(data);MLStudio.catalog()}
   if($('#reports')&&data.recs.length)ML.load();
  }catch(err){if($('#dashboard')&&ML.admin)$('#admin-status').textContent=explain(err)}
 }
@@ -506,7 +508,7 @@ function openDashboard(){
  <button id="admin" type="button">退出登录</button>
  <button class="panel-close" aria-label="关闭管理面板">×</button></header>
  <p id="admin-status" role="status"></p>
-<template class="admin-links" style="display:none"></template>
+
 <section class="ml-stats" aria-label="网站统计">
 <div><h2>网站统计</h2><button type="button">刷新</button></div>
 <p role="status"></p>

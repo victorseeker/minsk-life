@@ -30,13 +30,16 @@
     const b=add(actions,'button','复制码 '+code);
     b.onclick=async()=>{try{await navigator.clipboard.writeText(code);b.textContent='已复制 '+code}catch{prompt('复制优惠码',code)}};
    }
-   link(actions,'查看原文',url);
+   if(url)link(actions,'查看原文',url);
   }
+  const manual=MLStudio.deals.filter(d=>d.expires>now);
+  if(manual.length)headline.textContent=manual[0].brand+' · '+manual[0].title;
+  for(const d of manual)card(d.brand+' · 至 '+fmt(d.expires),d.title,d.detail,d.code,d.url);
   for(const [name,text,code] of deals)card('Dodo Pizza · 明斯克时间',name,text,code,rule);
   if(items.length){
    add(body,'h4','近期消息');add(body,'p','来自品牌官方频道，按发布时间展示。优惠是否仍有效、参与门店和使用条件请看原文。');
    for(const i of items)card(brands[i.brand]+' · '+fmt(i.start)+' 发布',i.title,i.detail,i.code,'https://t.me/'+i.brand+'/'+i.id);
-  }else if(!deals.length)add(body,'p','暂未发现新优惠，可以直接查看品牌官方频道。');
+  }else if(!deals.length&&!manual.length)add(body,'p','暂未发现新优惠，可以直接查看品牌官方频道。');
   const foot=add(body,'footer','');
   for(const [brand,name] of Object.entries(brands))link(foot,name,'https://t.me/'+brand);
   const ok=feed.filter(c=>now-c.checked<6*3600000);
@@ -48,7 +51,7 @@
   try{const data=await ML.request('/offers');feed=data.channels;offset=data.now-Date.now();failed=false;last=Date.now()}
   catch{failed=true}finally{busy=false;draw()}
  }
- draw();sync();
+ document.addEventListener('studio-deals',draw);draw();sync();
  box.ontoggle=()=>{if(box.open){draw();sync()}};
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
  setInterval(()=>{if(!document.hidden)sync()},900000);

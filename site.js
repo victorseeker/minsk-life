@@ -546,6 +546,7 @@ function toggleCategory(category) {
   selectCategory(selectedCategory === category ? '全部' : category);
 }
 
+function buildFilters(){filters.replaceChildren();
 for (const label of ['全部', ...placeCategories]) {
   const button = document.createElement('button');
   button.type = 'button';
@@ -556,6 +557,8 @@ for (const label of ['全部', ...placeCategories]) {
   filters.append(button);
 }
 
+}
+buildFilters();
 query.addEventListener('input', render);
 render();
 

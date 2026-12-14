@@ -48,7 +48,7 @@ async function request(path,body){
  if(response.status===403)throw Error('账号已停用或没有操作权限');
  if(response.status===409||response.status===400){
   const details=await response.json().catch(()=>({}));
-  const reason={CODE_EXISTS:'该兑换码已使用过，请换一个',BAD_CODE:'兑换码无效、已过期或已停用',ALREADY_CLAIMED:'你已经领取过这个兑换码了',BAD_PASSWORD:'当前密码不正确',INSUFFICIENT:'金币不足，发布需要 10 金币。每天签到可领 1 金币。',STALE_BALANCE:'余额已变化，请核对最新余额后再修改。',REMOVED:'该信息已被撤下，请重新填写。',RELOAD:'请刷新页面后再发布。'}[details.error];
+  const reason={CODE_EXISTS:'该兑换码已使用过，请换一个',BAD_CODE:'兑换码无效、已过期或已停用',ALREADY_CLAIMED:'你已经领取过这个兑换码了',BAD_PASSWORD:'当前密码不正确',CLOSED:'此功能暂时关闭',INVALID_SETTING:'请检查填写的内容或图片格式',STALE_SETTING:'设置已变更，请刷新后重试',PRICE_CHANGED:'发布费用已调整，请刷新后重新确认',INSUFFICIENT:'金币不足，发布需要 '+MLStudio.rules.cost+' 金币。',STALE_BALANCE:'余额已变化，请核对最新余额后再修改。',REMOVED:'该信息已被撤下，请重新填写。',RELOAD:'请刷新页面后再发布。'}[details.error];
   if(reason)throw Error(reason);
  }
  if(response.status===409)throw Error((path==='/register'||path==='/rename')?'用户名已被使用':path==='/messages'?'原消息已移除，请取消回复':'已有同名地点或记录已更新，请刷新');

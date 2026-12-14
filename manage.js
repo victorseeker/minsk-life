@@ -1,7 +1,8 @@
 window.setupManage=panel=>{
  const {request,add,explain}=ML;
  const box=document.createElement('div');box.className='manage-tools';
- panel.querySelector('.admin-links').after(box);
+ panel.querySelector('#admin-status').after(box);
+ MLStudio.controls(box);
  const vouchers=add(box,'details','');vouchers.className='vouchers';
  vouchers.innerHTML=`<summary>金币兑换码</summary>
  <form><label>自定义兑换码<input name="code" placeholder="输入要分享的兑换码" required maxlength="48" autocomplete="off"></label>
@@ -116,7 +117,7 @@ window.setupManage=panel=>{
   try{
    const r=await admin({...data,action:'savePlace',id:pick.value,revision,lat:Number(data.lat),lng:Number(data.lng)});
    status.textContent='已保存，正在更新目录…';
-   try{applyCommunity(await request('/updates'));options(r.id);fill();status.textContent='已发布到目录和地图'}
+   try{const updated=await request('/updates');MLStudio.apply(updated.settings);applyCommunity(updated);MLStudio.catalog();options(r.id);fill();status.textContent='已发布到目录和地图'}
    catch{status.textContent='已保存，请刷新页面查看'}
   }catch(e){status.textContent=explain(e)}finally{save.disabled=false}
  };

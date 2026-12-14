@@ -121,7 +121,7 @@
   const school=add(block,'div','');school.className='school-settings';
   school.innerHTML='<label>我的学校<select aria-label="我的学校"><option value="">未设置</option></select></label><label><input type="checkbox">在聊天室显示学校</label><small role="status"></small>';
   const pick=school.querySelector('select'),show=school.querySelector('input'),note=school.querySelector('small');
-  for(const s of [{code:'BNTU',name:'白俄罗斯国立技术大学'},...window.minskCampuses])pick.add(new Option(s.code+' · '+s.name,s.code));
+  for(const s of window.MLStudio.schoolList())pick.add(new Option(s.code+' · '+s.name,s.code));
   let saved='',shared=false;
   function paint(){pick.value=saved;pick.disabled=false;show.checked=shared;show.disabled=!saved}
   pick.disabled=show.disabled=true;
