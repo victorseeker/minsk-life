@@ -2,6 +2,57 @@ window.setupManage=panel=>{
  const {request,add,explain}=ML;
  const box=document.createElement('div');box.className='manage-tools';
  panel.querySelector('.admin-links').after(box);
+ const vouchers=add(box,'details','');vouchers.className='vouchers';
+ vouchers.innerHTML=`<summary>金币兑换码</summary>
+ <form><label>自定义兑换码<input name="code" placeholder="输入要分享的兑换码" required maxlength="48" autocomplete="off"></label>
+ <div class="code-fields"><label>金币数量<input type="number" min="1" step="1" name="amount" inputmode="numeric" placeholder="10" required></label>
+ <label>有效期<select name="days"><option value="1">1 天</option><option value="7" selected>7 天</option><option value="30">30 天</option></select></label></div>
+ <small>从创建时起算，每个账号限领一次。仅管理员可见此列表。</small>
+ <button type="submit">创建兑换码</button><p role="status"></p></form>`;
+ const create=vouchers.querySelector('form'),info=create.querySelector('p'),list=add(vouchers,'div',''),more=add(vouchers,'button','查看更多');
+ const date=t=>new Date(t).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+ let cursor=0,sequence=0;
+ async function refreshCodes(append=false){
+  const ticket=++sequence;more.hidden=true;
+  if(!append)list.textContent='读取中…';
+  try{
+   const result=await admin({action:'vouchers',before:append?cursor:undefined});
+   if(ticket!==sequence)return;
+   if(!append)list.replaceChildren();
+   if(!result.items.length&&!append)add(list,'small','还没有创建兑换码');
+   for(const item of result.items){
+    cursor=item.id;
+    const row=add(list,'article',''),live=!item.stopped&&item.expires>result.now;
+    add(row,'strong',item.code);
+    add(row,'small',item.amount+' 金币 · '+item.claims+' 人已领取 · '+(item.stopped?'已停用':live?'有效':'已过期'));
+    add(row,'small','明斯克时间 '+date(item.expires)+' 到期');
+    if(!live)continue;
+    const copy=add(row,'button','复制兑换码'),stop=add(row,'button','停用');
+    copy.onclick=async()=>{
+     try{await navigator.clipboard.writeText(item.code);copy.textContent='已复制'}catch{prompt('请复制兑换码',item.code)}
+    };
+    stop.onclick=async()=>{
+     if(!confirm('停用「'+item.code+'」？已领取的金币将保留。'))return;
+     stop.disabled=true;
+     try{await admin({action:'stopVoucher',id:item.id});refreshCodes()}catch(e){stop.disabled=false;info.textContent=explain(e)}
+    };
+   }
+   more.hidden=!result.more;
+  }catch(e){list.textContent=explain(e);add(list,'button','重试').onclick=()=>refreshCodes()}
+ }
+ vouchers.ontoggle=()=>{if(vouchers.open)refreshCodes()};
+ more.onclick=()=>refreshCodes(true);
+ create.onsubmit=async e=>{
+  e.preventDefault();
+  const code=create.elements.code.value.trim().normalize('NFKC').toUpperCase(),amount=Number(create.elements.amount.value),days=Number(create.elements.days.value);
+  if(!/^[\p{L}\p{N}_-]{1,48}$/u.test(code)){info.textContent='请用中英文、数字、短横线或下划线，最多 48 位';return}
+  if(!Number.isSafeInteger(amount)||amount<=0){info.textContent='请输入正整数';return}
+  const btn=create.querySelector('button');btn.disabled=true;info.textContent='创建中…';
+  try{
+   const r=await admin({action:'createVoucher',code,amount,days});
+   info.textContent='已创建 '+r.code+' · 每人 '+amount+' 金币';create.reset();refreshCodes();
+  }catch(e){info.textContent=explain(e)}finally{btn.disabled=false}
+ };
  const flags=add(box,'details',''),summary=add(flags,'summary','举报处理'),inbox=add(flags,'div','');
  const admin=payload=>request('/admin',payload);
  async function readFlags(){

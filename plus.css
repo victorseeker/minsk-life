@@ -103,3 +103,14 @@ dialog:not(#full-map,#viewer)::backdrop{background:#10181988}
 #dashboard .school-settings label:has(input[type=checkbox]){display:flex;align-items:center}
 @media(max-width:700px){#directory #filters{border-top:none}}
 .card-image img[hidden]{display:none}
+.account-group button.coin-count{border:0;border-left:1px solid var(--rule);background:none;color:var(--accent);padding-block:6px;border-radius:0;width:auto}
+.account-box .redeem{padding:11px 13px;border-radius:12px;background:var(--wash);margin-top:14px}
+.account-box .redeem summary{font-size:15px;color:var(--accent);font-weight:650;cursor:pointer}
+.account-box .redeem form{display:flex;flex-direction:row;gap:7px;margin:10px 0 0}
+.redeem input{min-width:0;width:100%;background:var(--paper)}
+.redeem button{flex:none}
+.redeem p:not(:empty),.vouchers p:not(:empty){margin-top:9px;color:var(--accent);font-size:14px}
+.vouchers form{margin:14px 0}
+.vouchers .code-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vouchers article strong{font:650 17px system-ui;user-select:all}
+#dashboard .vouchers article button{margin:4px 6px 0 0}

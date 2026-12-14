@@ -95,6 +95,22 @@ function account(){
  let register=false,renaming=false;
  const rename=d.querySelector('.rename-btn');
  const photo=ML.name?MLProfiles.settings(d,title):null;
+ const redeem=add(d,'details','');redeem.className='redeem';
+ rename.before(redeem);
+ redeem.innerHTML='<summary>兑换金币</summary><form><input name="code" required maxlength="48" autocomplete="off" aria-label="金币兑换码" placeholder="输入兑换码"><button type="submit">兑换</button></form><p role="status"></p>';
+ const claim=redeem.querySelector('form'),result=redeem.querySelector('p');
+ claim.onsubmit=async e=>{
+  e.preventDefault();
+  const code=claim.elements.code.value.trim();
+  if(!code){result.textContent='请输入兑换码';return}
+  const submit=claim.querySelector('button');submit.disabled=true;result.textContent='兑换中…';
+  try{
+   const data=await request('/redeem',{code});
+   result.textContent='已领取 '+data.amount+' 金币，余额 '+data.balance+' 金币';
+   claim.reset();balance.textContent=data.balance+' 金币';balance.hidden=false;refreshWallet();
+  }catch(err){result.textContent=explain(err);refreshWallet()}finally{submit.disabled=false}
+ };
+
  rename.onclick=()=>{
   renaming=true;
   form.reset();
@@ -104,7 +120,7 @@ function account(){
  const refresh=()=>{
   error.textContent='';
   if(photo)photo.hidden=renaming;
-  rename.hidden=!ML.name||renaming;
+  redeem.hidden=rename.hidden=!ML.name||renaming;
   form.elements.name.placeholder=renaming?'新用户名':'用户名';
   form.elements.password.placeholder=renaming?'当前密码':'密码';
   form.elements.name.setAttribute('aria-label',form.elements.name.placeholder);
@@ -159,6 +175,12 @@ function account(){
  };
  refresh();d.showModal();
 }
+balance.onclick=()=>{
+ if(!ML.name||ML.admin)return;
+ account();
+ const voucher=$('.account-box .redeem');
+ voucher.open=true;voucher.querySelector('input').focus();
+};
 all('.account-btn,.auth-gate').forEach(el=>el.onclick=account);
 document.addEventListener('identity',identity);
 document.addEventListener('profile-change',()=>{if($('#listings'))readBoard()});
