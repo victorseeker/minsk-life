@@ -66,7 +66,7 @@ dialog button[aria-label="关闭"]:focus{outline:none;box-shadow:none}
 :root{--corner:12px;--gutter:16px}
 dialog:not(#full-map,#viewer){border-radius:18px;color:var(--ink);background:var(--paper)}
 dialog:not(#full-map,#viewer)::backdrop{background:#10181988}
-:where(dialog,.community,#directory,#map-panel) :is(button,input,textarea,select):not(.slide,.map-pin,.map-expand,.card-link,.chip,.tab,.panel-close,.close-auth,[aria-label="关闭"]){border-radius:var(--corner)}
+:where(dialog,.community,#directory,#map-panel) :is(button,input,textarea,select):not(.filters button,.slide,.map-pin,.map-expand,.card-link,.chip,.tab,.panel-close,.close-auth,[aria-label="关闭"]){border-radius:var(--corner)}
 .manage-tools,.manage-tools form,.manage-tools article,.flag-box{overflow-wrap:anywhere}
 .manage-tools details{padding:12px;margin-block:10px;background:var(--wash);border-radius:var(--corner)}
 .manage-tools summary{font-weight:650;cursor:pointer;color:var(--accent)}
@@ -114,3 +114,5 @@ dialog:not(#full-map,#viewer)::backdrop{background:#10181988}
 .vouchers .code-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .vouchers article strong{font:650 17px system-ui;user-select:all}
 #dashboard .vouchers article button{margin:4px 6px 0 0}
+
+#filters button{appearance:none;-webkit-appearance:none;border-radius:0;border-top-color:transparent}
