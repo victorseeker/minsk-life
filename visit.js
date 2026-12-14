@@ -71,8 +71,8 @@ function showSchedule(id,note){
   source.replaceChildren();
   if(week){
     const change=updatedHours.get(id);
-    const date=change ? new Date(change).toLocaleDateString('sv-SE',{timeZone:'Europe/Minsk'}) : id?.startsWith('city-') ? '2026-12-13' : '2026-12-12';
-    source.append('明斯克当地时间 · ',change?'站内更新':externalLink('Yandex Maps',note.yandex),' · '+date+'，节假日可能调整。');
+    const date=change ? new Date(change).toLocaleDateString('sv-SE',{timeZone:'Europe/Minsk'}) : '2026-12-14';
+    source.append('明斯克当地时间 · ',change?'站内更新':note.hoursSource?externalLink(...note.hoursSource):externalLink('Yandex Maps',note.yandex),' · '+date+'，节假日可能调整。');
   }
 }
 function applySchedule(id,week,updated){

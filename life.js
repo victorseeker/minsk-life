@@ -178,14 +178,14 @@ async function readBoard(append=false){
  try{
   const result=await request('/listings?section='+encodeURIComponent(section)+(append?'&before='+last:''));
   if(seq!==boardSeq)return;
-  if(!append)feed.replaceChildren();
+  status.replaceChildren();if(!append)feed.replaceChildren();
   for(const item of result.items){
-   const row=add(feed,'article','');
+   const row=add(feed,'article','');row.dataset.expires=item.created+2592000000;
    const meta=add(row,'header','');
    add(meta,'span',section);
    MLProfiles.avatar(add(meta,'strong',item.nickname),item.avatar);
    add(meta,'time',new Date(item.created).toLocaleDateString('zh-CN',{month:'numeric',day:'numeric',year:'numeric'}));
-   add(row,'h3',item.title);
+   add(row,'h3',item.title);add(row,'small','剩余 '+Math.max(1,Math.ceil((item.created+2592000000-Date.now())/86400000))+' 天自动下架');
    add(row,'div',item.details);
    if(item.photo){
     const link=add(row,'a','');
@@ -222,7 +222,7 @@ async function readBoard(append=false){
   $('#board-empty').hidden=!!feed.childElementCount;
   $('#board-empty strong').textContent='还没有'+section+'信息';
   $('#board-empty p').textContent=({'二手交易':'有闲置的教材、家具或电器？在这里给它们找个新主人。','租房':'找室友或转租时，记得写上地段、月租和入住日期。','求助':'写清具体问题和需要帮助的时间，不要公开敏感信息。','活动':'写明活动时间、集合地点、费用和报名方式。','拼车':'准备一起出发？写上路线、时间和剩余座位。'})[section];
- }catch(err){status.textContent=explain(err)}
+ }catch(err){if(seq===boardSeq){status.textContent=explain(err);add(status,'button','重试').onclick=()=>readBoard(append)}}
 }
 if($('#listings')){
  const buttons=all('#sections button'), f=$('#listing-form');
@@ -276,6 +276,8 @@ if($('#listings')){
  }
  buttons.forEach((el,i)=>el.onclick=()=>{if(![f.elements.title,f.elements.details,f.elements.contact,picker].some(el=>el.value)||confirm('切换板块将清空未发布的信息，继续吗？')){f.reset();change(i)}});
  change(Math.max(0,['#market','#rent','#rides','#help','#events'].indexOf(location.hash)));
+ const checkExpiry=()=>{if(!document.hidden&&all('#listings [data-expires]').some(r=>Number(r.dataset.expires)<=Date.now()))readBoard()};
+ setInterval(checkExpiry,60000);document.addEventListener('visibilitychange',checkExpiry);
  $('#board-more').onclick=()=>readBoard(true);
  let publishKey='',previous='';
  f.addEventListener('reset',()=>{publishKey=previous=''});
@@ -313,6 +315,12 @@ async function updates(){
    $('#pin-form').elements.body.value=data.pin;
    $('#pin-form').elements.body.disabled=false;
    $('#pin-form button').disabled=false;
+  }
+  for(const row of data.edits||[]){
+   const v=JSON.parse(row.body);
+   const opt=document.querySelector('#reports')&&Array.from(document.querySelectorAll('option')).find(o=>o.value===row.place);
+   if(opt)opt.textContent=v.title;
+   if(row.place.startsWith('rec-')){const r=data.recs.find(x=>'rec-'+x.id===row.place);if(r)Object.assign(r,v)}
   }
   for(const rec of data.recs)document.dispatchEvent(new CustomEvent('approved',{detail:rec}));
   if($('#cards'))applyCommunity(data);
@@ -494,6 +502,7 @@ function openDashboard(){
 <h2>地点推荐</h2><div id="queue"></div>
 `;
  document.body.append(panel);
+ window.setupManage(panel);
  panel.onclose=()=>panel.remove();
  panel.querySelector('.panel-close').onclick=()=>panel.close();
  $('#admin').onclick=async e=>{

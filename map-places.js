@@ -1543,21 +1543,6 @@ window.minskMapPlaces = {
       "taxiNearby": true
     },
     {
-      "id": "student-tuch",
-      "title": "图钦巷亚洲食品店",
-      "points": [
-        {
-          "coordinates": [
-            53.906541,
-            27.529545
-          ],
-          "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
-        }
-      ],
-      "walkFromCampus": 4197,
-      "taxiFromCampus": 543
-    },
-    {
       "id": "student-uzbek",
       "title": "Узбекская лавка 乌兹别克香料铺",
       "points": [

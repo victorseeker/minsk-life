@@ -22,28 +22,29 @@
 <link rel="stylesheet" href="./site.css?v=24">
 <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="./planner.css?v=19">
-<script src="./notes.js?v=29" defer></script>
-<script src="./map-places.js?v=21" defer></script>
-<script defer src="./hours.js?v=4"></script>
-<script defer src="./visit.js?v=3"></script>
+<script src="./notes.js?v=30" defer></script>
+<script src="./map-places.js?v=22" defer></script>
+<script defer src="./hours.js?v=5"></script>
+<script defer src="./visit.js?v=4"></script>
 <script src="./thumbs.js?v=4" defer></script>
 <script src="./campuses.js?v=2" defer></script>
-<script src="./site.js?v=31" defer></script>
+<script src="./site.js?v=32" defer></script>
 <script src="./vendor/leaflet/leaflet.js" defer></script>
-<script src="./planner.js?v=29" defer></script>
-<script defer src="./community.js?v=15"></script>
+<script src="./planner.js?v=30" defer></script>
+<script defer src="./community.js?v=16"></script>
 <link rel="stylesheet" href="./signature.css?v=3">
 <link rel="stylesheet" href="./life.css?v=12">
 <link rel="stylesheet" href="./enhancements.css?v=1">
 <script defer src="./profiles.js?v=2"></script>
-<script defer src="./life.js?v=20"></script>
+<script defer src="./life.js?v=21"></script>
 <script defer src="./discover.js?v=2"></script>
 <link rel="manifest" href="/app.webmanifest">
 <link rel="apple-touch-icon" href="/app-192.png">
-<link rel="stylesheet" href="./plus.css?v=6">
+<link rel="stylesheet" href="./plus.css?v=7">
 <script defer src="./install.js?v=3"></script>
 <script defer src="./rail.js?v=1"></script>
-<script defer src="./extras.js?v=2"></script>
+<script defer src="./extras.js?v=3"></script>
+<script defer src="./manage.js?v=1"></script>
 </head>
 <body><article id="static-place" class="note-body"><a href="./">Minsk Life</a><h1>白俄罗斯国家美术馆</h1><img width="540" style="max-width:100%" src="https://victorr.cv/media/guide-art-museum.webp" alt="白俄罗斯国家美术馆"><p>市中心的室内去处，可以看常设艺术收藏，再按当天展单挑一场临展。</p><p>ул. Карла Маркса, 24，明斯克。常设展馆址为 ул. Ленина, 20А。</p><p>近期参观资料列常设展 15 BYN、一号展馆 10 BYN、两馆联票 20 BYN。临展和语音导览另计。</p><p>常设展和一号展馆可分别买票，也有联票。常设展目前经卡尔·马克思街 24 号入口进入，别按旧主楼立面找门。</p><p></p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%83%D0%B7%D0%B5%D0%B9%20%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%20%D0%9C%D0%B0%D1%80%D0%BA%D1%81%D0%B0%2024%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA">Google Maps 导航</a></article>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-12 7.5L3 21l1.3-5.7A9 8 0 1 1 21 11ZM8 9h8M8 13h5"/></symbol>
@@ -62,7 +63,7 @@
       <h1 id="hero-title" tabindex="-1">Minsk <span>Life</span></h1>
     </div>
     <figure class="hero-image">
-      <img src="./media/minsk-gates.webp" srcset="./media/preview/minsk-gates.webp 850w, ./media/minsk-gates.webp 1800w" sizes="(max-width: 720px) 94vw, (max-width: 1320px) 92vw, 1220px" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
+      <img src="./media/compact/minsk-gates.webp" srcset="./media/compact/minsk-gates.webp 800w, ./media/preview/minsk-gates.webp 850w" sizes="(max-width: 720px) 94vw, (max-width: 1320px) 92vw, 1220px" alt="蓝天下的明斯克之门钟楼" fetchpriority="high" width="1800" height="1350">
     </figure>
   </section>
   <nav class="community-links" aria-label="社区"><a href="./chat.html"><svg class="line-icon" aria-hidden="true"><use href="#i-chat"/></svg>聊天室</a><a href="./feedback.html"><svg class="line-icon" aria-hidden="true"><use href="#i-edit"/></svg>反馈</a><a href="./board.html"><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM7 9h10M7 14h6"/></svg>信息板</a><button hidden id="daily-claim" type="button" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg><span>签到 +1 金币</span></button><span class="account-group"><button class="account-btn">登录 / 注册</button><span class="coin-count" aria-live="polite" hidden></span></span></nav>

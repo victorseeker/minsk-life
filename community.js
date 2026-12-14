@@ -93,10 +93,28 @@ function attachReply(item){
  cancel.type='button';cancel.onclick=clearReply;
  form.elements.message.focus();
 }
+function flagControl(host,kind,item){
+ if(!ML.name||token||item.nickname===ML.name)return;
+ const btn=add(host,'button','举报');btn.className='flag-btn';btn.type='button';
+ btn.onclick=()=>{
+  const d=document.createElement('dialog');d.className='ml-modal flag-box';
+  d.innerHTML='<form method="dialog"><button aria-label="关闭">×</button></form><h2>举报内容</h2><p></p><textarea aria-label="举报原因" maxlength="240" placeholder="请说明原因，仅管理员可见"></textarea><small role="status"></small><button type="button">提交举报</button>';
+  d.querySelector('p').textContent=item.message.slice(0,80);
+  document.body.append(d);d.onclose=()=>d.remove();d.showModal();
+  const submit=d.lastElementChild,status=d.querySelector('small');
+  submit.onclick=async()=>{
+   const reason=d.querySelector('textarea').value.trim();
+   if(!reason){status.textContent='请填写举报原因';return}
+   submit.disabled=true;
+   try{await request('/flag',{kind,id:item.id,reason});d.close();btn.textContent='已举报';btn.disabled=true}
+   catch(err){status.textContent=explain(err);submit.disabled=false}
+  }
+ }
+}
 function chatControls(row,item,side){
  const {button,confirmRemoval}=window.socialUI;
  if(!token){
-  button(side,'reply','回复 '+item.nickname,true).onclick=()=>attachReply(item);
+  button(side,'reply','回复 '+item.nickname,true).onclick=()=>attachReply(item);flagControl(row.querySelector('header')||side,'message',item);
   return;
  }
  const more=button(side,'more','消息操作',true);
@@ -245,7 +263,7 @@ async function load(more=false){
   if(notice.dataset.offline){notice.textContent='';delete notice.dataset.offline}
  }catch(e){
   if(!list.childElementCount)list.textContent='暂时无法加载';
-  notice.textContent=explain(e);notice.dataset.offline='1';
+  notice.textContent=explain(e);notice.dataset.offline='1';const retry=add(notice,'button','重新加载');retry.onclick=()=>load();
  }
 }
 if(list){
@@ -451,6 +469,7 @@ if(commentForm){
    if(!ML.name)return $('.account-btn').click();
    setReply(item);jump.onclick();
   };
+  flagControl(tools,'comment',item);
   if(item.photo){
    const link=add(row,'a','');link.target='_blank';link.rel='noopener';
    link.href=api+'/comment-photo?id='+item.id;
@@ -558,6 +577,7 @@ async function showAdmin(){
  document.dispatchEvent(new Event('identity'));
  await load();
 }
+document.addEventListener("identity",()=>{if(chat)load()});
 document.addEventListener('profile-change',()=>{chatRole=null;if(chat)load()});
 window.ML={loginOwner,logoutOwner,request,api,add,explain,get admin(){return !!token},get name(){return token?'Victor':memberName},get credential(){return token||localStorage.getItem('mlUser')||''},setUser,load};
 async function start(){

@@ -190,7 +190,7 @@ window.minskNotes = [
     "originalTitle": "",
     "image": "./media/bntu-kofeyok.webp",
     "activities": "可以买咖啡配一份甜点，也适合和同学碰面、短时间看看资料。想带电脑坐久一点，可以到店先看座位。",
-    "price": "Yandex Maps 列出的卡布奇诺参考价为 4.50–5.50 BYN。",
+    "price": "地图参考消费 4–8 BYN。Yandex Maps 列出的卡布奇诺参考价为 4.50–5.50 BYN。",
     "address": "ул. Сурганова, 36，明斯克",
     "destination": "Кофеёк, ул. Сурганова, 36, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/org/kofeyok/167038615871/",
@@ -250,7 +250,7 @@ window.minskNotes = [
     "title": "切柳斯金采夫公园",
     "summary": "独立大道旁的一座林木公园，适合在植物园一带散步，也能顺路带小朋友玩。",
     "place": "просп. Независимости, 84",
-    "tip": "公园和中央植物园相邻，去这座公园可从同名地铁站出来。",
+    "tip": "地图标注 Молодёжная аллея，独立大道一侧也有公园入口。",
     "originalTitle": "",
     "image": "./media/bntu-chelyuskintsev.webp",
     "activities": "沿林间步道走一圈，想玩游乐设施再去游乐区。冬天来可以只走主路，早点出发更容易赶上天亮。",
@@ -493,7 +493,7 @@ window.minskNotes = [
     "image": "./media/chinese-nihao.webp",
     "activities": "当地媒体体验过店内的中式自助，报导提到鱼、肉丸、炒菜和凉菜。想吃自助的话，进门先问当天供应的时段和计费方式。",
     "price": "Onlíner 2025 年探店记录的两小时自助为 30 BYN，饮料另计。当前自助价格请向店家确认。",
-    "address": "ул. Ленина, 13，2 号入口，明斯克",
+    "address": "ул. Ленина, 13，转角另一侧为 ул. Карла Маркса, 30，明斯克",
     "destination": "НиХао, ул. Ленина, 13, Минск, Беларусь",
     "yandex": "https://yandex.com/maps/org/106859838930/",
     "sources": [
@@ -698,7 +698,7 @@ window.minskNotes = [
     "originalTitle": "",
     "image": "./media/kramba-zerno.webp",
     "activities": "适合把它当成散步中途的一站。喝奶咖可以点卡布奇诺，也可以先看吧台菜单再选。带走的话，出门沿独立大道继续走就顺路。",
-    "price": "地图菜单列卡布奇诺 6.50–7.50 BYN，杯型不同价格不同。",
+    "price": "地图参考消费 5 BYN。以往菜单列卡布奇诺 6.50–7.50 BYN，杯型不同价格不同。",
     "address": "просп. Независимости, 46，明斯克",
     "destination": "Zerno, просп. Независимости, 46, Minsk, Belarus",
     "yandex": "https://yandex.by/maps/org/zerno/1264246859/",
@@ -932,7 +932,7 @@ window.minskNotes = [
     "originalTitle": "",
     "image": "./media/kramba-brovar.webp",
     "activities": "几个人来，可以先各点杯想尝的啤酒，再一起分土豆饼和热菜。想安排得松一点，可以把这里和附近的涅米加老街区放在同一趟逛。",
-    "price": "本地餐饮指南列土豆饼 24 BYN 起。酒水和加点菜品按店内菜单另计。",
+    "price": "地图参考人均 100–150 BYN。单道菜价格以到店菜单为准。",
     "address": "ул. Витебская, 10，明斯克",
     "destination": "Раковский Бровар, ул. Витебская, 10, Minsk, Belarus",
     "yandex": "https://yandex.by/maps/org/rakovskiy_brovar/1209260725/",
@@ -975,9 +975,9 @@ window.minskNotes = [
     "tip": "",
     "originalTitle": "",
     "image": "./media/kramba-lido.webp",
-    "activities": "按当天供应拼一份汤、一份热菜和配菜。想尝土豆饼，可以顺便看看餐台有没有酸奶油。餐厅在 Metropol 商场的二、三层，工作日午饭高峰想少排队可以稍微错开些。",
+    "activities": "按当天供应拼一份汤、一份热菜和配菜。想尝土豆饼，可以顺便看看餐台有没有酸奶油。餐厅在 Metropol 商场的二楼，工作日午饭高峰想少排队可以稍微错开些。",
     "price": "地图列人均参考 10–25 BYN，实际花费看自己拿了哪些餐点。",
-    "address": "ул. Немига, 5，ТЦ «Метрополь» 2–3 层，明斯克",
+    "address": "ул. Немига, 5，ТЦ «Метрополь» 2 层入口，明斯克",
     "destination": "Лидо, ТЦ Метрополь, ул. Немига, 5, Minsk, Belarus",
     "yandex": "https://yandex.by/maps/org/lido/105125762303/",
     "sources": [
@@ -1039,14 +1039,14 @@ window.minskNotes = [
     "category": "购物",
     "title": "Stolitsa 地下购物中心",
     "summary": "独立广场下面的地下商场，遇上雨雪可以顺路下去逛一圈。",
-    "place": "просп. Независимости, 3，独立广场地下",
+    "place": "просп. Независимости, 3/2，独立广场地下",
     "tip": "",
     "originalTitle": "",
     "image": "./media/kramba-stolitsa.webp",
     "activities": "从广场的地下入口进去，看看服饰、礼品和各层的小店。可以和独立广场、红教堂一起安排。离开时先看出口指示，选离下一站近的那座楼梯。",
     "price": "进场免费。商品和餐饮按商户标价。",
-    "address": "просп. Независимости, 3，独立广场地下，明斯克",
-    "destination": "ТЦ Столица, просп. Независимости, 3, площадь Независимости, Minsk, Belarus",
+    "address": "просп. Независимости, 3/2，独立广场地下，明斯克",
+    "destination": "ТЦ Столица, просп. Независимости, 3/2, площадь Независимости, Minsk, Belarus",
     "yandex": "https://yandex.by/maps/org/stolitsa/1206735164/",
     "sources": [
       [
@@ -1077,7 +1077,7 @@ window.minskNotes = [
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     ],
-    "russianAddress": "просп. Независимости, 3, Минск"
+    "russianAddress": "просп. Независимости, 3/2, Минск"
   },
   {
     "category": "演出博物馆",
@@ -1973,14 +1973,18 @@ window.minskNotes = [
         "https://bestbelarus.by/what-to-buy/all/torgovyy-tsentr-outleto-autleto-/"
       ]
     ],
-    "russianAddress": "просп. Жукова, 44, Минск"
+    "russianAddress": "просп. Жукова, 44, Минск",
+    "hoursSource": [
+      "商场位置和店铺介绍",
+      "https://minsk-city.by/companies/outleto"
+    ]
   },
   {
     "category": "运动体验",
     "title": "Солнечная долина 阳光谷滑雪中心",
     "summary": "市区里的滑雪场，初学者可以从教学坡开始，适合留出半天练习。",
     "place": "Солнечная долина, ул. Корженевского, 45",
-    "tip": "雪道开放情况和租赁要求出发前确认。",
+    "tip": "所列时间为场地营业时间，雪道开放另看当日雪况。",
     "originalTitle": "明斯克滑雪｜市区内初学者的天堂⛷",
     "image": "./media/place-8.webp",
     "activities": "先到租赁处确认雪具尺码，再按计划练习的时长选雪票。雪具、储物和教练费用要分别确认。",
@@ -2355,7 +2359,11 @@ window.minskNotes = [
         "https://yandex.by/maps/org/falcon_club_tennis_squash_academy/228076433296/gallery/"
       ]
     ],
-    "russianAddress": "просп. Победителей, 20, Минск"
+    "russianAddress": "просп. Победителей, 20, Минск",
+    "hoursSource": [
+      "体育旅游场馆目录",
+      "https://bestbelarus.by/services/all/falcon-club-tennis-squash-academy/"
+    ]
   },
   {
     "category": "运动体验",
@@ -2524,7 +2532,11 @@ window.minskNotes = [
       ]
     ],
     "russianAddress": "просп. Победителей, 9, паркинг, 4 этаж, Минск",
-    "localNameOnly": true
+    "localNameOnly": true,
+    "hoursSource": [
+      "赛道官网与票价",
+      "https://www.skykart.by/"
+    ]
   },
   {
     "category": "酒吧与夜店",
@@ -2767,7 +2779,7 @@ window.minskNotes = [
     "originalTitle": "明斯克夜生活｜男士俱乐部清单✨",
     "image": "./media/nightlife-bla-bla.webp",
     "activities": "在 Nemiga 和上城一带散步时可以顺路到这里。暖季有露台，想看现场节目可以先向场地方确认时段。同一门牌下还有其他店，到楼下认准招牌。",
-    "price": "Relax.by 菜单列薯条 20 BYN、鸡肉凯撒 30 BYN。夜场消费与酒水按当日菜单确认。",
+    "price": "门票、订台及酒水价格以当晚活动和场地公布为准。",
     "address": "ул. Зыбицкая, 2，1 层，明斯克",
     "destination": "Bla Bla Bar, ул. Зыбицкая, 2, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/157/minsk/house/Zk4YcwFgSUUAQFtpfXVxdHRhYw%3D%3D/",
@@ -2788,7 +2800,11 @@ window.minskNotes = [
     "originals": [
       "https://www.xiaohongshu.com/explore/6a47eb31000000001603e25c"
     ],
-    "russianAddress": "ул. Зыбицкая, 2, Минск"
+    "russianAddress": "ул. Зыбицкая, 2, Минск",
+    "hoursSource": [
+      "场地资料与菜单",
+      "https://blablaminsk.relax.by/"
+    ]
   },
   {
     "category": "运动体验",
@@ -3266,7 +3282,7 @@ window.minskNotes = [
     "title": "明斯克第一市立临床医院（1-я ГКБ）",
     "summary": "独立大道 64 号的综合医院院区，在 BNTU 主楼附近。",
     "place": "просп. Независимости, 64",
-    "tip": "需要紧急医疗救助时请拨 103 或 112，由调度人员安排。",
+    "tip": "需要紧急医疗救助时请拨 103 或 112，由调度人员安排。 地图标记为院区 3 号楼，各科入口和接诊时间请另行确认。",
     "originalTitle": "",
     "image": "./media/service-city-hospital.webp",
     "activities": "院区有多栋楼，预约或转诊后应先确认科室、楼号和接诊时间。地图标记是 3 号内科楼的参考点。",
@@ -4076,7 +4092,7 @@ window.minskNotes = [
     "place": "просп. Независимости, 179",
     "summary": "独立大道东段的快餐选择，单点小皇堡更省。",
     "activities": "小皇堡和普通皇堡的份量不同，下单前看清 Джуниор。回学校路上只想吃一份汉堡，可以直接跳过套餐。",
-    "price": "小皇堡 6.90 BYN，双层芝士堡 8.90 BYN，皇堡 11.90 BYN。",
+    "price": "地图参考人均 5–9 BYN，套餐价格以店内菜单为准。",
     "tip": "导航到独立大道 179 号，别走到市中心分店。",
     "image": "./media/student-burger-1.webp",
     "gallery": [
@@ -4223,45 +4239,6 @@ window.minskNotes = [
     "russianAddress": "ул. Веры Хоружей, 8, Минск",
     "destination": "Азия-продукт, ул. Веры Хоружей, 8, Минск, Беларусь",
     "yandex": "https://yandex.by/maps/org/aziya_produkt/186014667033/"
-  },
-  {
-    "title": "图钦巷亚洲食品店",
-    "category": "亚洲食品",
-    "place": "Тучинский пер., 2А",
-    "summary": "喜欢尝鲜零食、饮料和方便面的同学可以逛这家。",
-    "activities": "这家店在 Тучинский 巷。先看即食面和小包零食，再挑一两瓶没喝过的饮料。想找下锅煮的面条，记得和速食面分开问。",
-    "price": "单品随批次变化，按货架价结算。",
-    "tip": "门店下午才开门，上午不用专程跑过去。",
-    "image": "./media/student-tuch-0.webp",
-    "gallery": [
-      {
-        "image": "./media/student-tuch-1.webp",
-        "description": "零食与饮料",
-        "credit": "Yandex Maps · 场地相册",
-        "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
-      },
-      {
-        "image": "./media/student-tuch-7.webp",
-        "description": "袋装食品",
-        "credit": "Yandex Maps · 场地相册",
-        "source": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
-      }
-    ],
-    "sources": [
-      [
-        "门店资料与价格参考",
-        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
-      ],
-      [
-        "封面与实景照片",
-        "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/gallery/"
-      ]
-    ],
-    "originals": [],
-    "address": "Тучинский пер., 2А，明斯克",
-    "russianAddress": "Тучинский пер., 2А, Минск",
-    "destination": "Магазин азиатских продуктов, Тучинский пер., 2А, Минск, Беларусь",
-    "yandex": "https://yandex.by/maps/org/magazin_aziatskikh_produktov/83718602419/"
   },
   {
     "title": "Узбекская лавка 乌兹别克香料铺",
@@ -4513,7 +4490,7 @@ window.minskNotes = [
     "place": "просп. Машерова, 12",
     "summary": "有插座的咖啡馆，适合带电脑处理课件。",
     "activities": "进店先找插座附近的小桌，确认能充电再点单。写完一份作业后可以沿马舍罗夫大道走走，换换脑子。",
-    "price": "卡布奇诺约 8–9 BYN。",
+    "price": "地图参考消费 6–22 BYN。卡布奇诺约 8–9 BYN。",
     "tip": "插座座位有限，带好充电器，忙时尽量避开大桌。",
     "image": "./media/student-happy-6.webp",
     "gallery": [
@@ -4861,7 +4838,7 @@ window.minskNotes = [
     "place": "ул. Сурганова, 57Б",
     "summary": "苏尔加诺夫街的大型台球场所，适合几个人分组打球。",
     "activities": "先问能否预留相邻球桌。如果想比赛，可以按每局轮换搭档，开球前确认桌费和餐饮是否分开结算。",
-    "price": "地图参考桌费每小时 21–24 BYN，餐饮另计。",
+    "price": "地图参考消费 30–45 BYN。地图参考桌费每小时 21–24 BYN，餐饮另计。",
     "tip": "周末晚上建议提前订桌。",
     "image": "./media/student-europa-0.webp",
     "gallery": [],
@@ -6625,7 +6602,7 @@ window.minskNotes = [
     "image": "./media/city-83718602419.webp",
     "summary": "卡利瓦里街 20 号，适合补亚洲食材和零食。",
     "activities": "下午一点才开门，找特定品牌时带上包装照片更好沟通。",
-    "tip": "在地图里搜索「Магазин азиатских продуктов」，请核对Кальварийская улица, 20。",
+    "tip": "旧资料也使用图钦巷 2А（Тучинский пер., 2А）。请按地图门店定位并提前确认入口。",
     "price": "按品种和包装规格计价。",
     "address": "Кальварийская улица, 20，明斯克",
     "russianAddress": "Кальварийская улица, 20, Минск",

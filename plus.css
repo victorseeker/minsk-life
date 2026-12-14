@@ -62,3 +62,44 @@ dialog button[aria-label="关闭"]:focus{outline:none;box-shadow:none}
 #places-map .map-expand{margin:4px 4px 0 0;min-height:32px;padding:0 7px;border-radius:6px;font-size:12px;line-height:1;display:inline-flex;align-items:center;gap:3px;box-shadow:0 1px 4px #0002}
 #places-map .map-expand::before{font-size:15px;margin:0}
 #places-map .map-expand::after{content:"";position:absolute;inset:-4px -4px -8px -4px}
+
+:root{--corner:12px;--gutter:16px}
+dialog:not(#full-map,#viewer){border-radius:18px;color:var(--ink);background:var(--paper)}
+dialog:not(#full-map,#viewer)::backdrop{background:#10181988}
+:where(dialog,.community,#directory,#map-panel) :is(button,input,textarea,select):not(.slide,.map-pin,.map-expand,.card-link,.chip,.tab,.panel-close,.close-auth,[aria-label="关闭"]){border-radius:var(--corner)}
+.manage-tools,.manage-tools form,.manage-tools article,.flag-box{overflow-wrap:anywhere}
+.manage-tools details{padding:12px;margin-block:10px;background:var(--wash);border-radius:var(--corner)}
+.manage-tools summary{font-weight:650;cursor:pointer;color:var(--accent)}
+.manage-tools article{padding:12px;background:var(--paper);margin-block:10px;border-radius:10px}
+.manage-tools small,.flag-box small{display:block;color:var(--muted);margin-block:9px}
+#dashboard .manage-tools :is(select,input,textarea),.flag-box textarea{display:block;width:100%;min-width:0;max-width:100%;background:var(--paper);border:1px solid var(--rule);color:var(--ink);border-radius:10px;padding:10px;font:inherit;margin:5px 0 10px}
+.manage-tools label{display:block;font-size:14px}
+.manage-tools textarea,.flag-box textarea{min-height:88px}
+.manage-tools button,.flag-box>button,#board-status button,#status button,.cover-retry{color:var(--paper);background:var(--accent);border:none;padding:8px 12px;border-radius:10px;margin:5px}
+#messages .flag-btn,.review-actions .flag-btn{color:var(--muted);font:12px system-ui;background:transparent;border:none;padding:4px}
+.pin-picker{display:grid;max-height:195px;overflow:auto;gap:6px;color:var(--ink);overscroll-behavior:contain}
+#places-map .pin-picker button{text-align:left;padding:9px 10px;background:var(--wash);color:var(--ink);border:0;border-radius:8px;white-space:normal}
+#places-map .pin-picker button:hover{color:var(--accent)}
+#empty:not([hidden]),#board-empty:not([hidden]),#reports:not(:has(*)):not(:empty),#messages>p:only-child,#comment-list:not(:has(*)):not(:empty){padding:24px var(--gutter);text-align:center;border:1px dashed var(--rule);background:var(--wash);border-radius:var(--corner);color:var(--muted);margin-block:16px}
+#status[data-offline],#board-status:has(button){background:var(--wash);padding:12px;border-radius:12px}
+.card-image:has(.cover-retry){display:grid;place-items:center}
+.card-image .cover-retry{position:relative;z-index:3}
+.card-image img:not([src]){visibility:hidden}
+@media(max-width:700px){
+ #directory{margin-top:22px;padding-top:12px;border-top:2px solid var(--muted)}
+ #map-panel #places-map{border-radius:14px}
+ #cards{row-gap:24px}
+ #dashboard .manage-tools{min-width:0;max-width:100%}
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#191c1e;--wash:#262b2d;--ink:#f6f2e9;--muted:#c3c7c8;--rule:#515a5e;--accent:#ffb699}
+ #rankings select,.ml-modal textarea,.manage-tools select,.community :is(input,select,textarea),#dashboard :is(input,select,textarea),#map-panel .leaflet-popup-content-wrapper{color:var(--ink);background:var(--paper);border-color:var(--rule)}
+ #map-panel .leaflet-popup-content a, #full-map .leaflet-popup-content a{color:var(--accent)}
+ #metro strong{color:white}
+ .pin-picker button:focus-visible,.flag-btn:focus-visible{outline:2px solid var(--accent)}
+ #board-empty p,.manage-tools small,#listings article>small{color:var(--muted)}
+}
+#dashboard .school-settings input[type=checkbox]{display:inline-block;width:16px;height:16px;margin:0 7px 0 0;padding:0}
+#dashboard .school-settings label:has(input[type=checkbox]){display:flex;align-items:center}
+@media(max-width:700px){#directory #filters{border-top:none}}
+.card-image img[hidden]{display:none}

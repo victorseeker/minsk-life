@@ -324,12 +324,12 @@ const onlyOpen=document.querySelector('#only-open');
 const scores=new Map();
 const curatorCount=notes.length;
 const budgets={
- 'bntu-canteen':'午餐实测 7.56','bntu-esh-pi':'人均 7–10','bntu-vasilki':'人均约 10',
+ 'bntu-canteen':'2025 年午餐 7.56','bntu-esh-pi':'人均 7–10','bntu-vasilki':'人均约 10',
  'chinese-tang-house':'人均 30–60','chinese-nihao':'自助参考 30','chinese-kungfu':'每位约 29 以内',
  'chinese-yangtze':'人均 40–55','chinese-malatang':'每 100 克 6','kuhmistr':'人均 40–50','kamyanitsa':'人均 50–100',
- 'brovar':'土豆饼 24 起','lido':'人均 10–25','student-tempo':'人均 12–18','student-padthai':'乌冬 14',
+ 'brovar':'人均 100–150','lido':'人均 10–25','student-tempo':'人均 12–18','student-padthai':'乌冬 14',
  'student-mirage':'人均 10–25','student-mama':'薄饼 12.80','student-doner':'肉卷 10.50','student-mak':'汉堡 4.20',
- 'student-dodo':'人均约 17','student-burger':'小皇堡 6.90','more-rest117':'人均 20–50','more-fulong':'人均 20–40',
+ 'student-dodo':'人均约 17','student-burger':'人均 5–9','more-rest117':'人均 20–50','more-fulong':'人均 20–40',
  'more-letbe':'人均 20–30','more-ptea':'人均 9–16','more-planetspa':'背部按摩 80','more-mega':'单次 20',
  'student-happy':'人均 6–22','student-red':'人均 10–15','student-coffeem':'人均 20 起'
 };
@@ -350,7 +350,7 @@ function updateCounts(){
 }
 function metrics(el,note,id){
  const score=scores.get(id);
- const budget=budgets[id]||note.budget;
+ const budget=!note.priceChanged&&(budgets[id]||note.budget);
  const text=[];
  if(score)text.push('★ '+Number(score.avg).toFixed(1)+' · '+score.n+' 人');
  if(budget)text.push(budget+' BYN');
@@ -362,7 +362,7 @@ let previousRecs='';
 function applyCommunity(data){
  scores.clear();
  for(const row of data.scores)scores.set(row.place,row);
- const sig=JSON.stringify(data.recs);
+ const sig=JSON.stringify([data.recs,data.edits]);
  if(sig!==previousRecs){
   const hadRecs=notes.length>curatorCount;
   previousRecs=sig;
@@ -378,8 +378,32 @@ function applyCommunity(data){
    const entry={id,title:r.title,points:[{coordinates:[r.lat,r.lng]}]};
    notes.push(note);mapData.entries.push(entry);notesByTitle.set(r.title,note);notesByPlaceId.set(id,note);placesByTitle.set(r.title,entry);
   }
+  for(const row of data.edits||[]){
+   const n=notesByPlaceId.get(row.place),v=JSON.parse(row.body);
+   if(!n||n.revision===row.revision)continue;
+   const e=placesByTitle.get(n.title),p=e.points[0];
+   if(!p)continue;
+   notesByTitle.delete(n.title);placesByTitle.delete(n.title);
+   const moved=Math.abs(p.coordinates[0]-v.lat)+Math.abs(p.coordinates[1]-v.lng)>0.00001;
+   const changed=moved||v.address!==n.address;
+   if(changed||row.place.startsWith('rec-')){
+    n.destination=v.lat+','+v.lng;n.russianAddress=v.address;n.place=v.address;
+    n.yandex='https://yandex.by/maps/?pt='+v.lng+','+v.lat+'&z=17';
+    n.tip='请按地图标注的位置前往。';
+    if(moved){
+     p.coordinates=[v.lat,v.lng];p.source=n.yandex;
+     delete e.walkFromCampus;delete e.taxiFromCampus;
+     for(const school of schools)if(school.times)delete school.times[row.place];
+     if(window.mlRail)delete mlRail.places[row.place];
+    }
+   }
+   if(n.price!==v.price)n.priceChanged=true;
+   Object.assign(n,{revision:row.revision,title:v.title,summary:v.description,price:v.price,activities:v.activities||v.description,category:v.category,address:v.address});
+   e.title=n.title;notesByTitle.set(n.title,n);placesByTitle.set(n.title,e);
+   if(detail.open&&detail.dataset.placeId===row.place&&!detail.querySelector('textarea')?.value)openNote(n);
+  }
   if(detail.open&&detail.dataset.placeId.startsWith('rec-')&&!notesByPlaceId.has(detail.dataset.placeId))detail.close();
-  if(data.recs.length||hadRecs){
+  if(data.recs.length||hadRecs||data.edits?.length){
    render();
    document.dispatchEvent(new Event('catalog-change'));
   }
@@ -402,10 +426,10 @@ document.addEventListener('clock-refresh',()=>{
 const coverLoader=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries){
     if(!isIntersecting)continue;
-    target.loading='eager';
+    target.src=target.dataset.src;target.loading='eager';
     coverLoader.unobserve(target);
   }
-},{rootMargin:'900px 0px 2200px'}):null;
+},{rootMargin:'350px 0px 780px'}):null;
 
 function makeCard(note,index) {
   const card = template.content.cloneNode(true);
@@ -416,10 +440,17 @@ function makeCard(note,index) {
     if(thumb)img.parentElement.style.backgroundImage='url(data:image/webp;base64,'+thumb+')';
     img.parentElement.classList.add('loading-cover');
     img.onload=()=>{img.parentElement.style.backgroundImage='none';img.parentElement.classList.remove('loading-cover')};
-    img.onerror=()=>{img.onerror=null;img.src=note.image};
-    if(index<3)img.loading='eager';
-    else coverLoader?.observe(img);
-    img.src=note.image.replace('./media/','./media/cards/');
+    const small=note.image.replace('./media/',innerWidth>720?'./media/cards/':'./media/compact/');
+    img.decoding='async';img.dataset.src=small;
+    img.onerror=()=>{
+      if(img.getAttribute('src')===small&&small.includes('/compact/')){img.src=note.image.replace('./media/','./media/cards/');return}
+      img.parentElement.classList.remove('loading-cover');img.hidden=true;
+      const retry=document.createElement('button');retry.className='cover-retry';retry.textContent='图片加载失败 · 重试';
+      retry.onclick=e=>{e.stopPropagation();retry.remove();img.hidden=false;img.src=small};
+      img.parentElement.append(retry);
+    };
+    if(index<3||!coverLoader){img.loading='eager';img.src=small}
+    else coverLoader.observe(img);
   }
   card.querySelector('.category').textContent = note.category;
   card.querySelector('h3').textContent = note.title;
@@ -522,7 +553,7 @@ render();
 
 function openNoteFromUrl() {
   let placeId = currentPlace();
-  const replacement = new Map([['horse-riding','mustang-raubichi'],['nemiga-ice','ice-palace']]).get(placeId);
+  const replacement = new Map([['student-tuch','city-83718602419'],['horse-riding','mustang-raubichi'],['nemiga-ice','ice-palace']]).get(placeId);
   if (replacement) {
     placeId = replacement;
     history.replaceState(null, '', placeLink(placeId));

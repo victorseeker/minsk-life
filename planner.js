@@ -305,7 +305,21 @@
     return popup;
   }
 
+  let visiblePins=[];
+  function choosePin(current){
+    const at=map.latLngToContainerPoint(current.marker.getLatLng());
+    const close=visiblePins.filter(v=>v===current||at.distanceTo(map.latLngToContainerPoint(v.marker.getLatLng()))<26);
+    if(close.length<2)return;
+    const box=document.createElement('div');box.className='pin-picker';
+    const title=document.createElement('strong');title.textContent='这里有 '+close.length+' 个地点';box.append(title);
+    for(const v of close){
+     const option=button(v.title,()=>{map.closePopup();v.marker.openPopup()});
+     box.append(option);
+    }
+    L.popup({maxWidth:270}).setLatLng(current.marker.getLatLng()).setContent(box).openOn(map);
+  }
   function renderMap() {
+    visiblePins=[];
     campusMarker?.remove();
     markers.clearLayers();
     nearbyResults();
@@ -324,6 +338,8 @@
         });
         const marker = L.marker(point.coordinates, { icon, title, alt: title, zIndexOffset: isCampus ? 1000 : 0 })
           .bindPopup(() => popupContent(place, point, marker)).addTo(isCampus?map:markers);
+        const record={marker,title};visiblePins.push(record);
+        marker.on('click',()=>choosePin(record));
         if(isCampus)campusMarker=marker;
         if (!firstMarkerByPlaceId.has(place.id)) firstMarkerByPlaceId.set(place.id, marker);
       }

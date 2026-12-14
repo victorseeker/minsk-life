@@ -8,9 +8,9 @@
   list.replaceChildren();
   const sorted=[...scores.values()].filter(v=>{
    const n=notesByPlaceId.get(v.place);
-   return n&&v.place!=='bntu'&&(!scope.value||scope.value===n.category)&&v.n>0;
+   return n&&v.place!=='bntu'&&(!scope.value||scope.value===n.category)&&v.n>=3;
   }).sort((a,b)=>b.avg-a.avg||b.n-a.n||a.place.localeCompare(b.place));
-  rank.querySelector('p').textContent=sorted.length?'按均分排序，同分时评分人数多的优先。每人只计最近一次评分。':'还没有评分，去地点详情分享你的体验吧。';
+  rank.querySelector('p').textContent=(sorted.length?'按均分排序，同分看评分人数。':'暂无符合条件的地点。')+'至少 3 人评分才上榜。账号注册满 24 小时后计入，每人只计最新一次。';
   for(const [i,row] of sorted.entries()){
    const li=add(list,'li',''),a=add(li,'a','');
    a.href=placeLink(row.place);add(a,'b',String(i+1));add(a,'span',notesByPlaceId.get(row.place).title);
