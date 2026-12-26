@@ -314,7 +314,7 @@ function controls(box){
     const fmt=t=>t?new Date(t).toLocaleString('zh-CN',{timeZone:'Europe/Minsk',hour12:false}):'暂无';
     for(const c of r.channels){
      const row=add(result,'article','');
-     add(row,'b',({kfcbelarus:'KFC',burgerkingbelarus:'Burger King',dodopizza_belarus:'Dodo Pizza'}[c.brand]||c.brand)+' · '+(r.now-c.checked>21600000?'同步延迟':c.attempt>c.checked?'最近尝试未完成':'正常'));
+     add(row,'b',({'web-kfc':'KFC 官网','web-bk':'Burger King 官网','web-dodo':'Dodo Pizza 官网',kfcbelarus:'KFC 频道',burgerkingbelarus:'Burger King 频道',dodopizza_belarus:'Dodo Pizza 频道'}[c.brand]||c.brand)+' · '+(!c.checked?'尚未成功':r.now-c.checked>21600000?'同步延迟':c.attempt>c.checked?'最近尝试未完成':'正常'));
      add(row,'small','上次成功 '+fmt(c.checked)+' · 明斯克时间');
     }
    }catch(e){result.textContent='未能获取状态 · '+explain(e)}
