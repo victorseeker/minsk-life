@@ -5934,31 +5934,36 @@ window.minskNotes = [
     "gallery": []
   },
   {
-    "title": "Барашек, беги! 羊肉火锅",
+    "title": "小羊快跑铜锅涮肉（Барашек, беги!）",
     "category": "中餐厅",
-    "place": "улица Володарского, 13",
+    "place": "ул. Маяковского, 146 · Санта 超市旁二楼",
     "originalTitle": "",
     "image": "./media/city-183328310654.webp",
-    "summary": "沃洛达尔斯基街上适合约朋友围桌涮羊肉的地方。",
-    "activities": "先看锅底和蘸料怎么收费，再按人数加肉和蔬菜。",
-    "tip": "在地图里搜索「Барашек, беги!」，请核对улица Володарского, 13。",
+    "summary": "小羊快跑搬到了马雅可夫斯基街 146 号，在 Санта 超市旁二楼。主打老北京铜锅涮羊肉。",
+    "activities": "几个人一起吃，可以先点一份羊肉和几样蔬菜，再按胃口加菜。锅底、蘸料是否另收费，点单时先问清楚。",
+    "tip": "新店于 12 月 18 日开始试营业。导航请认准 Маяковского 146，别按旧店名找路。封面为旧店照片。",
     "price": "按所点餐品计价，价格以当日菜单为准。",
-    "address": "улица Володарского, 13，明斯克",
-    "russianAddress": "улица Володарского, 13, Минск",
-    "destination": "Барашек, беги!, улица Володарского, 13, Минск, Беларусь",
-    "yandex": "https://yandex.by/maps/org/barashek_begi_/183328310654/",
+    "address": "ул. Маяковского, 146，明斯克（Санта 超市旁二楼）",
+    "russianAddress": "ул. Маяковского, 146, 2-й этаж, рядом с супермаркетом «Санта», Минск",
+    "destination": "53.871552,27.568829",
+    "yandex": "https://yandex.by/maps/157/minsk/house/Zk4YcwFoQUcOQFtpfXR2cHlmZg%3D%3D/",
     "sources": [
       [
-        "Yandex Maps · 地址与营业信息",
-        "https://yandex.by/maps/org/barashek_begi_/183328310654/"
+        "Yandex Maps · 新址楼栋",
+        "https://yandex.by/maps/157/minsk/house/Zk4YcwFoQUcOQFtpfXR2cHlmZg%3D%3D/"
       ],
       [
-        "封面 · Yandex Maps 场地相册",
+        "Санта 超市 · 一楼地标",
+        "https://yandex.by/maps/org/santa/190418897290/"
+      ],
+      [
+        "封面 · 旧店相册",
         "https://yandex.by/maps/org/barashek_begi_/183328310654/gallery/"
       ]
     ],
     "originals": [],
-    "gallery": []
+    "gallery": [],
+    "openingHours": "新店日常营业时间待核实，出发前建议向店家确认。"
   },
   {
     "title": "Тан Чао 唐朝中餐厅",

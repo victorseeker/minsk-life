@@ -2227,18 +2227,18 @@ window.minskMapPlaces = {
     },
     {
       "id": "city-183328310654",
-      "title": "Барашек, беги! 羊肉火锅",
+      "title": "小羊快跑铜锅涮肉（Барашек, беги!）",
       "points": [
         {
           "coordinates": [
-            53.896829,
-            27.552416
+            53.871552,
+            27.568829
           ],
-          "source": "https://yandex.by/maps/org/barashek_begi_/183328310654/"
+          "source": "https://yandex.by/maps/157/minsk/house/Zk4YcwFoQUcOQFtpfXR2cHlmZg%3D%3D/"
         }
       ],
-      "walkFromCampus": 3145,
-      "taxiFromCampus": 458,
+      "walkFromCampus": 5658,
+      "taxiFromCampus": 789,
       "taxiNearby": false
     },
     {
